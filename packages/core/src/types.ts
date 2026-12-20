@@ -50,11 +50,21 @@ export interface PackManifest {
   units: PackUnit[];
 }
 
-/** 主进程从安装目录读出的教材包；audioUrls 是按逻辑 unit 生成的自定义协议 URL。 */
-export interface BootstrapPayload {
+/** 主进程从安装目录读出的单册教材包；audioUrls 是按逻辑 unit 生成的自定义协议 URL。 */
+export interface BookPayload {
   vocab: VocabData;
   pack: PackManifest;
   audioUrls: Record<string, string>;
+}
+
+/** 单册 payload（Android 桥与旧调用方沿用）。 */
+export interface BootstrapPayload extends BookPayload {
+  e2e: boolean;
+}
+
+/** 桌面多册库：books 按年级/册次排好序。 */
+export interface LibraryPayload {
+  books: BookPayload[];
   e2e: boolean;
 }
 
@@ -90,4 +100,8 @@ export interface PrefsPayload {
   speedIdx: number;
   playmode: PlayMode;
   wordGap: number;
+  /** 可选：当前册 id（多册库）。 */
+  book?: string;
+  /** 可选：侧边栏折叠状态。 */
+  sidebarCollapsed?: boolean;
 }

@@ -1,0 +1,506 @@
+{
+ "book": "grade7-vol1",
+ "unit": 4,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 1.04,
+   "text": "Unit"
+  },
+  {
+   "start": 1.04,
+   "end": 1.92,
+   "text": "4."
+  },
+  {
+   "start": 2.72,
+   "end": 3.24,
+   "text": "Preparing"
+  },
+  {
+   "start": 3.24,
+   "end": 3.7,
+   "text": "for"
+  },
+  {
+   "start": 3.7,
+   "end": 3.98,
+   "text": "the"
+  },
+  {
+   "start": 3.98,
+   "end": 4.8,
+   "text": "topic"
+  },
+  {
+   "start": 5.86,
+   "end": 7.6,
+   "text": "Sun"
+  },
+  {
+   "start": 9.08,
+   "end": 10.48,
+   "text": "Spring"
+  },
+  {
+   "start": 11.96,
+   "end": 13.36,
+   "text": "Summer"
+  },
+  {
+   "start": 14.6,
+   "end": 15.7,
+   "text": "Autumn"
+  },
+  {
+   "start": 17.3,
+   "end": 18.48,
+   "text": "Winter"
+  },
+  {
+   "start": 20.1,
+   "end": 21.08,
+   "text": "Hot"
+  },
+  {
+   "start": 22.64,
+   "end": 24.04,
+   "text": "Cool"
+  },
+  {
+   "start": 25.4,
+   "end": 26.5,
+   "text": "Cold"
+  },
+  {
+   "start": 28.1,
+   "end": 29.18,
+   "text": "Warm"
+  },
+  {
+   "start": 30.0,
+   "end": 31.88,
+   "text": "Snow"
+  },
+  {
+   "start": 31.88,
+   "end": 34.62,
+   "text": "Snow"
+  },
+  {
+   "start": 34.62,
+   "end": 36.7,
+   "text": "man"
+  },
+  {
+   "start": 36.7,
+   "end": 38.1,
+   "text": "Sunny"
+  },
+  {
+   "start": 40.2,
+   "end": 41.6,
+   "text": "Today"
+  },
+  {
+   "start": 43.82,
+   "end": 45.22,
+   "text": "Picnic"
+  },
+  {
+   "start": 45.78,
+   "end": 46.48,
+   "text": "Weather"
+  },
+  {
+   "start": 48.36,
+   "end": 49.76,
+   "text": "Season"
+  },
+  {
+   "start": 51.0,
+   "end": 52.16,
+   "text": "Y"
+  },
+  {
+   "start": 54.0,
+   "end": 54.84,
+   "text": "Rain"
+  },
+  {
+   "start": 54.84,
+   "end": 57.28,
+   "text": "Dry"
+  },
+  {
+   "start": 57.28,
+   "end": 61.34,
+   "text": "Badminton"
+  },
+  {
+   "start": 61.34,
+   "end": 63.18,
+   "text": "Baseball"
+  },
+  {
+   "start": 63.18,
+   "end": 66.08,
+   "text": "Phone"
+  },
+  {
+   "start": 67.66,
+   "end": 69.06,
+   "text": "Shoe"
+  },
+  {
+   "start": 69.06,
+   "end": 70.02,
+   "text": "Sorry"
+  },
+  {
+   "start": 72.1,
+   "end": 73.5,
+   "text": "Homework"
+  },
+  {
+   "start": 73.5,
+   "end": 74.38,
+   "text": "Hope"
+  },
+  {
+   "start": 74.38,
+   "end": 76.18,
+   "text": "Exploring"
+  },
+  {
+   "start": 76.18,
+   "end": 76.54,
+   "text": "the"
+  },
+  {
+   "start": 76.54,
+   "end": 78.46,
+   "text": "topic"
+  },
+  {
+   "start": 80.14,
+   "end": 81.54,
+   "text": "Yoyo"
+  },
+  {
+   "start": 81.54,
+   "end": 82.94,
+   "text": "Long"
+  },
+  {
+   "start": 86.64,
+   "end": 88.04,
+   "text": "Cloudy"
+  },
+  {
+   "start": 88.04,
+   "end": 89.44,
+   "text": "Outdoors"
+  },
+  {
+   "start": 91.6,
+   "end": 93.0,
+   "text": "Rainy"
+  },
+  {
+   "start": 94.64,
+   "end": 96.04,
+   "text": "Indoors"
+  },
+  {
+   "start": 96.04,
+   "end": 97.18,
+   "text": "Exercise"
+  },
+  {
+   "start": 99.02,
+   "end": 100.42,
+   "text": "Health"
+  },
+  {
+   "start": 101.94,
+   "end": 103.08,
+   "text": "Tip"
+  },
+  {
+   "start": 103.08,
+   "end": 105.42,
+   "text": "Right"
+  },
+  {
+   "start": 105.94,
+   "end": 107.5,
+   "text": "Clothes"
+  },
+  {
+   "start": 107.5,
+   "end": 109.12,
+   "text": "Clothes"
+  },
+  {
+   "start": 110.62,
+   "end": 111.32,
+   "text": "Important"
+  },
+  {
+   "start": 114.4,
+   "end": 115.8,
+   "text": "Important"
+  },
+  {
+   "start": 115.8,
+   "end": 115.88,
+   "text": "Before"
+  },
+  {
+   "start": 115.88,
+   "end": 117.86,
+   "text": "Team"
+  },
+  {
+   "start": 119.54,
+   "end": 120.24,
+   "text": "Give"
+  },
+  {
+   "start": 122.2,
+   "end": 123.6,
+   "text": "Keep"
+  },
+  {
+   "start": 123.6,
+   "end": 125.82,
+   "text": "Pass"
+  },
+  {
+   "start": 127.56,
+   "end": 128.26,
+   "text": "Win"
+  },
+  {
+   "start": 129.88,
+   "end": 131.28,
+   "text": "Wish"
+  },
+  {
+   "start": 131.28,
+   "end": 133.7,
+   "text": "Feel"
+  },
+  {
+   "start": 135.18,
+   "end": 136.58,
+   "text": "Star"
+  },
+  {
+   "start": 136.58,
+   "end": 139.24,
+   "text": "use"
+  },
+  {
+   "start": 139.24,
+   "end": 142.08,
+   "text": "use"
+  },
+  {
+   "start": 142.08,
+   "end": 143.94,
+   "text": "grape"
+  },
+  {
+   "start": 143.94,
+   "end": 146.74,
+   "text": "fast"
+  },
+  {
+   "start": 146.74,
+   "end": 150.14,
+   "text": "feed"
+  },
+  {
+   "start": 150.14,
+   "end": 152.8,
+   "text": "bird"
+  },
+  {
+   "start": 152.8,
+   "end": 155.54,
+   "text": "red"
+  },
+  {
+   "start": 155.54,
+   "end": 157.46,
+   "text": "lake"
+  },
+  {
+   "start": 157.46,
+   "end": 158.74,
+   "text": "developing"
+  },
+  {
+   "start": 158.74,
+   "end": 161.78,
+   "text": "the"
+  },
+  {
+   "start": 161.78,
+   "end": 161.78,
+   "text": "topic"
+  },
+  {
+   "start": 161.78,
+   "end": 162.38,
+   "text": "Tai"
+  },
+  {
+   "start": 162.38,
+   "end": 163.18,
+   "text": "Chi"
+  },
+  {
+   "start": 164.78,
+   "end": 165.82,
+   "text": "Wen"
+  },
+  {
+   "start": 167.38,
+   "end": 168.56,
+   "text": "Ski"
+  },
+  {
+   "start": 169.98,
+   "end": 170.68,
+   "text": "Home"
+  },
+  {
+   "start": 170.68,
+   "end": 171.96,
+   "text": "Town"
+  },
+  {
+   "start": 173.06,
+   "end": 174.02,
+   "text": "Travel"
+  },
+  {
+   "start": 175.86,
+   "end": 176.82,
+   "text": "Mountain"
+  },
+  {
+   "start": 178.26,
+   "end": 179.66,
+   "text": "Turn"
+  },
+  {
+   "start": 181.06,
+   "end": 182.46,
+   "text": "Move"
+  },
+  {
+   "start": 183.22,
+   "end": 183.96,
+   "text": "Wrapping"
+  },
+  {
+   "start": 183.96,
+   "end": 184.36,
+   "text": "up"
+  },
+  {
+   "start": 184.36,
+   "end": 184.7,
+   "text": "the"
+  },
+  {
+   "start": 184.7,
+   "end": 185.4,
+   "text": "topic"
+  },
+  {
+   "start": 187.22,
+   "end": 188.02,
+   "text": "Survey"
+  },
+  {
+   "start": 188.02,
+   "end": 190.78,
+   "text": "weak"
+  },
+  {
+   "start": 192.46,
+   "end": 193.86,
+   "text": "our"
+  },
+  {
+   "start": 195.52,
+   "end": 196.22,
+   "text": "result"
+  },
+  {
+   "start": 198.08,
+   "end": 198.82,
+   "text": "cap"
+  },
+  {
+   "start": 201.08,
+   "end": 201.78,
+   "text": "pair"
+  },
+  {
+   "start": 203.32,
+   "end": 204.72,
+   "text": "shorts"
+  },
+  {
+   "start": 206.74,
+   "end": 207.44,
+   "text": "zoo"
+  },
+  {
+   "start": 209.32,
+   "end": 210.02,
+   "text": "wind"
+  },
+  {
+   "start": 210.72,
+   "end": 212.48,
+   "text": "leg"
+  },
+  {
+   "start": 214.14,
+   "end": 215.54,
+   "text": "race"
+  },
+  {
+   "start": 217.24,
+   "end": 218.64,
+   "text": "Side."
+  },
+  {
+   "start": 220.56,
+   "end": 221.4,
+   "text": "Even."
+  },
+  {
+   "start": 223.82,
+   "end": 224.36,
+   "text": "Right."
+  },
+  {
+   "start": 226.9,
+   "end": 227.32,
+   "text": "Down."
+  },
+  {
+   "start": 227.32,
+   "end": 227.88,
+   "text": "And..."
+  }
+ ]
+}

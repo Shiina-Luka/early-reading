@@ -1,0 +1,526 @@
+{
+ "book": "grade7-vol1",
+ "unit": 6,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.96,
+   "text": "Unit"
+  },
+  {
+   "start": 0.96,
+   "end": 2.0,
+   "text": "6."
+  },
+  {
+   "start": 2.78,
+   "end": 3.28,
+   "text": "Preparing"
+  },
+  {
+   "start": 3.28,
+   "end": 3.68,
+   "text": "for"
+  },
+  {
+   "start": 3.68,
+   "end": 3.92,
+   "text": "the"
+  },
+  {
+   "start": 3.92,
+   "end": 5.86,
+   "text": "topic."
+  },
+  {
+   "start": 8.14,
+   "end": 9.0,
+   "text": "Celebrate."
+  },
+  {
+   "start": 9.8,
+   "end": 10.46,
+   "text": "Double."
+  },
+  {
+   "start": 12.52,
+   "end": 12.98,
+   "text": "9."
+  },
+  {
+   "start": 15.14,
+   "end": 16.1,
+   "text": "Festival."
+  },
+  {
+   "start": 18.1,
+   "end": 18.96,
+   "text": "Tomb."
+  },
+  {
+   "start": 21.34,
+   "end": 21.88,
+   "text": "Sweep."
+  },
+  {
+   "start": 23.94,
+   "end": 24.76,
+   "text": "Dragon."
+  },
+  {
+   "start": 26.9,
+   "end": 27.6,
+   "text": "Lantern."
+  },
+  {
+   "start": 31.44,
+   "end": 32.84,
+   "text": "Lunar"
+  },
+  {
+   "start": 32.84,
+   "end": 34.24,
+   "text": "August"
+  },
+  {
+   "start": 34.24,
+   "end": 37.78,
+   "text": "Mooncake"
+  },
+  {
+   "start": 38.4,
+   "end": 39.22,
+   "text": "Moon"
+  },
+  {
+   "start": 39.22,
+   "end": 42.44,
+   "text": "January"
+  },
+  {
+   "start": 42.44,
+   "end": 45.1,
+   "text": "Lucky"
+  },
+  {
+   "start": 45.1,
+   "end": 48.48,
+   "text": "Money"
+  },
+  {
+   "start": 48.48,
+   "end": 50.5,
+   "text": "around"
+  },
+  {
+   "start": 50.5,
+   "end": 54.12,
+   "text": "April"
+  },
+  {
+   "start": 54.12,
+   "end": 56.18,
+   "text": "late"
+  },
+  {
+   "start": 56.18,
+   "end": 59.12,
+   "text": "month"
+  },
+  {
+   "start": 60.44,
+   "end": 61.84,
+   "text": "July"
+  },
+  {
+   "start": 61.84,
+   "end": 66.48,
+   "text": "5th"
+  },
+  {
+   "start": 66.48,
+   "end": 67.44,
+   "text": "labor"
+  },
+  {
+   "start": 71.32,
+   "end": 72.72,
+   "text": "Holiday"
+  },
+  {
+   "start": 72.72,
+   "end": 74.12,
+   "text": "by"
+  },
+  {
+   "start": 74.12,
+   "end": 76.7,
+   "text": "Remember"
+  },
+  {
+   "start": 77.44,
+   "end": 78.4,
+   "text": "Thank"
+  },
+  {
+   "start": 79.44,
+   "end": 80.3,
+   "text": "Exploring"
+  },
+  {
+   "start": 80.3,
+   "end": 83.2,
+   "text": "the"
+  },
+  {
+   "start": 83.2,
+   "end": 83.22,
+   "text": "topic"
+  },
+  {
+   "start": 83.22,
+   "end": 84.3,
+   "text": "Christmas"
+  },
+  {
+   "start": 86.4,
+   "end": 87.8,
+   "text": "Light"
+  },
+  {
+   "start": 89.44,
+   "end": 90.4,
+   "text": "Paper"
+  },
+  {
+   "start": 90.4,
+   "end": 92.46,
+   "text": "Then,"
+  },
+  {
+   "start": 94.32,
+   "end": 95.08,
+   "text": "present,"
+  },
+  {
+   "start": 97.2,
+   "end": 97.2,
+   "text": "present,"
+  },
+  {
+   "start": 98.52,
+   "end": 101.04,
+   "text": "Confucius,"
+  },
+  {
+   "start": 101.48,
+   "end": 102.28,
+   "text": "Finger,"
+  },
+  {
+   "start": 104.28,
+   "end": 104.84,
+   "text": "Word,"
+  },
+  {
+   "start": 106.38,
+   "end": 107.28,
+   "text": "another,"
+  },
+  {
+   "start": 108.64,
+   "end": 109.4,
+   "text": "September,"
+  },
+  {
+   "start": 111.6,
+   "end": 112.08,
+   "text": "should,"
+  },
+  {
+   "start": 114.7,
+   "end": 115.4,
+   "text": "Copplet"
+  },
+  {
+   "start": 116.1,
+   "end": 117.32,
+   "text": "Last"
+  },
+  {
+   "start": 118.78,
+   "end": 120.18,
+   "text": "Celebration"
+  },
+  {
+   "start": 121.68,
+   "end": 123.08,
+   "text": "Kitchen"
+  },
+  {
+   "start": 123.08,
+   "end": 125.66,
+   "text": "Delicious"
+  },
+  {
+   "start": 128.3,
+   "end": 129.18,
+   "text": "Meal"
+  },
+  {
+   "start": 130.68,
+   "end": 132.08,
+   "text": "Finally"
+  },
+  {
+   "start": 134.3,
+   "end": 135.7,
+   "text": "Excited"
+  },
+  {
+   "start": 137.18,
+   "end": 138.1,
+   "text": "Author"
+  },
+  {
+   "start": 142.12,
+   "end": 143.52,
+   "text": "13th"
+  },
+  {
+   "start": 143.52,
+   "end": 144.92,
+   "text": "birthday"
+  },
+  {
+   "start": 144.92,
+   "end": 147.22,
+   "text": "100"
+  },
+  {
+   "start": 147.22,
+   "end": 150.44,
+   "text": "second"
+  },
+  {
+   "start": 153.66,
+   "end": 155.06,
+   "text": "3rd"
+  },
+  {
+   "start": 155.06,
+   "end": 156.38,
+   "text": "9"
+  },
+  {
+   "start": 159.36,
+   "end": 160.1,
+   "text": "12th"
+  },
+  {
+   "start": 161.94,
+   "end": 163.34,
+   "text": "20th"
+  },
+  {
+   "start": 163.34,
+   "end": 164.3,
+   "text": "40"
+  },
+  {
+   "start": 167.92,
+   "end": 169.32,
+   "text": "40th"
+  },
+  {
+   "start": 169.32,
+   "end": 170.72,
+   "text": "50"
+  },
+  {
+   "start": 171.3,
+   "end": 173.02,
+   "text": "90"
+  },
+  {
+   "start": 175.56,
+   "end": 176.3,
+   "text": "4th"
+  },
+  {
+   "start": 176.96,
+   "end": 179.02,
+   "text": "Themselves"
+  },
+  {
+   "start": 179.02,
+   "end": 180.98,
+   "text": "Hang"
+  },
+  {
+   "start": 180.98,
+   "end": 182.84,
+   "text": "Developing"
+  },
+  {
+   "start": 182.84,
+   "end": 183.12,
+   "text": "the"
+  },
+  {
+   "start": 183.12,
+   "end": 185.2,
+   "text": "topic"
+  },
+  {
+   "start": 185.2,
+   "end": 186.76,
+   "text": "Date"
+  },
+  {
+   "start": 188.3,
+   "end": 189.44,
+   "text": "October"
+  },
+  {
+   "start": 194.22,
+   "end": 195.62,
+   "text": "Oktober"
+  },
+  {
+   "start": 195.62,
+   "end": 197.02,
+   "text": "Square"
+  },
+  {
+   "start": 197.02,
+   "end": 198.86,
+   "text": "Street"
+  },
+  {
+   "start": 199.42,
+   "end": 201.26,
+   "text": "Calendar"
+  },
+  {
+   "start": 201.26,
+   "end": 204.08,
+   "text": "Prepare"
+  },
+  {
+   "start": 204.08,
+   "end": 205.8,
+   "text": "Guess"
+  },
+  {
+   "start": 208.58,
+   "end": 209.98,
+   "text": "Riddle"
+  },
+  {
+   "start": 209.98,
+   "end": 211.38,
+   "text": "Lastly"
+  },
+  {
+   "start": 211.38,
+   "end": 213.56,
+   "text": "Wrapping"
+  },
+  {
+   "start": 213.56,
+   "end": 213.94,
+   "text": "up"
+  },
+  {
+   "start": 213.94,
+   "end": 214.24,
+   "text": "the"
+  },
+  {
+   "start": 214.24,
+   "end": 215.78,
+   "text": "topic"
+  },
+  {
+   "start": 215.78,
+   "end": 217.7,
+   "text": "Poster"
+  },
+  {
+   "start": 217.7,
+   "end": 218.72,
+   "text": "Traditional"
+  },
+  {
+   "start": 219.38,
+   "end": 221.02,
+   "text": "February"
+  },
+  {
+   "start": 221.02,
+   "end": 222.46,
+   "text": "February"
+  },
+  {
+   "start": 223.26,
+   "end": 223.96,
+   "text": "March"
+  },
+  {
+   "start": 223.96,
+   "end": 225.74,
+   "text": "Republic"
+  },
+  {
+   "start": 226.38,
+   "end": 227.52,
+   "text": "Sunday"
+  },
+  {
+   "start": 228.36,
+   "end": 229.06,
+   "text": "Cake"
+  },
+  {
+   "start": 230.38,
+   "end": 231.14,
+   "text": "Wonderful"
+  },
+  {
+   "start": 232.2,
+   "end": 232.9,
+   "text": "December"
+  },
+  {
+   "start": 234.12,
+   "end": 234.82,
+   "text": "Midnight"
+  },
+  {
+   "start": 235.38,
+   "end": 236.36,
+   "text": "Bell"
+  },
+  {
+   "start": 236.36,
+   "end": 237.6,
+   "text": "Ring"
+  },
+  {
+   "start": 237.6,
+   "end": 238.86,
+   "text": "Say"
+  },
+  {
+   "start": 239.38,
+   "end": 240.4,
+   "text": "Luck"
+  },
+  {
+   "start": 240.4,
+   "end": 241.48,
+   "text": "Idea."
+  }
+ ]
+}

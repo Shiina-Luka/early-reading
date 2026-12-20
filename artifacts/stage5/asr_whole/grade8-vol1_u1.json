@@ -1,0 +1,671 @@
+{
+ "book": "grade8-vol1",
+ "unit": 1,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.74,
+   "text": "Words"
+  },
+  {
+   "start": 0.74,
+   "end": 1.32,
+   "text": "in"
+  },
+  {
+   "start": 1.32,
+   "end": 1.8,
+   "text": "each"
+  },
+  {
+   "start": 1.8,
+   "end": 2.52,
+   "text": "unit."
+  },
+  {
+   "start": 3.56,
+   "end": 3.88,
+   "text": "Unit"
+  },
+  {
+   "start": 3.88,
+   "end": 4.68,
+   "text": "1."
+  },
+  {
+   "start": 6.02,
+   "end": 6.5,
+   "text": "Preparing"
+  },
+  {
+   "start": 6.5,
+   "end": 7.0,
+   "text": "for"
+  },
+  {
+   "start": 7.0,
+   "end": 7.26,
+   "text": "the"
+  },
+  {
+   "start": 7.26,
+   "end": 7.96,
+   "text": "topic."
+  },
+  {
+   "start": 10.24,
+   "end": 10.86,
+   "text": "Director."
+  },
+  {
+   "start": 14.82,
+   "end": 15.92,
+   "text": "Postman."
+  },
+  {
+   "start": 17.38,
+   "end": 18.08,
+   "text": "Postman."
+  },
+  {
+   "start": 23.16,
+   "end": 23.2,
+   "text": "Artist."
+  },
+  {
+   "start": 25.42,
+   "end": 26.1,
+   "text": "Guide."
+  },
+  {
+   "start": 28.18,
+   "end": 28.64,
+   "text": "Pilot."
+  },
+  {
+   "start": 32.7,
+   "end": 34.1,
+   "text": "scientist"
+  },
+  {
+   "start": 34.1,
+   "end": 35.5,
+   "text": "send"
+  },
+  {
+   "start": 35.5,
+   "end": 38.1,
+   "text": "letter"
+  },
+  {
+   "start": 38.1,
+   "end": 41.44,
+   "text": "paint"
+  },
+  {
+   "start": 41.44,
+   "end": 44.5,
+   "text": "eraser"
+  },
+  {
+   "start": 44.5,
+   "end": 46.88,
+   "text": "tool"
+  },
+  {
+   "start": 48.08,
+   "end": 49.58,
+   "text": "actor"
+  },
+  {
+   "start": 49.58,
+   "end": 52.34,
+   "text": "actress"
+  },
+  {
+   "start": 52.34,
+   "end": 54.9,
+   "text": "believe"
+  },
+  {
+   "start": 54.9,
+   "end": 55.9,
+   "text": "6."
+  },
+  {
+   "start": 59.58,
+   "end": 60.3,
+   "text": "6."
+  },
+  {
+   "start": 62.48,
+   "end": 63.16,
+   "text": "Vet."
+  },
+  {
+   "start": 64.66,
+   "end": 65.18,
+   "text": "Excellent."
+  },
+  {
+   "start": 67.04,
+   "end": 67.9,
+   "text": "Dancer."
+  },
+  {
+   "start": 69.7,
+   "end": 70.48,
+   "text": "Lively."
+  },
+  {
+   "start": 72.62,
+   "end": 73.54,
+   "text": "News."
+  },
+  {
+   "start": 75.56,
+   "end": 76.14,
+   "text": "Reporter."
+  },
+  {
+   "start": 78.24,
+   "end": 79.18,
+   "text": "Maybe."
+  },
+  {
+   "start": 81.06,
+   "end": 81.72,
+   "text": "Report."
+  },
+  {
+   "start": 83.26,
+   "end": 84.0,
+   "text": "Exploring"
+  },
+  {
+   "start": 84.0,
+   "end": 84.38,
+   "text": "the"
+  },
+  {
+   "start": 84.38,
+   "end": 84.88,
+   "text": "topic."
+  },
+  {
+   "start": 88.72,
+   "end": 90.12,
+   "text": "Blind"
+  },
+  {
+   "start": 90.12,
+   "end": 91.52,
+   "text": "Patient"
+  },
+  {
+   "start": 91.52,
+   "end": 93.84,
+   "text": "Railway"
+  },
+  {
+   "start": 93.84,
+   "end": 96.96,
+   "text": "Modern"
+  },
+  {
+   "start": 100.38,
+   "end": 101.78,
+   "text": "Future"
+  },
+  {
+   "start": 101.78,
+   "end": 103.18,
+   "text": "Alarm"
+  },
+  {
+   "start": 103.18,
+   "end": 104.4,
+   "text": "Receive"
+  },
+  {
+   "start": 104.4,
+   "end": 106.44,
+   "text": "Sofa"
+  },
+  {
+   "start": 106.44,
+   "end": 109.14,
+   "text": "Fireman"
+  },
+  {
+   "start": 109.14,
+   "end": 111.94,
+   "text": "Fireman"
+  },
+  {
+   "start": 111.94,
+   "end": 113.7,
+   "text": "Uniform"
+  },
+  {
+   "start": 117.0,
+   "end": 118.4,
+   "text": "Rush"
+  },
+  {
+   "start": 118.4,
+   "end": 119.8,
+   "text": "Dangerous"
+  },
+  {
+   "start": 119.8,
+   "end": 122.9,
+   "text": "Brave"
+  },
+  {
+   "start": 122.9,
+   "end": 125.58,
+   "text": "Tiny"
+  },
+  {
+   "start": 125.58,
+   "end": 127.74,
+   "text": "Tae"
+  },
+  {
+   "start": 127.74,
+   "end": 127.88,
+   "text": "-k"
+  },
+  {
+   "start": 127.88,
+   "end": 128.0,
+   "text": "-k"
+  },
+  {
+   "start": 128.0,
+   "end": 128.14,
+   "text": "-k"
+  },
+  {
+   "start": 128.14,
+   "end": 128.9,
+   "text": "-k"
+  },
+  {
+   "start": 129.54,
+   "end": 131.42,
+   "text": "Pioneer"
+  },
+  {
+   "start": 131.42,
+   "end": 133.2,
+   "text": "Pioneer"
+  },
+  {
+   "start": 133.9,
+   "end": 135.68,
+   "text": "Journey"
+  },
+  {
+   "start": 136.9,
+   "end": 138.16,
+   "text": "Training"
+  },
+  {
+   "start": 138.9,
+   "end": 139.8,
+   "text": "Without"
+  },
+  {
+   "start": 140.9,
+   "end": 141.84,
+   "text": "Ready"
+  },
+  {
+   "start": 141.84,
+   "end": 143.76,
+   "text": "Nearly"
+  },
+  {
+   "start": 143.76,
+   "end": 145.66,
+   "text": "Chance"
+  },
+  {
+   "start": 147.88,
+   "end": 149.28,
+   "text": "Spaceship"
+  },
+  {
+   "start": 149.28,
+   "end": 150.58,
+   "text": "Succeed"
+  },
+  {
+   "start": 150.58,
+   "end": 152.9,
+   "text": "Act."
+  },
+  {
+   "start": 154.96,
+   "end": 156.24,
+   "text": "Especially."
+  },
+  {
+   "start": 159.08,
+   "end": 159.86,
+   "text": "Quality."
+  },
+  {
+   "start": 164.56,
+   "end": 165.02,
+   "text": "According"
+  },
+  {
+   "start": 165.02,
+   "end": 166.8,
+   "text": "to."
+  },
+  {
+   "start": 168.06,
+   "end": 169.04,
+   "text": "Grandpa."
+  },
+  {
+   "start": 170.06,
+   "end": 171.46,
+   "text": "Grandfather."
+  },
+  {
+   "start": 172.96,
+   "end": 173.78,
+   "text": "Piano."
+  },
+  {
+   "start": 176.12,
+   "end": 177.38,
+   "text": "Interested."
+  },
+  {
+   "start": 177.38,
+   "end": 179.76,
+   "text": "Direct"
+  },
+  {
+   "start": 179.76,
+   "end": 183.22,
+   "text": "Movie"
+  },
+  {
+   "start": 183.22,
+   "end": 186.68,
+   "text": "Illness"
+  },
+  {
+   "start": 186.68,
+   "end": 188.06,
+   "text": "Explorer"
+  },
+  {
+   "start": 188.06,
+   "end": 190.9,
+   "text": "Curious"
+  },
+  {
+   "start": 190.9,
+   "end": 193.84,
+   "text": "Secret"
+  },
+  {
+   "start": 197.52,
+   "end": 198.92,
+   "text": "Tomorrow"
+  },
+  {
+   "start": 198.92,
+   "end": 200.32,
+   "text": "Opinion"
+  },
+  {
+   "start": 200.32,
+   "end": 202.6,
+   "text": "Course"
+  },
+  {
+   "start": 202.6,
+   "end": 205.08,
+   "text": "Officer"
+  },
+  {
+   "start": 205.08,
+   "end": 209.0,
+   "text": "Vote"
+  },
+  {
+   "start": 209.0,
+   "end": 211.5,
+   "text": "Choose"
+  },
+  {
+   "start": 214.02,
+   "end": 215.42,
+   "text": "Lawyer"
+  },
+  {
+   "start": 215.42,
+   "end": 216.82,
+   "text": "Competition"
+  },
+  {
+   "start": 216.82,
+   "end": 221.32,
+   "text": "Encourage"
+  },
+  {
+   "start": 221.32,
+   "end": 223.4,
+   "text": "Proud"
+  },
+  {
+   "start": 223.4,
+   "end": 225.46,
+   "text": "Success"
+  },
+  {
+   "start": 225.46,
+   "end": 228.54,
+   "text": "Developing"
+  },
+  {
+   "start": 228.54,
+   "end": 231.94,
+   "text": "the"
+  },
+  {
+   "start": 231.94,
+   "end": 231.94,
+   "text": "topic"
+  },
+  {
+   "start": 233.46,
+   "end": 234.86,
+   "text": "Zucheeper"
+  },
+  {
+   "start": 235.4,
+   "end": 237.4,
+   "text": "Achieve"
+  },
+  {
+   "start": 238.4,
+   "end": 240.08,
+   "text": "Design"
+  },
+  {
+   "start": 241.4,
+   "end": 242.18,
+   "text": "Model"
+  },
+  {
+   "start": 243.4,
+   "end": 244.62,
+   "text": "Scientific"
+  },
+  {
+   "start": 246.28,
+   "end": 246.98,
+   "text": "Knowledge"
+  },
+  {
+   "start": 248.14,
+   "end": 248.84,
+   "text": "Challenge"
+  },
+  {
+   "start": 248.84,
+   "end": 250.84,
+   "text": "However,"
+  },
+  {
+   "start": 251.98,
+   "end": 252.38,
+   "text": "wrapping"
+  },
+  {
+   "start": 252.38,
+   "end": 252.86,
+   "text": "up"
+  },
+  {
+   "start": 252.86,
+   "end": 253.14,
+   "text": "the"
+  },
+  {
+   "start": 253.14,
+   "end": 255.52,
+   "text": "topic,"
+  },
+  {
+   "start": 255.98,
+   "end": 256.6,
+   "text": "shelf,"
+  },
+  {
+   "start": 259.0,
+   "end": 259.0,
+   "text": "shelves,"
+  },
+  {
+   "start": 261.12,
+   "end": 261.86,
+   "text": "reader,"
+  },
+  {
+   "start": 264.52,
+   "end": 265.22,
+   "text": "record,"
+  },
+  {
+   "start": 268.56,
+   "end": 268.56,
+   "text": "record,"
+  },
+  {
+   "start": 269.96,
+   "end": 269.96,
+   "text": "dentist,"
+  },
+  {
+   "start": 272.72,
+   "end": 272.72,
+   "text": "reason,"
+  },
+  {
+   "start": 272.72,
+   "end": 275.52,
+   "text": "Research"
+  },
+  {
+   "start": 275.52,
+   "end": 279.12,
+   "text": "Research"
+  },
+  {
+   "start": 279.12,
+   "end": 283.0,
+   "text": "Tourist"
+  },
+  {
+   "start": 283.0,
+   "end": 284.08,
+   "text": "Speech"
+  },
+  {
+   "start": 288.18,
+   "end": 289.58,
+   "text": "Term"
+  },
+  {
+   "start": 289.58,
+   "end": 290.98,
+   "text": "Weightress"
+  },
+  {
+   "start": 290.98,
+   "end": 294.26,
+   "text": "Greet"
+  },
+  {
+   "start": 294.26,
+   "end": 295.46,
+   "text": "Guest"
+  },
+  {
+   "start": 297.5,
+   "end": 298.2,
+   "text": "Smile"
+  },
+  {
+   "start": 299.62,
+   "end": 301.02,
+   "text": "Lead"
+  },
+  {
+   "start": 302.54,
+   "end": 303.94,
+   "text": "Boring"
+  },
+  {
+   "start": 305.46,
+   "end": 306.6,
+   "text": "Customer"
+  },
+  {
+   "start": 308.18,
+   "end": 309.58,
+   "text": "Conversation"
+  },
+  {
+   "start": 311.34,
+   "end": 312.74,
+   "text": "Manager"
+  },
+  {
+   "start": 314.1,
+   "end": 314.86,
+   "text": "noisy"
+  },
+  {
+   "start": 316.42,
+   "end": 317.48,
+   "text": "Simple"
+  },
+  {
+   "start": 318.42,
+   "end": 319.64,
+   "text": "Successful"
+  }
+ ]
+}

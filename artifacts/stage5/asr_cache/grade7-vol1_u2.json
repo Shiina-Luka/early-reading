@@ -1,0 +1,1157 @@
+{
+ "book": "grade7-vol1",
+ "unit": 2,
+ "file": "Unit_2.mp3",
+ "duration": 347.22,
+ "bursts": [
+  {
+   "start": 0.36,
+   "end": 0.9,
+   "text": "Unit 2",
+   "texts": [
+    "Unit 2",
+    "Unit"
+   ]
+  },
+  {
+   "start": 1.1,
+   "end": 1.68,
+   "text": "Next, two.",
+   "texts": [
+    "Next, two.",
+    "2."
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 3.98,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic.",
+    "Preparing for the topic"
+   ]
+  },
+  {
+   "start": 6.3,
+   "end": 7.02,
+   "text": "Family.",
+   "texts": [
+    "Family.",
+    "Family"
+   ]
+  },
+  {
+   "start": 9.0,
+   "end": 10.08,
+   "text": "Grandfather.",
+   "texts": [
+    "Grandfather.",
+    "Grandfather"
+   ]
+  },
+  {
+   "start": 11.06,
+   "end": 11.96,
+   "text": "Grandpa!",
+   "texts": [
+    "Grandpa!"
+   ]
+  },
+  {
+   "start": 13.96,
+   "end": 14.94,
+   "text": "Grandmother.",
+   "texts": [
+    "Grandmother.",
+    "Grandmother"
+   ]
+  },
+  {
+   "start": 15.94,
+   "end": 16.84,
+   "text": "Grandma.",
+   "texts": [
+    "Grandma."
+   ]
+  },
+  {
+   "start": 18.96,
+   "end": 19.68,
+   "text": "Father",
+   "texts": [
+    "Father"
+   ]
+  },
+  {
+   "start": 21.66,
+   "end": 22.42,
+   "text": "Mother.",
+   "texts": [
+    "Mother.",
+    "Mother"
+   ]
+  },
+  {
+   "start": 24.4,
+   "end": 25.08,
+   "text": "Uncle",
+   "texts": [
+    "Uncle"
+   ]
+  },
+  {
+   "start": 27.06,
+   "end": 27.74,
+   "text": "And...",
+   "texts": [
+    "And...",
+    "Ant"
+   ]
+  },
+  {
+   "start": 29.76,
+   "end": 30.62,
+   "text": "Sister",
+   "texts": [
+    "Sister"
+   ]
+  },
+  {
+   "start": 32.62,
+   "end": 33.4,
+   "text": "cousin",
+   "texts": [
+    "cousin",
+    "Sister"
+   ]
+  },
+  {
+   "start": 35.4,
+   "end": 36.18,
+   "text": "student",
+   "texts": [
+    "student",
+    "Student"
+   ]
+  },
+  {
+   "start": 38.36,
+   "end": 39.1,
+   "text": "Teacher.",
+   "texts": [
+    "Teacher.",
+    "Teacher"
+   ]
+  },
+  {
+   "start": 41.1,
+   "end": 41.86,
+   "text": "Man!",
+   "texts": [
+    "Man!",
+    "Man"
+   ]
+  },
+  {
+   "start": 42.86,
+   "end": 43.56,
+   "text": "Men!",
+   "texts": [
+    "Men!",
+    "Men"
+   ]
+  },
+  {
+   "start": 45.54,
+   "end": 46.46,
+   "text": "Always.",
+   "texts": [
+    "Always.",
+    "Always"
+   ]
+  },
+  {
+   "start": 48.48,
+   "end": 49.2,
+   "text": "Where?",
+   "texts": [
+    "Where?",
+    "Where"
+   ]
+  },
+  {
+   "start": 51.2,
+   "end": 51.9,
+   "text": "Ty.",
+   "texts": [
+    "Ty.",
+    "Tie"
+   ]
+  },
+  {
+   "start": 53.9,
+   "end": 54.62,
+   "text": "Worker.",
+   "texts": [
+    "Worker.",
+    "Worker"
+   ]
+  },
+  {
+   "start": 56.62,
+   "end": 57.4,
+   "text": "Doctor",
+   "texts": [
+    "Doctor",
+    "Dr."
+   ]
+  },
+  {
+   "start": 59.4,
+   "end": 60.18,
+   "text": "Nurse.",
+   "texts": [
+    "Nurse."
+   ]
+  },
+  {
+   "start": 62.18,
+   "end": 62.86,
+   "text": "White.",
+   "texts": [
+    "White.",
+    "White"
+   ]
+  },
+  {
+   "start": 64.88,
+   "end": 65.64,
+   "text": "Shirt.",
+   "texts": [
+    "Shirt.",
+    "Shirt"
+   ]
+  },
+  {
+   "start": 67.66,
+   "end": 68.22,
+   "text": "bus",
+   "texts": [
+    "bus",
+    "Bus"
+   ]
+  },
+  {
+   "start": 70.22,
+   "end": 70.96,
+   "text": "Driver",
+   "texts": [
+    "Driver"
+   ]
+  },
+  {
+   "start": 72.96,
+   "end": 73.68,
+   "text": "woman",
+   "texts": [
+    "woman",
+    "Woman"
+   ]
+  },
+  {
+   "start": 74.68,
+   "end": 75.42,
+   "text": "Women.",
+   "texts": [
+    "Women.",
+    "Women"
+   ]
+  },
+  {
+   "start": 77.42,
+   "end": 78.08,
+   "text": "Blue.",
+   "texts": [
+    "Blue.",
+    "Blue"
+   ]
+  },
+  {
+   "start": 80.06,
+   "end": 80.76,
+   "text": "Dress.",
+   "texts": [
+    "Dress.",
+    "Dress"
+   ]
+  },
+  {
+   "start": 82.76,
+   "end": 83.8,
+   "text": "Police woman.",
+   "texts": [
+    "Police woman.",
+    "Police woman"
+   ]
+  },
+  {
+   "start": 84.8,
+   "end": 85.9,
+   "text": "Police women.",
+   "texts": [
+    "Police women.",
+    "Police women"
+   ]
+  },
+  {
+   "start": 87.9,
+   "end": 88.7,
+   "text": "Yellow.",
+   "texts": [
+    "Yellow.",
+    "Yellow"
+   ]
+  },
+  {
+   "start": 90.7,
+   "end": 91.4,
+   "text": "Child.",
+   "texts": [
+    "Child.",
+    "Child"
+   ]
+  },
+  {
+   "start": 92.54,
+   "end": 93.4,
+   "text": "Children!",
+   "texts": [
+    "Children!",
+    "Children"
+   ]
+  },
+  {
+   "start": 95.4,
+   "end": 95.98,
+   "text": "Pink.",
+   "texts": [
+    "Pink.",
+    "Pink"
+   ]
+  },
+  {
+   "start": 98.02,
+   "end": 98.68,
+   "text": "Toy",
+   "texts": [
+    "Toy"
+   ]
+  },
+  {
+   "start": 100.68,
+   "end": 101.5,
+   "text": "Rabbits.",
+   "texts": [
+    "Rabbits.",
+    "Rabbit"
+   ]
+  },
+  {
+   "start": 103.62,
+   "end": 104.5,
+   "text": "Factory",
+   "texts": [
+    "Factory"
+   ]
+  },
+  {
+   "start": 105.52,
+   "end": 106.46,
+   "text": "Factory",
+   "texts": [
+    "Factory"
+   ]
+  },
+  {
+   "start": 108.46,
+   "end": 109.4,
+   "text": "Hospital",
+   "texts": [
+    "Hospital"
+   ]
+  },
+  {
+   "start": 111.4,
+   "end": 112.4,
+   "text": "Restaurant",
+   "texts": [
+    "Restaurant"
+   ]
+  },
+  {
+   "start": 114.4,
+   "end": 114.8,
+   "text": "Work.",
+   "texts": [
+    "Work.",
+    "Work"
+   ]
+  },
+  {
+   "start": 117.06,
+   "end": 117.74,
+   "text": "People.",
+   "texts": [
+    "People.",
+    "People"
+   ]
+  },
+  {
+   "start": 120.1,
+   "end": 120.82,
+   "text": "There.",
+   "texts": [
+    "There.",
+    "There"
+   ]
+  },
+  {
+   "start": 122.16,
+   "end": 122.88,
+   "text": "photo",
+   "texts": [
+    "photo",
+    "Photo"
+   ]
+  },
+  {
+   "start": 124.0,
+   "end": 124.84,
+   "text": "photograph",
+   "texts": [
+    "photograph"
+   ]
+  },
+  {
+   "start": 126.82,
+   "end": 127.38,
+   "text": "Of",
+   "texts": [
+    "Of",
+    "of"
+   ]
+  },
+  {
+   "start": 129.44,
+   "end": 130.38,
+   "text": "P .E.",
+   "texts": [
+    "PE",
+    "P .E."
+   ]
+  },
+  {
+   "start": 131.48,
+   "end": 133.02,
+   "text": "Physical education",
+   "texts": [
+    "Physical education",
+    "Physical Education"
+   ]
+  },
+  {
+   "start": 135.02,
+   "end": 135.72,
+   "text": "Teach.",
+   "texts": [
+    "Teach.",
+    "Teach"
+   ]
+  },
+  {
+   "start": 137.42,
+   "end": 138.06,
+   "text": "Us.",
+   "texts": [
+    "Us.",
+    "Us"
+   ]
+  },
+  {
+   "start": 138.94,
+   "end": 139.52,
+   "text": "Us.",
+   "texts": [
+    "Us.",
+    "Us"
+   ]
+  },
+  {
+   "start": 141.5,
+   "end": 142.12,
+   "text": "8",
+   "texts": [
+    "8"
+   ]
+  },
+  {
+   "start": 143.72,
+   "end": 144.48,
+   "text": "So...",
+   "texts": [
+    "So...",
+    "So"
+   ]
+  },
+  {
+   "start": 146.48,
+   "end": 147.14,
+   "text": "Pretty.",
+   "texts": [
+    "Pretty.",
+    "Pretty"
+   ]
+  },
+  {
+   "start": 149.14,
+   "end": 149.88,
+   "text": "Only",
+   "texts": [
+    "Only"
+   ]
+  },
+  {
+   "start": 150.92,
+   "end": 152.4,
+   "text": "Exploring the topic.",
+   "texts": [
+    "Exploring the topic.",
+    "Exploring the topic"
+   ]
+  },
+  {
+   "start": 154.6,
+   "end": 155.22,
+   "text": "Busy.",
+   "texts": [
+    "Busy."
+   ]
+  },
+  {
+   "start": 157.22,
+   "end": 157.82,
+   "text": "On.",
+   "texts": [
+    "On.",
+    "On"
+   ]
+  },
+  {
+   "start": 159.82,
+   "end": 160.78,
+   "text": "Saturday",
+   "texts": [
+    "Saturday"
+   ]
+  },
+  {
+   "start": 162.78,
+   "end": 163.76,
+   "text": "basketball",
+   "texts": [
+    "basketball"
+   ]
+  },
+  {
+   "start": 165.74,
+   "end": 166.48,
+   "text": "Noon.",
+   "texts": [
+    "Noon.",
+    "noon"
+   ]
+  },
+  {
+   "start": 168.46,
+   "end": 169.48,
+   "text": "Afternoon.",
+   "texts": [
+    "Afternoon.",
+    "afternoon"
+   ]
+  },
+  {
+   "start": 171.48,
+   "end": 172.28,
+   "text": "Parents.",
+   "texts": [
+    "Parents.",
+    "parent"
+   ]
+  },
+  {
+   "start": 174.3,
+   "end": 175.12,
+   "text": "Visit.",
+   "texts": [
+    "Visit.",
+    "visit"
+   ]
+  },
+  {
+   "start": 177.14,
+   "end": 178.32,
+   "text": "Grandparents.",
+   "texts": [
+    "Grandparents.",
+    "grandparent"
+   ]
+  },
+  {
+   "start": 180.34,
+   "end": 180.9,
+   "text": "Eat!",
+   "texts": [
+    "Eat!",
+    "eat"
+   ]
+  },
+  {
+   "start": 182.92,
+   "end": 183.7,
+   "text": "Watch.",
+   "texts": [
+    "Watch."
+   ]
+  },
+  {
+   "start": 185.72,
+   "end": 186.56,
+   "text": "TV",
+   "texts": [
+    "TV"
+   ]
+  },
+  {
+   "start": 187.56,
+   "end": 188.54,
+   "text": "television",
+   "texts": [
+    "television"
+   ]
+  },
+  {
+   "start": 190.54,
+   "end": 191.24,
+   "text": "Sure.",
+   "texts": [
+    "Sure."
+   ]
+  },
+  {
+   "start": 193.24,
+   "end": 193.96,
+   "text": "Go!",
+   "texts": [
+    "Go!"
+   ]
+  },
+  {
+   "start": 195.94,
+   "end": 196.36,
+   "text": "Park",
+   "texts": [
+    "Park"
+   ]
+  },
+  {
+   "start": 198.64,
+   "end": 199.12,
+   "text": "shop",
+   "texts": [
+    "shop"
+   ]
+  },
+  {
+   "start": 201.38,
+   "end": 202.04,
+   "text": "Walk.",
+   "texts": [
+    "Walk."
+   ]
+  },
+  {
+   "start": 204.06,
+   "end": 204.66,
+   "text": "Live.",
+   "texts": [
+    "Live."
+   ]
+  },
+  {
+   "start": 206.8,
+   "end": 207.62,
+   "text": "Small.",
+   "texts": [
+    "Small."
+   ]
+  },
+  {
+   "start": 208.54,
+   "end": 209.12,
+   "text": "His.",
+   "texts": [
+    "His."
+   ]
+  },
+  {
+   "start": 210.56,
+   "end": 211.18,
+   "text": "him",
+   "texts": [
+    "him"
+   ]
+  },
+  {
+   "start": 213.18,
+   "end": 213.92,
+   "text": "Some.",
+   "texts": [
+    "Some."
+   ]
+  },
+  {
+   "start": 215.92,
+   "end": 216.76,
+   "text": "Some...",
+   "texts": [
+    "Most.",
+    "Some..."
+   ]
+  },
+  {
+   "start": 218.78,
+   "end": 219.5,
+   "text": "There!",
+   "texts": [
+    "There!"
+   ]
+  },
+  {
+   "start": 221.5,
+   "end": 222.22,
+   "text": "There... Text...",
+   "texts": [
+    "Text",
+    "There... Text..."
+   ]
+  },
+  {
+   "start": 224.22,
+   "end": 225.04,
+   "text": "about",
+   "texts": [
+    "about"
+   ]
+  },
+  {
+   "start": 227.06,
+   "end": 227.74,
+   "text": "About...",
+   "texts": [
+    "Tree.",
+    "About..."
+   ]
+  },
+  {
+   "start": 230.3,
+   "end": 231.06,
+   "text": "Show!",
+   "texts": [
+    "Show!"
+   ]
+  },
+  {
+   "start": 233.04,
+   "end": 233.82,
+   "text": "Show...",
+   "texts": [
+    "After",
+    "Show..."
+   ]
+  },
+  {
+   "start": 235.82,
+   "end": 236.56,
+   "text": "After... Them...",
+   "texts": [
+    "them",
+    "After... Them..."
+   ]
+  },
+  {
+   "start": 237.58,
+   "end": 238.12,
+   "text": "them",
+   "texts": [
+    "them"
+   ]
+  },
+  {
+   "start": 240.12,
+   "end": 241.14,
+   "text": "Them... Weekend",
+   "texts": [
+    "We can't.",
+    "Them... Weekend"
+   ]
+  },
+  {
+   "start": 243.14,
+   "end": 243.78,
+   "text": "Dinner!",
+   "texts": [
+    "Dinner!",
+    "Dinner"
+   ]
+  },
+  {
+   "start": 245.8,
+   "end": 246.78,
+   "text": "Something",
+   "texts": [
+    "Something"
+   ]
+  },
+  {
+   "start": 248.46,
+   "end": 249.0,
+   "text": "FER!",
+   "texts": [
+    "FER!",
+    "Fur"
+   ]
+  },
+  {
+   "start": 250.02,
+   "end": 250.54,
+   "text": "Four",
+   "texts": [
+    "4",
+    "Four"
+   ]
+  },
+  {
+   "start": 252.26,
+   "end": 252.86,
+   "text": "Food",
+   "texts": [
+    "Food"
+   ]
+  },
+  {
+   "start": 254.88,
+   "end": 255.62,
+   "text": "Food Set",
+   "texts": [
+    "Set.",
+    "Food Set"
+   ]
+  },
+  {
+   "start": 257.6,
+   "end": 258.3,
+   "text": "Table.",
+   "texts": [
+    "Table.",
+    "Table"
+   ]
+  },
+  {
+   "start": 260.3,
+   "end": 261.06,
+   "text": "Clean.",
+   "texts": [
+    "Clean."
+   ]
+  },
+  {
+   "start": 263.04,
+   "end": 263.26,
+   "text": "Up.",
+   "texts": [
+    "Up."
+   ]
+  },
+  {
+   "start": 265.54,
+   "end": 266.08,
+   "text": "Job!",
+   "texts": [
+    "Job!",
+    "Job."
+   ]
+  },
+  {
+   "start": 268.18,
+   "end": 268.88,
+   "text": "Whose?",
+   "texts": [
+    "Whose?",
+    "Whose."
+   ]
+  },
+  {
+   "start": 270.9,
+   "end": 271.5,
+   "text": "It's...",
+   "texts": [
+    "It's...",
+    "It's."
+   ]
+  },
+  {
+   "start": 273.52,
+   "end": 274.38,
+   "text": "Mrs.",
+   "texts": [
+    "Mrs."
+   ]
+  },
+  {
+   "start": 276.66,
+   "end": 277.4,
+   "text": "Son.",
+   "texts": [
+    "Sun",
+    "Son."
+   ]
+  },
+  {
+   "start": 279.4,
+   "end": 280.12,
+   "text": "Right.",
+   "texts": [
+    "Right.",
+    "Ride."
+   ]
+  },
+  {
+   "start": 282.14,
+   "end": 282.44,
+   "text": "Bike!",
+   "texts": [
+    "Bike!",
+    "Bike."
+   ]
+  },
+  {
+   "start": 283.78,
+   "end": 284.66,
+   "text": "Bicycle.",
+   "texts": [
+    "Bicycle",
+    "Bicycle."
+   ]
+  },
+  {
+   "start": 286.66,
+   "end": 287.32,
+   "text": "Well...",
+   "texts": [
+    "Well...",
+    "Well,"
+   ]
+  },
+  {
+   "start": 288.06,
+   "end": 289.62,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "developing the topic"
+   ]
+  },
+  {
+   "start": 291.8,
+   "end": 292.38,
+   "text": "Or...",
+   "texts": [
+    "Or...",
+    "Or"
+   ]
+  },
+  {
+   "start": 294.7,
+   "end": 295.12,
+   "text": "Me.",
+   "texts": [
+    "Me.",
+    "Me"
+   ]
+  },
+  {
+   "start": 296.26,
+   "end": 296.84,
+   "text": "Me.",
+   "texts": [
+    "Me."
+   ]
+  },
+  {
+   "start": 299.28,
+   "end": 299.92,
+   "text": "Tell",
+   "texts": [
+    "Tell"
+   ]
+  },
+  {
+   "start": 301.92,
+   "end": 302.74,
+   "text": "Sport!",
+   "texts": [
+    "Sport!",
+    "Sport"
+   ]
+  },
+  {
+   "start": 304.78,
+   "end": 305.86,
+   "text": "Sometimes...",
+   "texts": [
+    "Sometimes...",
+    "Sometimes"
+   ]
+  },
+  {
+   "start": 307.98,
+   "end": 308.6,
+   "text": "Film",
+   "texts": [
+    "Film"
+   ]
+  },
+  {
+   "start": 310.6,
+   "end": 311.3,
+   "text": "Home.",
+   "texts": [
+    "Home."
+   ]
+  },
+  {
+   "start": 311.9,
+   "end": 313.62,
+   "text": "Wrapping up the topic.",
+   "texts": [
+    "Wrapping up the topic."
+   ]
+  },
+  {
+   "start": 315.82,
+   "end": 316.6,
+   "text": "Remember",
+   "texts": [
+    "Remember",
+    "Member."
+   ]
+  },
+  {
+   "start": 318.62,
+   "end": 319.66,
+   "text": "Activity.",
+   "texts": [
+    "Activity",
+    "Activity."
+   ]
+  },
+  {
+   "start": 321.64,
+   "end": 322.18,
+   "text": "Math!",
+   "texts": [
+    "Math!",
+    "Math."
+   ]
+  },
+  {
+   "start": 323.42,
+   "end": 324.16,
+   "text": "Maths",
+   "texts": [
+    "Maths"
+   ]
+  },
+  {
+   "start": 326.22,
+   "end": 327.04,
+   "text": "Maths. Study.",
+   "texts": [
+    "Study.",
+    "Maths. Study."
+   ]
+  },
+  {
+   "start": 329.04,
+   "end": 329.8,
+   "text": "Hard.",
+   "texts": [
+    "Hard."
+   ]
+  },
+  {
+   "start": 331.8,
+   "end": 332.58,
+   "text": "Middle.",
+   "texts": [
+    "Middo.",
+    "Middle."
+   ]
+  },
+  {
+   "start": 334.58,
+   "end": 335.32,
+   "text": "Every.",
+   "texts": [
+    "Every",
+    "Every."
+   ]
+  },
+  {
+   "start": 337.32,
+   "end": 337.96,
+   "text": "Day!",
+   "texts": [
+    "Day!",
+    "Day."
+   ]
+  },
+  {
+   "start": 339.96,
+   "end": 340.56,
+   "text": "Look.",
+   "texts": [
+    "Look."
+   ]
+  },
+  {
+   "start": 343.5,
+   "end": 344.18,
+   "text": "High.",
+   "texts": [
+    "Hi!",
+    "High."
+   ]
+  },
+  {
+   "start": 346.18,
+   "end": 346.86,
+   "text": "Lot's.",
+   "texts": [
+    "Lot's.",
+    "Lot."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "book": "grade7-vol2",
+ "unit": 12,
+ "file": "Unit_12.mp3",
+ "duration": 167.079,
+ "bursts": [
+  {
+   "start": 0.2,
+   "end": 0.72,
+   "text": "Units 12.",
+   "texts": [
+    "Units 12.",
+    "Unit"
+   ]
+  },
+  {
+   "start": 0.9,
+   "end": 1.58,
+   "text": "minutes 12.",
+   "texts": [
+    "minutes 12.",
+    "12."
+   ]
+  },
+  {
+   "start": 2.56,
+   "end": 4.5,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic."
+   ]
+  },
+  {
+   "start": 6.74,
+   "end": 7.48,
+   "text": "Drama.",
+   "texts": [
+    "Drama."
+   ]
+  },
+  {
+   "start": 9.48,
+   "end": 10.48,
+   "text": "Newspaper.",
+   "texts": [
+    "newspaper",
+    "Newspaper."
+   ]
+  },
+  {
+   "start": 12.48,
+   "end": 13.14,
+   "text": "Cheer!",
+   "texts": [
+    "Cheer!",
+    "Cheer."
+   ]
+  },
+  {
+   "start": 15.16,
+   "end": 15.84,
+   "text": "Shoot.",
+   "texts": [
+    "Shoot."
+   ]
+  },
+  {
+   "start": 17.88,
+   "end": 18.8,
+   "text": "Practice.",
+   "texts": [
+    "Practice."
+   ]
+  },
+  {
+   "start": 20.0,
+   "end": 20.62,
+   "text": "Whole.",
+   "texts": [
+    "Oh",
+    "Whole."
+   ]
+  },
+  {
+   "start": 22.58,
+   "end": 22.88,
+   "text": "Kick.",
+   "texts": [
+    "kick",
+    "Kick."
+   ]
+  },
+  {
+   "start": 25.38,
+   "end": 25.96,
+   "text": "Fail.",
+   "texts": [
+    "Fail."
+   ]
+  },
+  {
+   "start": 27.96,
+   "end": 28.64,
+   "text": "True.",
+   "texts": [
+    "True."
+   ]
+  },
+  {
+   "start": 30.68,
+   "end": 31.52,
+   "text": "skill",
+   "texts": [
+    "skill"
+   ]
+  },
+  {
+   "start": 33.52,
+   "end": 34.18,
+   "text": "Teamwork.",
+   "texts": [
+    "Teamwork.",
+    "Skill"
+   ]
+  },
+  {
+   "start": 36.58,
+   "end": 37.22,
+   "text": "Player.",
+   "texts": [
+    "Player.",
+    "Player"
+   ]
+  },
+  {
+   "start": 39.98,
+   "end": 41.58,
+   "text": "Exploring the topic.",
+   "texts": [
+    "Exploring the topic.",
+    "Exploring the topic"
+   ]
+  },
+  {
+   "start": 43.8,
+   "end": 44.62,
+   "text": "Taxi",
+   "texts": [
+    "Taxi"
+   ]
+  },
+  {
+   "start": 46.34,
+   "end": 47.36,
+   "text": "Paper cut.",
+   "texts": [
+    "Paper cut.",
+    "Paper Cut"
+   ]
+  },
+  {
+   "start": 48.52,
+   "end": 49.32,
+   "text": "Divide.",
+   "texts": [
+    "Divide.",
+    "Divide"
+   ]
+  },
+  {
+   "start": 51.48,
+   "end": 52.12,
+   "text": "Become.",
+   "texts": [
+    "Become.",
+    "Become"
+   ]
+  },
+  {
+   "start": 54.1,
+   "end": 54.96,
+   "text": "Teammate.",
+   "texts": [
+    "Teammate.",
+    "Teammate"
+   ]
+  },
+  {
+   "start": 57.02,
+   "end": 57.68,
+   "text": "Heart.",
+   "texts": [
+    "Heart.",
+    "Heart"
+   ]
+  },
+  {
+   "start": 59.7,
+   "end": 60.4,
+   "text": "Close.",
+   "texts": [
+    "Close.",
+    "Close"
+   ]
+  },
+  {
+   "start": 62.04,
+   "end": 62.7,
+   "text": "Close.",
+   "texts": [
+    "Close.",
+    "Close"
+   ]
+  },
+  {
+   "start": 64.52,
+   "end": 65.36,
+   "text": "Improve.",
+   "texts": [
+    "Improve.",
+    "Improve"
+   ]
+  },
+  {
+   "start": 67.24,
+   "end": 67.98,
+   "text": "Hero",
+   "texts": [
+    "Hero"
+   ]
+  },
+  {
+   "start": 70.0,
+   "end": 70.84,
+   "text": "Engineer.",
+   "texts": [
+    "Engineer.",
+    "Engineer"
+   ]
+  },
+  {
+   "start": 72.84,
+   "end": 73.66,
+   "text": "Company",
+   "texts": [
+    "Company"
+   ]
+  },
+  {
+   "start": 75.64,
+   "end": 76.6,
+   "text": "Villager",
+   "texts": [
+    "Villager"
+   ]
+  },
+  {
+   "start": 78.62,
+   "end": 79.42,
+   "text": "tasty",
+   "texts": [
+    "tasty",
+    "Tasty"
+   ]
+  },
+  {
+   "start": 80.58,
+   "end": 81.52,
+   "text": "Means.",
+   "texts": [
+    "Means.",
+    "Means"
+   ]
+  },
+  {
+   "start": 83.36,
+   "end": 84.12,
+   "text": "LOS!",
+   "texts": [
+    "LOS!"
+   ]
+  },
+  {
+   "start": 86.14,
+   "end": 86.76,
+   "text": "Taste.",
+   "texts": [
+    "Taste.",
+    "taste"
+   ]
+  },
+  {
+   "start": 88.96,
+   "end": 89.1,
+   "text": "Difficult.",
+   "texts": [
+    "Difficult."
+   ]
+  },
+  {
+   "start": 89.28,
+   "end": 89.94,
+   "text": "difficulty.",
+   "texts": [
+    "difficulty.",
+    "difficulty"
+   ]
+  },
+  {
+   "start": 91.68,
+   "end": 92.42,
+   "text": "Voice.",
+   "texts": [
+    "Voice.",
+    "voice"
+   ]
+  },
+  {
+   "start": 94.42,
+   "end": 95.36,
+   "text": "Proudly.",
+   "texts": [
+    "Proudly.",
+    "proudly"
+   ]
+  },
+  {
+   "start": 97.34,
+   "end": 98.18,
+   "text": "Painting",
+   "texts": [
+    "Painting",
+    "painting"
+   ]
+  },
+  {
+   "start": 100.16,
+   "end": 101.04,
+   "text": "Discuss.",
+   "texts": [
+    "Discuss.",
+    "discuss"
+   ]
+  },
+  {
+   "start": 102.78,
+   "end": 103.66,
+   "text": "Writing.",
+   "texts": [
+    "Writing.",
+    "writing"
+   ]
+  },
+  {
+   "start": 104.76,
+   "end": 105.5,
+   "text": "sound",
+   "texts": [
+    "sound"
+   ]
+  },
+  {
+   "start": 107.52,
+   "end": 108.34,
+   "text": "Soccer",
+   "texts": [
+    "Soccer"
+   ]
+  },
+  {
+   "start": 110.34,
+   "end": 111.1,
+   "text": "channel",
+   "texts": [
+    "channel",
+    "Channel"
+   ]
+  },
+  {
+   "start": 113.1,
+   "end": 113.78,
+   "text": "Tunnel",
+   "texts": [
+    "Tunnel"
+   ]
+  },
+  {
+   "start": 115.78,
+   "end": 116.42,
+   "text": "Difficult.",
+   "texts": [
+    "Difficult.",
+    "Difficult"
+   ]
+  },
+  {
+   "start": 118.68,
+   "end": 119.62,
+   "text": "Project",
+   "texts": [
+    "Project"
+   ]
+  },
+  {
+   "start": 121.62,
+   "end": 122.36,
+   "text": "British",
+   "texts": [
+    "British"
+   ]
+  },
+  {
+   "start": 124.1,
+   "end": 125.64,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "Developing the topic"
+   ]
+  },
+  {
+   "start": 127.88,
+   "end": 128.62,
+   "text": "Dream",
+   "texts": [
+    "Dream"
+   ]
+  },
+  {
+   "start": 130.3,
+   "end": 131.2,
+   "text": "support",
+   "texts": [
+    "support"
+   ]
+  },
+  {
+   "start": 133.0,
+   "end": 133.44,
+   "text": "Shark.",
+   "texts": [
+    "Shark.",
+    "chalk"
+   ]
+  },
+  {
+   "start": 135.7,
+   "end": 136.42,
+   "text": "Copy.",
+   "texts": [
+    "Copy.",
+    "copy"
+   ]
+  },
+  {
+   "start": 138.88,
+   "end": 139.5,
+   "text": "Task.",
+   "texts": [
+    "Task.",
+    "task"
+   ]
+  },
+  {
+   "start": 140.82,
+   "end": 142.6,
+   "text": "Wrapping up the topic.",
+   "texts": [
+    "Wrapping up the topic.",
+    "wrapping up the"
+   ]
+  },
+  {
+   "start": 144.84,
+   "end": 145.5,
+   "text": "goal",
+   "texts": [
+    "Go!",
+    "goal"
+   ]
+  },
+  {
+   "start": 147.7,
+   "end": 148.3,
+   "text": "Face.",
+   "texts": [
+    "Face.",
+    "face"
+   ]
+  },
+  {
+   "start": 150.36,
+   "end": 150.94,
+   "text": "Trust.",
+   "texts": [
+    "Trust.",
+    "trust"
+   ]
+  },
+  {
+   "start": 152.58,
+   "end": 153.76,
+   "text": "Hard working.",
+   "texts": [
+    "Hard working.",
+    "hardworking"
+   ]
+  },
+  {
+   "start": 156.14,
+   "end": 156.96,
+   "text": "lunch",
+   "texts": [
+    "lunch"
+   ]
+  },
+  {
+   "start": 158.98,
+   "end": 159.94,
+   "text": "Rainbow",
+   "texts": [
+    "Rainbow"
+   ]
+  },
+  {
+   "start": 161.94,
+   "end": 162.58,
+   "text": "Mistake.",
+   "texts": [
+    "Mistake."
+   ]
+  },
+  {
+   "start": 165.3,
+   "end": 165.96,
+   "text": "Peace.",
+   "texts": [
+    "Peace.",
+    "Peace"
+   ]
+  }
+ ]
+}

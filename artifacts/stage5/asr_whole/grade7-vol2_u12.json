@@ -1,0 +1,366 @@
+{
+ "book": "grade7-vol2",
+ "unit": 12,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.8,
+   "text": "Unit"
+  },
+  {
+   "start": 0.8,
+   "end": 1.8,
+   "text": "12."
+  },
+  {
+   "start": 2.8,
+   "end": 3.3,
+   "text": "Preparing"
+  },
+  {
+   "start": 3.3,
+   "end": 3.84,
+   "text": "for"
+  },
+  {
+   "start": 3.84,
+   "end": 4.12,
+   "text": "the"
+  },
+  {
+   "start": 4.12,
+   "end": 5.0,
+   "text": "topic."
+  },
+  {
+   "start": 6.84,
+   "end": 7.52,
+   "text": "Drama."
+  },
+  {
+   "start": 9.66,
+   "end": 10.46,
+   "text": "Newspaper."
+  },
+  {
+   "start": 12.82,
+   "end": 14.22,
+   "text": "Cheer."
+  },
+  {
+   "start": 15.52,
+   "end": 16.12,
+   "text": "Shoot."
+  },
+  {
+   "start": 18.26,
+   "end": 18.78,
+   "text": "Practice."
+  },
+  {
+   "start": 20.06,
+   "end": 20.9,
+   "text": "Whole."
+  },
+  {
+   "start": 22.68,
+   "end": 23.46,
+   "text": "Kick."
+  },
+  {
+   "start": 25.34,
+   "end": 26.06,
+   "text": "Fail."
+  },
+  {
+   "start": 28.06,
+   "end": 28.68,
+   "text": "True."
+  },
+  {
+   "start": 33.56,
+   "end": 34.96,
+   "text": "Skill"
+  },
+  {
+   "start": 34.96,
+   "end": 36.36,
+   "text": "Teamwork"
+  },
+  {
+   "start": 36.36,
+   "end": 38.32,
+   "text": "Player"
+  },
+  {
+   "start": 39.8,
+   "end": 40.8,
+   "text": "Exploring"
+  },
+  {
+   "start": 40.8,
+   "end": 41.16,
+   "text": "the"
+  },
+  {
+   "start": 41.16,
+   "end": 43.36,
+   "text": "topic"
+  },
+  {
+   "start": 43.36,
+   "end": 44.96,
+   "text": "Taxi"
+  },
+  {
+   "start": 44.96,
+   "end": 46.82,
+   "text": "Paper"
+  },
+  {
+   "start": 46.82,
+   "end": 48.3,
+   "text": "Cut"
+  },
+  {
+   "start": 48.3,
+   "end": 50.7,
+   "text": "Divide"
+  },
+  {
+   "start": 50.7,
+   "end": 53.46,
+   "text": "Become"
+  },
+  {
+   "start": 53.46,
+   "end": 55.98,
+   "text": "Teammate"
+  },
+  {
+   "start": 55.98,
+   "end": 58.04,
+   "text": "Heart"
+  },
+  {
+   "start": 58.04,
+   "end": 61.24,
+   "text": "Close"
+  },
+  {
+   "start": 61.24,
+   "end": 62.88,
+   "text": "Close"
+  },
+  {
+   "start": 62.88,
+   "end": 65.46,
+   "text": "Improve"
+  },
+  {
+   "start": 65.46,
+   "end": 67.98,
+   "text": "Hero"
+  },
+  {
+   "start": 69.7,
+   "end": 71.1,
+   "text": "Engineer"
+  },
+  {
+   "start": 72.66,
+   "end": 74.06,
+   "text": "Company"
+  },
+  {
+   "start": 76.74,
+   "end": 77.44,
+   "text": "Villager"
+  },
+  {
+   "start": 78.14,
+   "end": 79.54,
+   "text": "Tasty"
+  },
+  {
+   "start": 79.54,
+   "end": 81.56,
+   "text": "Means"
+  },
+  {
+   "start": 84.26,
+   "end": 85.66,
+   "text": "loss"
+  },
+  {
+   "start": 85.66,
+   "end": 87.06,
+   "text": "taste"
+  },
+  {
+   "start": 87.06,
+   "end": 90.28,
+   "text": "difficulty"
+  },
+  {
+   "start": 90.28,
+   "end": 92.82,
+   "text": "voice"
+  },
+  {
+   "start": 94.38,
+   "end": 95.58,
+   "text": "proudly"
+  },
+  {
+   "start": 95.58,
+   "end": 98.2,
+   "text": "painting"
+  },
+  {
+   "start": 98.2,
+   "end": 101.46,
+   "text": "discuss"
+  },
+  {
+   "start": 101.46,
+   "end": 103.94,
+   "text": "writing"
+  },
+  {
+   "start": 103.94,
+   "end": 106.0,
+   "text": "sound"
+  },
+  {
+   "start": 106.0,
+   "end": 108.5,
+   "text": "Soccer"
+  },
+  {
+   "start": 108.5,
+   "end": 112.38,
+   "text": "Channel"
+  },
+  {
+   "start": 113.28,
+   "end": 114.12,
+   "text": "Tunnel"
+  },
+  {
+   "start": 114.12,
+   "end": 118.54,
+   "text": "Difficult"
+  },
+  {
+   "start": 118.54,
+   "end": 120.22,
+   "text": "Project"
+  },
+  {
+   "start": 120.22,
+   "end": 122.36,
+   "text": "British"
+  },
+  {
+   "start": 124.16,
+   "end": 125.0,
+   "text": "Developing"
+  },
+  {
+   "start": 125.0,
+   "end": 125.28,
+   "text": "the"
+  },
+  {
+   "start": 125.28,
+   "end": 127.3,
+   "text": "topic"
+  },
+  {
+   "start": 127.3,
+   "end": 128.98,
+   "text": "Dream"
+  },
+  {
+   "start": 128.98,
+   "end": 131.26,
+   "text": "support"
+  },
+  {
+   "start": 131.26,
+   "end": 134.82,
+   "text": "chalk"
+  },
+  {
+   "start": 134.82,
+   "end": 137.08,
+   "text": "copy"
+  },
+  {
+   "start": 137.08,
+   "end": 139.7,
+   "text": "task"
+  },
+  {
+   "start": 139.7,
+   "end": 141.42,
+   "text": "wrapping"
+  },
+  {
+   "start": 141.42,
+   "end": 141.94,
+   "text": "up"
+  },
+  {
+   "start": 141.94,
+   "end": 144.1,
+   "text": "the"
+  },
+  {
+   "start": 144.1,
+   "end": 144.1,
+   "text": "topic"
+  },
+  {
+   "start": 144.1,
+   "end": 145.86,
+   "text": "goal"
+  },
+  {
+   "start": 145.86,
+   "end": 148.74,
+   "text": "face"
+  },
+  {
+   "start": 148.74,
+   "end": 151.44,
+   "text": "trust"
+  },
+  {
+   "start": 151.44,
+   "end": 154.2,
+   "text": "hardworking"
+  },
+  {
+   "start": 157.14,
+   "end": 158.54,
+   "text": "Lunch"
+  },
+  {
+   "start": 158.54,
+   "end": 159.94,
+   "text": "Rainbow"
+  },
+  {
+   "start": 162.96,
+   "end": 164.36,
+   "text": "Mistake"
+  },
+  {
+   "start": 165.3,
+   "end": 166.28,
+   "text": "Peace"
+  }
+ ]
+}

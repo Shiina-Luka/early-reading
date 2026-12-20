@@ -1,0 +1,750 @@
+{
+ "book": "grade7-vol1",
+ "unit": 4,
+ "file": "Unit_4.mp3",
+ "duration": 227.918,
+ "bursts": [
+  {
+   "start": 0.46,
+   "end": 1.72,
+   "text": "Unit 4.",
+   "texts": [
+    "Unit 4",
+    "Unit 4."
+   ]
+  },
+  {
+   "start": 2.48,
+   "end": 4.34,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic.",
+    "Preparing for the topic"
+   ]
+  },
+  {
+   "start": 6.56,
+   "end": 7.3,
+   "text": "Sun",
+   "texts": [
+    "Sun"
+   ]
+  },
+  {
+   "start": 9.32,
+   "end": 10.18,
+   "text": "Spring.",
+   "texts": [
+    "Spring.",
+    "Spring"
+   ]
+  },
+  {
+   "start": 12.18,
+   "end": 12.92,
+   "text": "Summer",
+   "texts": [
+    "Summer"
+   ]
+  },
+  {
+   "start": 14.92,
+   "end": 15.66,
+   "text": "Awesome.",
+   "texts": [
+    "Awesome.",
+    "Autumn"
+   ]
+  },
+  {
+   "start": 17.66,
+   "end": 18.38,
+   "text": "Winter.",
+   "texts": [
+    "Winter.",
+    "Winter"
+   ]
+  },
+  {
+   "start": 20.42,
+   "end": 21.06,
+   "text": "Hot.",
+   "texts": [
+    "Hot.",
+    "Hot"
+   ]
+  },
+  {
+   "start": 23.06,
+   "end": 23.7,
+   "text": "Cool.",
+   "texts": [
+    "Cool.",
+    "Cool"
+   ]
+  },
+  {
+   "start": 25.68,
+   "end": 26.44,
+   "text": "Cold.",
+   "texts": [
+    "Cold.",
+    "Cold"
+   ]
+  },
+  {
+   "start": 28.44,
+   "end": 29.2,
+   "text": "Warm.",
+   "texts": [
+    "Warm.",
+    "Warm"
+   ]
+  },
+  {
+   "start": 31.22,
+   "end": 32.08,
+   "text": "Snow.",
+   "texts": [
+    "Snow.",
+    "Snow"
+   ]
+  },
+  {
+   "start": 34.08,
+   "end": 35.1,
+   "text": "Snowman.",
+   "texts": [
+    "Snowman.",
+    "Snow man"
+   ]
+  },
+  {
+   "start": 37.1,
+   "end": 37.86,
+   "text": "Sunny",
+   "texts": [
+    "Sunny"
+   ]
+  },
+  {
+   "start": 39.86,
+   "end": 40.62,
+   "text": "Today.",
+   "texts": [
+    "Today.",
+    "Today"
+   ]
+  },
+  {
+   "start": 42.6,
+   "end": 43.12,
+   "text": "Pick Nick.",
+   "texts": [
+    "Pick Nick."
+   ]
+  },
+  {
+   "start": 45.34,
+   "end": 46.04,
+   "text": "Weather.",
+   "texts": [
+    "Weather.",
+    "Weather"
+   ]
+  },
+  {
+   "start": 48.04,
+   "end": 49.0,
+   "text": "Season",
+   "texts": [
+    "Season"
+   ]
+  },
+  {
+   "start": 51.0,
+   "end": 51.76,
+   "text": "Why?",
+   "texts": [
+    "Why?",
+    "Y"
+   ]
+  },
+  {
+   "start": 53.76,
+   "end": 54.52,
+   "text": "Rain.",
+   "texts": [
+    "Rain.",
+    "Rain"
+   ]
+  },
+  {
+   "start": 56.5,
+   "end": 57.26,
+   "text": "Dry.",
+   "texts": [
+    "Dry.",
+    "Dry"
+   ]
+  },
+  {
+   "start": 59.26,
+   "end": 60.26,
+   "text": "Badminton.",
+   "texts": [
+    "Badminton.",
+    "Badminton"
+   ]
+  },
+  {
+   "start": 62.26,
+   "end": 63.16,
+   "text": "Baseball.",
+   "texts": [
+    "Baseball.",
+    "Baseball"
+   ]
+  },
+  {
+   "start": 65.34,
+   "end": 66.0,
+   "text": "Phone",
+   "texts": [
+    "Phone"
+   ]
+  },
+  {
+   "start": 66.98,
+   "end": 67.72,
+   "text": "Shoe",
+   "texts": [
+    "Shoe"
+   ]
+  },
+  {
+   "start": 68.92,
+   "end": 69.78,
+   "text": "Shoe Sorry",
+   "texts": [
+    "Sorry.",
+    "Shoe Sorry"
+   ]
+  },
+  {
+   "start": 71.34,
+   "end": 72.02,
+   "text": "homework",
+   "texts": [
+    "homework"
+   ]
+  },
+  {
+   "start": 73.72,
+   "end": 74.08,
+   "text": "Hope.",
+   "texts": [
+    "Hope.",
+    "Hope"
+   ]
+  },
+  {
+   "start": 75.42,
+   "end": 76.9,
+   "text": "Exploring the topic",
+   "texts": [
+    "Exploring the topic"
+   ]
+  },
+  {
+   "start": 79.1,
+   "end": 79.94,
+   "text": "Yo-yo.",
+   "texts": [
+    "Yo-yo."
+   ]
+  },
+  {
+   "start": 81.94,
+   "end": 82.64,
+   "text": "Long.",
+   "texts": [
+    "Long.",
+    "Long"
+   ]
+  },
+  {
+   "start": 84.64,
+   "end": 85.42,
+   "text": "Cloudy",
+   "texts": [
+    "Cloudy"
+   ]
+  },
+  {
+   "start": 87.4,
+   "end": 88.38,
+   "text": "Cloudy Outdoors",
+   "texts": [
+    "Outdoors.",
+    "Cloudy Outdoors"
+   ]
+  },
+  {
+   "start": 90.4,
+   "end": 91.16,
+   "text": "Rainy",
+   "texts": [
+    "Rainy"
+   ]
+  },
+  {
+   "start": 93.16,
+   "end": 94.12,
+   "text": "indoors",
+   "texts": [
+    "indoors"
+   ]
+  },
+  {
+   "start": 96.28,
+   "end": 97.22,
+   "text": "Exercise",
+   "texts": [
+    "Exercise"
+   ]
+  },
+  {
+   "start": 99.22,
+   "end": 99.66,
+   "text": "Health.",
+   "texts": [
+    "Health.",
+    "Health"
+   ]
+  },
+  {
+   "start": 101.84,
+   "end": 102.12,
+   "text": "tip",
+   "texts": [
+    "tip",
+    "Tip"
+   ]
+  },
+  {
+   "start": 104.38,
+   "end": 105.1,
+   "text": "Right.",
+   "texts": [
+    "Right.",
+    "Right"
+   ]
+  },
+  {
+   "start": 106.6,
+   "end": 107.4,
+   "text": "Clothes.",
+   "texts": [
+    "Clothes.",
+    "Clothes"
+   ]
+  },
+  {
+   "start": 108.4,
+   "end": 109.12,
+   "text": "Clothes.",
+   "texts": [
+    "Clothes.",
+    "Clothes"
+   ]
+  },
+  {
+   "start": 111.12,
+   "end": 112.08,
+   "text": "Importance.",
+   "texts": [
+    "Importance.",
+    "Important"
+   ]
+  },
+  {
+   "start": 114.08,
+   "end": 114.86,
+   "text": "Important",
+   "texts": [
+    "before",
+    "Important"
+   ]
+  },
+  {
+   "start": 116.84,
+   "end": 117.56,
+   "text": "Team!",
+   "texts": [
+    "Team!",
+    "Team"
+   ]
+  },
+  {
+   "start": 119.56,
+   "end": 120.12,
+   "text": "Give!",
+   "texts": [
+    "Give!",
+    "Give"
+   ]
+  },
+  {
+   "start": 122.24,
+   "end": 122.58,
+   "text": "Keep!",
+   "texts": [
+    "Keep!",
+    "Keep"
+   ]
+  },
+  {
+   "start": 124.8,
+   "end": 125.52,
+   "text": "Pass!",
+   "texts": [
+    "Pass!",
+    "Pass"
+   ]
+  },
+  {
+   "start": 127.56,
+   "end": 128.22,
+   "text": "win",
+   "texts": [
+    "win",
+    "Win"
+   ]
+  },
+  {
+   "start": 130.22,
+   "end": 130.88,
+   "text": "Wish.",
+   "texts": [
+    "Wish.",
+    "Wish"
+   ]
+  },
+  {
+   "start": 133.06,
+   "end": 133.64,
+   "text": "Feel",
+   "texts": [
+    "Feel"
+   ]
+  },
+  {
+   "start": 135.66,
+   "end": 136.52,
+   "text": "Star",
+   "texts": [
+    "Star"
+   ]
+  },
+  {
+   "start": 138.26,
+   "end": 139.08,
+   "text": "Use",
+   "texts": [
+    "Use",
+    "use"
+   ]
+  },
+  {
+   "start": 140.12,
+   "end": 140.86,
+   "text": "use",
+   "texts": [
+    "use"
+   ]
+  },
+  {
+   "start": 142.92,
+   "end": 143.32,
+   "text": "Grape!",
+   "texts": [
+    "Grape!",
+    "grape"
+   ]
+  },
+  {
+   "start": 145.74,
+   "end": 146.32,
+   "text": "Fast.",
+   "texts": [
+    "Fast.",
+    "fast"
+   ]
+  },
+  {
+   "start": 148.68,
+   "end": 149.24,
+   "text": "Feed.",
+   "texts": [
+    "Feed.",
+    "feed"
+   ]
+  },
+  {
+   "start": 151.26,
+   "end": 151.9,
+   "text": "Bird.",
+   "texts": [
+    "Bird.",
+    "bird"
+   ]
+  },
+  {
+   "start": 153.9,
+   "end": 154.54,
+   "text": "Red.",
+   "texts": [
+    "Red.",
+    "red"
+   ]
+  },
+  {
+   "start": 156.56,
+   "end": 157.2,
+   "text": "Lake.",
+   "texts": [
+    "Lake.",
+    "lake"
+   ]
+  },
+  {
+   "start": 158.16,
+   "end": 159.74,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "developing the"
+   ]
+  },
+  {
+   "start": 161.92,
+   "end": 162.86,
+   "text": "Tai Chi",
+   "texts": [
+    "Tai Chi"
+   ]
+  },
+  {
+   "start": 164.86,
+   "end": 165.46,
+   "text": "When?",
+   "texts": [
+    "When?",
+    "Wen"
+   ]
+  },
+  {
+   "start": 167.46,
+   "end": 168.22,
+   "text": "Ski.",
+   "texts": [
+    "Ski.",
+    "Ski"
+   ]
+  },
+  {
+   "start": 170.22,
+   "end": 171.2,
+   "text": "Home town.",
+   "texts": [
+    "Home town.",
+    "Home Town"
+   ]
+  },
+  {
+   "start": 173.2,
+   "end": 173.94,
+   "text": "Travel.",
+   "texts": [
+    "Travel.",
+    "Travel"
+   ]
+  },
+  {
+   "start": 175.92,
+   "end": 176.84,
+   "text": "Mountain.",
+   "texts": [
+    "Mountain.",
+    "Mountain"
+   ]
+  },
+  {
+   "start": 178.82,
+   "end": 179.52,
+   "text": "Turn.",
+   "texts": [
+    "Turn.",
+    "Turn"
+   ]
+  },
+  {
+   "start": 181.52,
+   "end": 182.32,
+   "text": "Move.",
+   "texts": [
+    "Move.",
+    "Move"
+   ]
+  },
+  {
+   "start": 183.3,
+   "end": 184.14,
+   "text": "Wrapping up the top.",
+   "texts": [
+    "Wrapping up the top.",
+    "Wrapping up"
+   ]
+  },
+  {
+   "start": 184.44,
+   "end": 185.02,
+   "text": "up the topic.",
+   "texts": [
+    "up the topic.",
+    "the topic"
+   ]
+  },
+  {
+   "start": 187.26,
+   "end": 188.14,
+   "text": "Survey",
+   "texts": [
+    "Survey"
+   ]
+  },
+  {
+   "start": 190.14,
+   "end": 190.72,
+   "text": "week",
+   "texts": [
+    "week",
+    "weak"
+   ]
+  },
+  {
+   "start": 192.74,
+   "end": 193.38,
+   "text": "hour",
+   "texts": [
+    "hour",
+    "our"
+   ]
+  },
+  {
+   "start": 195.36,
+   "end": 196.18,
+   "text": "result",
+   "texts": [
+    "result"
+   ]
+  },
+  {
+   "start": 198.2,
+   "end": 198.58,
+   "text": "Cap.",
+   "texts": [
+    "Cap.",
+    "cap"
+   ]
+  },
+  {
+   "start": 200.8,
+   "end": 201.44,
+   "text": "Pear",
+   "texts": [
+    "Pear",
+    "pair"
+   ]
+  },
+  {
+   "start": 203.46,
+   "end": 204.34,
+   "text": "shorts",
+   "texts": [
+    "shorts"
+   ]
+  },
+  {
+   "start": 206.36,
+   "end": 207.08,
+   "text": "Zoo.",
+   "texts": [
+    "Zoo.",
+    "zoo"
+   ]
+  },
+  {
+   "start": 209.1,
+   "end": 209.86,
+   "text": "Wind",
+   "texts": [
+    "Wind",
+    "wind"
+   ]
+  },
+  {
+   "start": 211.58,
+   "end": 212.14,
+   "text": "Leg.",
+   "texts": [
+    "Leg.",
+    "leg"
+   ]
+  },
+  {
+   "start": 214.78,
+   "end": 215.5,
+   "text": "Race!",
+   "texts": [
+    "Race!",
+    "race"
+   ]
+  },
+  {
+   "start": 217.76,
+   "end": 218.58,
+   "text": "Side.",
+   "texts": [
+    "Side."
+   ]
+  },
+  {
+   "start": 220.46,
+   "end": 221.18,
+   "text": "Even.",
+   "texts": [
+    "Even",
+    "Even."
+   ]
+  },
+  {
+   "start": 223.7,
+   "end": 224.36,
+   "text": "Right.",
+   "texts": [
+    "Right."
+   ]
+  },
+  {
+   "start": 226.9,
+   "end": 227.56,
+   "text": "Down. And...",
+   "texts": [
+    "Down.",
+    "Down. And..."
+   ]
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T06:43:40.720Z",
-  "executablePath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\EarlyReading.exe",
-  "appDir": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app",
+  "generatedAt": "2026-12-20T04:26:30.216Z",
+  "executablePath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\EarlyReading-verify-020\\EarlyReading.exe",
+  "appDir": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\EarlyReading-verify-020",
   "testEnv": {
     "EARLY_READING_E2E": "1",
     "EARLY_READING_TEST_USER_DATA": "not set",
@@ -13,11 +13,11 @@
     "envKeys": [
       "ALLUSERSPROFILE",
       "APPDATA",
+      "COMMONPROGRAMFILES",
+      "COMMONPROGRAMFILES(X86)",
+      "COMMONPROGRAMW6432",
       "COMPUTERNAME",
-      "ComSpec",
-      "CommonProgramFiles",
-      "CommonProgramFiles(x86)",
-      "CommonProgramW6432",
+      "COMSPEC",
       "EARLY_READING_E2E",
       "ELECTRON_DISABLE_SECURITY_WARNINGS",
       "HOMEDRIVE",
@@ -31,22 +31,22 @@
       "PROCESSOR_IDENTIFIER",
       "PROCESSOR_LEVEL",
       "PROCESSOR_REVISION",
+      "PROGRAMDATA",
+      "PROGRAMFILES",
+      "PROGRAMFILES(X86)",
+      "PROGRAMW6432",
       "PUBLIC",
       "Path",
-      "ProgramData",
-      "ProgramFiles",
-      "ProgramFiles(x86)",
-      "ProgramW6432",
       "SESSIONNAME",
-      "SystemDrive",
-      "SystemRoot",
+      "SYSTEMDRIVE",
+      "SYSTEMROOT",
       "TEMP",
       "TMP",
       "USERDOMAIN",
       "USERDOMAIN_ROAMINGPROFILE",
       "USERNAME",
       "USERPROFILE",
-      "windir"
+      "WINDIR"
     ]
   },
   "expectedDefaultUserDataExistedBeforeLaunch": false,
@@ -58,9 +58,9 @@
   "main": {
     "isPackaged": true,
     "appName": "@early-reading/desktop",
-    "appPath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\resources\\app.asar",
-    "exePath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\EarlyReading.exe",
-    "resourcesPath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\resources",
+    "appPath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\EarlyReading-verify-020\\resources\\app.asar",
+    "exePath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\EarlyReading-verify-020\\EarlyReading.exe",
+    "resourcesPath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\EarlyReading-verify-020\\resources",
     "userDataPath": "C:\\Users\\Wuyu\\AppData\\Roaming\\@early-reading/desktop",
     "versions": {
       "electron": "45.8.2",
@@ -68,11 +68,11 @@
       "node": "24.24.0"
     }
   },
-  "processId": 9384,
+  "processId": 29980,
   "firstWindow": {
-    "url": "file:///C:/Users/Wuyu/AppData/Local/Temp/early-reading-install-verify/app/resources/app.asar/dist/renderer/index.html",
-    "title": "Unit 1–6 · 早读跟读词汇",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) @early-reading/desktop/1.0.0 Chrome/156.0.8078.159 Electron/45.8.2 Safari/537.36"
+    "url": "file:///C:/Users/Wuyu/AppData/Local/Temp/EarlyReading-verify-020/resources/app.asar/dist/renderer/index.html",
+    "title": "九年级上册 · Unit 1–6 · 早读跟读词汇",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) @early-reading/desktop/0.2.0-beta.1 Chrome/156.0.8078.159 Electron/45.8.2 Safari/537.36"
   },
   "bootstrap": {
     "e2e": true,
@@ -151,7 +151,29 @@
       5,
       6
     ],
-    "metaBook": "新仁爱英语 九年级上册（2026秋）"
+    "metaBook": "新仁爱英语 九年级上册（2026秋）",
+    "books": [
+      {
+        "id": "grade7-vol1",
+        "words": 603
+      },
+      {
+        "id": "grade7-vol2",
+        "words": 423
+      },
+      {
+        "id": "grade8-vol1",
+        "words": 525
+      },
+      {
+        "id": "grade8-vol2",
+        "words": 399
+      },
+      {
+        "id": "grade9-vol1",
+        "words": 263
+      }
+    ]
   },
   "offline": {
     "cdpOfflineEmulation": true,
@@ -176,13 +198,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
           "currentTime": 12.6,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "1"
+          "sourceKey": "grade9-vol1:1"
         },
         "loop": {
           "active": false,
@@ -209,13 +236,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
-          "currentTime": 13.76939,
+          "currentTime": 13.774657,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "1"
+          "sourceKey": "grade9-vol1:1"
         },
         "loop": {
           "active": false,
@@ -246,13 +278,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
-          "currentTime": 8.577896,
+          "currentTime": 8.585851,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "2"
+          "sourceKey": "grade9-vol1:2"
         },
         "loop": {
           "active": false,
@@ -279,13 +316,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
-          "currentTime": 9.853597,
+          "currentTime": 9.866986,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "2"
+          "sourceKey": "grade9-vol1:2"
         },
         "loop": {
           "active": false,
@@ -316,13 +358,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
-          "currentTime": 8.654152,
+          "currentTime": 8.656783,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "3"
+          "sourceKey": "grade9-vol1:3"
         },
         "loop": {
           "active": false,
@@ -349,13 +396,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
-          "currentTime": 9.93775,
+          "currentTime": 9.936893,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "3"
+          "sourceKey": "grade9-vol1:3"
         },
         "loop": {
           "active": false,
@@ -386,13 +438,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
           "currentTime": 8.72,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "4"
+          "sourceKey": "grade9-vol1:4"
         },
         "loop": {
           "active": false,
@@ -419,13 +476,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
-          "currentTime": 10.015685,
+          "currentTime": 10.003436,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "4"
+          "sourceKey": "grade9-vol1:4"
         },
         "loop": {
           "active": false,
@@ -456,13 +518,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
-          "currentTime": 8.873611,
+          "currentTime": 8.885571,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "5"
+          "sourceKey": "grade9-vol1:5"
         },
         "loop": {
           "active": false,
@@ -489,13 +556,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
-          "currentTime": 10.153467,
+          "currentTime": 10.175484,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "5"
+          "sourceKey": "grade9-vol1:5"
         },
         "loop": {
           "active": false,
@@ -526,13 +598,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
-          "currentTime": 8.892149,
+          "currentTime": 8.89945,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "6"
+          "sourceKey": "grade9-vol1:6"
         },
         "loop": {
           "active": false,
@@ -559,13 +636,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 1,
         "playing": true,
         "audio": {
-          "currentTime": 10.174034,
+          "currentTime": 10.180676,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "6"
+          "sourceKey": "grade9-vol1:6"
         },
         "loop": {
           "active": false,
@@ -615,7 +697,7 @@
     }
   ],
   "followFlip": {
-    "elapsedWallMs": 5007,
+    "elapsedWallMs": 5031,
     "from": {
       "state": {
         "unit": 1,
@@ -630,13 +712,18 @@
         "follow": true,
         "wordGap": 0
       },
+      "book": "grade9-vol1",
+      "sidebarCollapsed": false,
+      "openBooks": [
+        "grade9-vol1"
+      ],
       "playMode": 1,
       "playing": true,
       "audio": {
-        "currentTime": 12.613914,
+        "currentTime": 12.616026,
         "isPaused": false,
         "playbackRate": 1,
-        "sourceKey": "1"
+        "sourceKey": "grade9-vol1:1"
       },
       "loop": {
         "active": false,
@@ -663,13 +750,18 @@
         "follow": true,
         "wordGap": 0
       },
+      "book": "grade9-vol1",
+      "sidebarCollapsed": false,
+      "openBooks": [
+        "grade9-vol1"
+      ],
       "playMode": 1,
       "playing": true,
       "audio": {
-        "currentTime": 17.36113,
+        "currentTime": 17.379332,
         "isPaused": false,
         "playbackRate": 1,
-        "sourceKey": "1"
+        "sourceKey": "grade9-vol1:1"
       },
       "loop": {
         "active": false,
@@ -688,11 +780,11 @@
     {
       "gapSeconds": 0,
       "measuredMs": 0,
-      "wallStartToResumeMs": 3142,
+      "wallStartToResumeMs": 3114,
       "events": [
         {
           "type": "play-call",
-          "t": 15283.300000000745,
+          "t": 15270.900000000373,
           "at": 8.88,
           "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
         }
@@ -711,13 +803,18 @@
           "follow": true,
           "wordGap": 0
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 2,
         "playing": true,
         "audio": {
-          "currentTime": 13.633652,
+          "currentTime": 13.635133,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "6"
+          "sourceKey": "grade9-vol1:6"
         },
         "loop": {
           "active": true,
@@ -733,25 +830,25 @@
     },
     {
       "gapSeconds": 2,
-      "measuredMs": 2000.5999999996275,
-      "wallStartToResumeMs": 5253,
+      "measuredMs": 2001.2000000011176,
+      "wallStartToResumeMs": 5254,
       "events": [
         {
           "type": "play-call",
-          "t": 18596.800000000745,
+          "t": 18605,
           "at": 8.88,
           "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
         },
         {
           "type": "pause-call",
-          "t": 21641.400000000373,
-          "at": 11.871228,
+          "t": 21646.5,
+          "at": 11.87308,
           "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3",
           "alreadyPaused": false
         },
         {
           "type": "play-call",
-          "t": 23642,
+          "t": 23647.700000001118,
           "at": 13.62,
           "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
         }
@@ -770,13 +867,18 @@
           "follow": true,
           "wordGap": 2
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 2,
         "playing": true,
         "audio": {
-          "currentTime": 13.623736,
+          "currentTime": 13.624133,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "6"
+          "sourceKey": "grade9-vol1:6"
         },
         "loop": {
           "active": true,
@@ -792,25 +894,25 @@
     },
     {
       "gapSeconds": 3,
-      "measuredMs": 3000.4000000003725,
-      "wallStartToResumeMs": 6239,
+      "measuredMs": 3001.300000000745,
+      "wallStartToResumeMs": 6246,
       "events": [
         {
           "type": "play-call",
-          "t": 23882.5,
+          "t": 23901.700000001118,
           "at": 8.88,
           "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
         },
         {
           "type": "pause-call",
-          "t": 26926.900000000373,
-          "at": 11.876809,
+          "t": 26942.900000000373,
+          "at": 11.87244,
           "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3",
           "alreadyPaused": false
         },
         {
           "type": "play-call",
-          "t": 29927.300000000745,
+          "t": 29944.200000001118,
           "at": 13.62,
           "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
         }
@@ -829,13 +931,18 @@
           "follow": true,
           "wordGap": 3
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 2,
         "playing": true,
         "audio": {
-          "currentTime": 13.628976,
+          "currentTime": 13.623498,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "6"
+          "sourceKey": "grade9-vol1:6"
         },
         "loop": {
           "active": true,
@@ -851,25 +958,25 @@
     },
     {
       "gapSeconds": 4,
-      "measuredMs": 4000.5,
-      "wallStartToResumeMs": 7222,
+      "measuredMs": 4005.5999999996275,
+      "wallStartToResumeMs": 7243,
       "events": [
         {
           "type": "play-call",
-          "t": 30168.200000001118,
+          "t": 30204.800000000745,
           "at": 8.88,
           "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
         },
         {
           "type": "pause-call",
-          "t": 33204.800000000745,
-          "at": 11.874639,
+          "t": 33239.300000000745,
+          "at": 11.872095,
           "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3",
           "alreadyPaused": false
         },
         {
           "type": "play-call",
-          "t": 37205.300000000745,
+          "t": 37244.90000000037,
           "at": 13.62,
           "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
         }
@@ -888,13 +995,18 @@
           "follow": true,
           "wordGap": 4
         },
+        "book": "grade9-vol1",
+        "sidebarCollapsed": false,
+        "openBooks": [
+          "grade9-vol1"
+        ],
         "playMode": 2,
         "playing": true,
         "audio": {
-          "currentTime": 13.626271,
+          "currentTime": 13.62,
           "isPaused": false,
           "playbackRate": 1,
-          "sourceKey": "6"
+          "sourceKey": "grade9-vol1:6"
         },
         "loop": {
           "active": true,
@@ -924,13 +1036,18 @@
         "follow": false,
         "wordGap": 2
       },
+      "book": "grade9-vol1",
+      "sidebarCollapsed": false,
+      "openBooks": [
+        "grade9-vol1"
+      ],
       "playMode": 2,
       "playing": false,
       "audio": {
         "currentTime": 0,
         "isPaused": true,
         "playbackRate": 1,
-        "sourceKey": "6"
+        "sourceKey": "grade9-vol1:6"
       },
       "loop": {
         "active": false,
@@ -943,7 +1060,7 @@
       "hasGapTimer": false,
       "hasLoopRaf": false
     },
-    "rawPrefs": "{\"theme\":\"dark\",\"scale\":1.1,\"perPage\":4,\"mode\":\"scroll\",\"speedIdx\":3,\"playmode\":2,\"wordGap\":2}",
+    "rawPrefs": "{\"theme\":\"dark\",\"scale\":1.1,\"perPage\":4,\"mode\":\"scroll\",\"speedIdx\":3,\"playmode\":2,\"wordGap\":2,\"book\":\"grade9-vol1\",\"sidebarCollapsed\":false}",
     "parsed": {
       "theme": "dark",
       "scale": 1.1,
@@ -951,13 +1068,15 @@
       "mode": "scroll",
       "speedIdx": 3,
       "playmode": 2,
-      "wordGap": 2
+      "wordGap": 2,
+      "book": "grade9-vol1",
+      "sidebarCollapsed": false
     }
   },
   "userDataFilesAfterFirstClose": [
     {
-      "relative": "Code Cache/electron-preload/86BF3A22809566A3B6242AE23B9A960A7EBE92469D8342F9CB1D688648D3F932-046EE14B76106E2E39DCF4D74A8AEE393DEDA01000D21673491EB8D652BB29D2.cache",
-      "size": 1436
+      "relative": "Code Cache/electron-preload/9DEF25778756DC79DEDE0E56643D2D0FB661A8AF414C350CB2ECC137917DF016-046EE14B76106E2E39DCF4D74A8AEE393DEDA01000D21673491EB8D652BB29D2.cache",
+      "size": 1428
     },
     {
       "relative": "Code Cache/js/index",
@@ -1109,7 +1228,7 @@
     },
     {
       "relative": "Local Storage/leveldb/000003.log",
-      "size": 387
+      "size": 483
     },
     {
       "relative": "Local Storage/leveldb/CURRENT",
@@ -1223,6 +1342,11 @@
         "follow": false,
         "wordGap": 2
       },
+      "book": "grade9-vol1",
+      "sidebarCollapsed": false,
+      "openBooks": [
+        "grade9-vol1"
+      ],
       "playMode": 2,
       "playing": false,
       "audio": {
@@ -1250,7 +1374,7 @@
       "speedValue": "3",
       "gapOn": "2",
       "scrollOn": "on",
-      "raw": "{\"theme\":\"dark\",\"scale\":1.1,\"perPage\":4,\"mode\":\"scroll\",\"speedIdx\":3,\"playmode\":2,\"wordGap\":2}"
+      "raw": "{\"theme\":\"dark\",\"scale\":1.1,\"perPage\":4,\"mode\":\"scroll\",\"speedIdx\":3,\"playmode\":2,\"wordGap\":2,\"book\":\"grade9-vol1\",\"sidebarCollapsed\":false}"
     }
   },
   "secondLaunchPageErrors": [],
@@ -1294,7 +1418,7 @@
     {
       "id": "I-00",
       "pass": true,
-      "detail": "安装后的可执行文件存在：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\EarlyReading.exe"
+      "detail": "安装后的可执行文件存在：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\EarlyReading-verify-020\\EarlyReading.exe"
     },
     {
       "id": "I-01",
@@ -1304,7 +1428,7 @@
     {
       "id": "I-02",
       "pass": true,
-      "detail": "净化后的子进程 PATH 里找不到 node：\"INFO: Could not find files for the given pattern(s).\""
+      "detail": "净化后的子进程 PATH 里找不到 node：\"��Ϣ: ���ṩ��ģʽ�޷��ҵ��ļ���\""
     },
     {
       "id": "I-03",
@@ -1319,17 +1443,17 @@
     {
       "id": "I-05",
       "pass": true,
-      "detail": "运行的是安装路径中的 exe：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\EarlyReading.exe"
+      "detail": "运行的是安装路径中的 exe：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\EarlyReading-verify-020\\EarlyReading.exe"
     },
     {
       "id": "I-06",
       "pass": true,
-      "detail": "resourcesPath 位于安装目录：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\resources"
+      "detail": "resourcesPath 位于安装目录：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\EarlyReading-verify-020\\resources"
     },
     {
       "id": "I-07",
       "pass": true,
-      "detail": "appPath 来自安装目录中的 app.asar：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\resources\\app.asar"
+      "detail": "appPath 来自安装目录中的 app.asar：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\EarlyReading-verify-020\\resources\\app.asar"
     },
     {
       "id": "I-08",
@@ -1350,6 +1474,11 @@
       "id": "I-11",
       "pass": true,
       "detail": "bootstrap.pack.id=grade9-vol1，且仅 E2E 环境变量开启调试快照"
+    },
+    {
+      "id": "I-11b",
+      "pass": true,
+      "detail": "安装包内五册齐全且按年级/上下册排序"
     },
     {
       "id": "I-12",
@@ -1379,32 +1508,32 @@
     {
       "id": "U1-play",
       "pass": true,
-      "detail": "Unit 1（首词 leisure）sourceKey=1，currentTime 12.600s → 13.769s（+1.169s）"
+      "detail": "Unit 1（首词 leisure）sourceKey=grade9-vol1:1，currentTime 12.600s → 13.775s（+1.175s）"
     },
     {
       "id": "U2-play",
       "pass": true,
-      "detail": "Unit 2（首词 raincoat）sourceKey=2，currentTime 8.578s → 9.854s（+1.276s）"
+      "detail": "Unit 2（首词 raincoat）sourceKey=grade9-vol1:2，currentTime 8.586s → 9.867s（+1.281s）"
     },
     {
       "id": "U3-play",
       "pass": true,
-      "detail": "Unit 3（首词 pollution）sourceKey=3，currentTime 8.654s → 9.938s（+1.284s）"
+      "detail": "Unit 3（首词 pollution）sourceKey=grade9-vol1:3，currentTime 8.657s → 9.937s（+1.280s）"
     },
     {
       "id": "U4-play",
       "pass": true,
-      "detail": "Unit 4（首词 Russian）sourceKey=4，currentTime 8.720s → 10.016s（+1.296s）"
+      "detail": "Unit 4（首词 Russian）sourceKey=grade9-vol1:4，currentTime 8.720s → 10.003s（+1.283s）"
     },
     {
       "id": "U5-play",
       "pass": true,
-      "detail": "Unit 5（首词 path）sourceKey=5，currentTime 8.874s → 10.153s（+1.280s）"
+      "detail": "Unit 5（首词 path）sourceKey=grade9-vol1:5，currentTime 8.886s → 10.175s（+1.290s）"
     },
     {
       "id": "U6-play",
       "pass": true,
-      "detail": "Unit 6（首词 missile）sourceKey=6，currentTime 8.892s → 10.174s（+1.282s）"
+      "detail": "Unit 6（首词 missile）sourceKey=grade9-vol1:6，currentTime 8.899s → 10.181s（+1.281s）"
     },
     {
       "id": "U-all",
@@ -1434,12 +1563,12 @@
     {
       "id": "G-0-time",
       "pass": true,
-      "detail": "gap=0 秒：没有换词停顿或重新 play，当前时间 13.634s 已跨入 iron（start 13.62s）"
+      "detail": "gap=0 秒：没有换词停顿或重新 play，当前时间 13.635s 已跨入 iron（start 13.62s）"
     },
     {
       "id": "G-0-resume",
       "pass": true,
-      "detail": "gap=0 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=6、currentTime=13.634"
+      "detail": "gap=0 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=grade9-vol1:6、currentTime=13.635"
     },
     {
       "id": "G-2-events",
@@ -1449,12 +1578,12 @@
     {
       "id": "G-2-time",
       "pass": true,
-      "detail": "gap=2 秒：pause 到恢复 play 的页面高精度时钟差 = 2000.6 ms"
+      "detail": "gap=2 秒：pause 到恢复 play 的页面高精度时钟差 = 2001.2 ms"
     },
     {
       "id": "G-2-resume",
       "pass": true,
-      "detail": "gap=2 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=6、currentTime=13.624"
+      "detail": "gap=2 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=grade9-vol1:6、currentTime=13.624"
     },
     {
       "id": "G-3-events",
@@ -1464,12 +1593,12 @@
     {
       "id": "G-3-time",
       "pass": true,
-      "detail": "gap=3 秒：pause 到恢复 play 的页面高精度时钟差 = 3000.4 ms"
+      "detail": "gap=3 秒：pause 到恢复 play 的页面高精度时钟差 = 3001.3 ms"
     },
     {
       "id": "G-3-resume",
       "pass": true,
-      "detail": "gap=3 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=6、currentTime=13.629"
+      "detail": "gap=3 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=grade9-vol1:6、currentTime=13.623"
     },
     {
       "id": "G-4-events",
@@ -1479,12 +1608,12 @@
     {
       "id": "G-4-time",
       "pass": true,
-      "detail": "gap=4 秒：pause 到恢复 play 的页面高精度时钟差 = 4000.5 ms"
+      "detail": "gap=4 秒：pause 到恢复 play 的页面高精度时钟差 = 4005.6 ms"
     },
     {
       "id": "G-4-resume",
       "pass": true,
-      "detail": "gap=4 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=6、currentTime=13.626"
+      "detail": "gap=4 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=grade9-vol1:6、currentTime=13.620"
     },
     {
       "id": "PAGE-DOM",
@@ -1499,7 +1628,7 @@
     {
       "id": "P-02",
       "pass": true,
-      "detail": "localStorage['morningVocab']={\"theme\":\"dark\",\"scale\":1.1,\"perPage\":4,\"mode\":\"scroll\",\"speedIdx\":3,\"playmode\":2,\"wordGap\":2}"
+      "detail": "localStorage['morningVocab']={\"theme\":\"dark\",\"scale\":1.1,\"perPage\":4,\"mode\":\"scroll\",\"speedIdx\":3,\"playmode\":2,\"wordGap\":2,\"book\":\"grade9-vol1\",\"sidebarCollapsed\":false}"
     },
     {
       "id": "P-03",
@@ -1529,7 +1658,7 @@
     {
       "id": "P-08",
       "pass": true,
-      "detail": "重启后的界面控件同步恢复：{\"dataTheme\":\"dark\",\"themeBtn\":\"日间模式\",\"modeBtn\":\"逐词×2\",\"perPageValue\":\"4\",\"speedValue\":\"3\",\"gapOn\":\"2\",\"scrollOn\":\"on\",\"raw\":\"{\\\"theme\\\":\\\"dark\\\",\\\"scale\\\":1.1,\\\"perPage\\\":4,\\\"mode\\\":\\\"scroll\\\",\\\"speedIdx\\\":3,\\\"playmode\\\":2,\\\"wordGap\\\":2}\"}"
+      "detail": "重启后的界面控件同步恢复：{\"dataTheme\":\"dark\",\"themeBtn\":\"日间模式\",\"modeBtn\":\"逐词×2\",\"perPageValue\":\"4\",\"speedValue\":\"3\",\"gapOn\":\"2\",\"scrollOn\":\"on\",\"raw\":\"{\\\"theme\\\":\\\"dark\\\",\\\"scale\\\":1.1,\\\"perPage\\\":4,\\\"mode\\\":\\\"scroll\\\",\\\"speedIdx\\\":3,\\\"playmode\\\":2,\\\"wordGap\\\":2,\\\"book\\\":\\\"grade9-vol1\\\",\\\"sidebarCollapsed\\\":false}\"}"
     },
     {
       "id": "P-09",
@@ -1538,5 +1667,5 @@
     }
   ],
   "allPassed": true,
-  "completedAt": "2026-12-19T06:44:24.192Z"
+  "completedAt": "2026-12-20T04:27:15.510Z"
 }

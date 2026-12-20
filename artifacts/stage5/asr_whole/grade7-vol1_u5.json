@@ -1,0 +1,501 @@
+{
+ "book": "grade7-vol1",
+ "unit": 5,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.98,
+   "text": "Unit"
+  },
+  {
+   "start": 0.98,
+   "end": 2.46,
+   "text": "5"
+  },
+  {
+   "start": 2.46,
+   "end": 3.78,
+   "text": "Preparing"
+  },
+  {
+   "start": 3.78,
+   "end": 4.18,
+   "text": "for"
+  },
+  {
+   "start": 4.18,
+   "end": 4.46,
+   "text": "the"
+  },
+  {
+   "start": 4.46,
+   "end": 6.52,
+   "text": "topic"
+  },
+  {
+   "start": 6.52,
+   "end": 8.12,
+   "text": "Nature"
+  },
+  {
+   "start": 10.04,
+   "end": 11.44,
+   "text": "Sea"
+  },
+  {
+   "start": 12.66,
+   "end": 13.36,
+   "text": "Desert"
+  },
+  {
+   "start": 15.84,
+   "end": 17.24,
+   "text": "Rainforest"
+  },
+  {
+   "start": 19.3,
+   "end": 20.7,
+   "text": "Waterfall"
+  },
+  {
+   "start": 22.28,
+   "end": 23.68,
+   "text": "Grassland"
+  },
+  {
+   "start": 24.64,
+   "end": 25.34,
+   "text": "Wet"
+  },
+  {
+   "start": 25.34,
+   "end": 27.8,
+   "text": "Plant"
+  },
+  {
+   "start": 27.8,
+   "end": 30.22,
+   "text": "Animal"
+  },
+  {
+   "start": 30.22,
+   "end": 33.44,
+   "text": "Fall"
+  },
+  {
+   "start": 34.26,
+   "end": 35.06,
+   "text": "Hill"
+  },
+  {
+   "start": 35.06,
+   "end": 37.4,
+   "text": "Grass"
+  },
+  {
+   "start": 37.4,
+   "end": 39.34,
+   "text": "Elephant"
+  },
+  {
+   "start": 39.34,
+   "end": 42.6,
+   "text": "Air"
+  },
+  {
+   "start": 42.6,
+   "end": 45.24,
+   "text": "Top"
+  },
+  {
+   "start": 45.24,
+   "end": 46.24,
+   "text": "Place"
+  },
+  {
+   "start": 49.34,
+   "end": 50.74,
+   "text": "Sheep"
+  },
+  {
+   "start": 50.74,
+   "end": 52.12,
+   "text": "Climate"
+  },
+  {
+   "start": 52.12,
+   "end": 54.24,
+   "text": "House"
+  },
+  {
+   "start": 54.86,
+   "end": 56.24,
+   "text": "Window"
+  },
+  {
+   "start": 58.32,
+   "end": 59.72,
+   "text": "Get"
+  },
+  {
+   "start": 61.24,
+   "end": 62.4,
+   "text": "Exploring"
+  },
+  {
+   "start": 62.4,
+   "end": 65.16,
+   "text": "the"
+  },
+  {
+   "start": 65.16,
+   "end": 65.16,
+   "text": "topic"
+  },
+  {
+   "start": 65.16,
+   "end": 66.32,
+   "text": "Bat"
+  },
+  {
+   "start": 66.32,
+   "end": 68.24,
+   "text": "Fly"
+  },
+  {
+   "start": 70.22,
+   "end": 71.62,
+   "text": "Active"
+  },
+  {
+   "start": 71.62,
+   "end": 74.28,
+   "text": "Night"
+  },
+  {
+   "start": 74.28,
+   "end": 75.62,
+   "text": "Panda"
+  },
+  {
+   "start": 77.5,
+   "end": 78.9,
+   "text": "Tale"
+  },
+  {
+   "start": 79.76,
+   "end": 81.62,
+   "text": "Bamboo"
+  },
+  {
+   "start": 82.6,
+   "end": 83.98,
+   "text": "Brown"
+  },
+  {
+   "start": 85.42,
+   "end": 86.82,
+   "text": "Bear"
+  },
+  {
+   "start": 88.12,
+   "end": 89.34,
+   "text": "Forest"
+  },
+  {
+   "start": 91.36,
+   "end": 92.76,
+   "text": "North"
+  },
+  {
+   "start": 93.8,
+   "end": 95.16,
+   "text": "Fish"
+  },
+  {
+   "start": 97.24,
+   "end": 98.64,
+   "text": "Think"
+  },
+  {
+   "start": 99.32,
+   "end": 100.5,
+   "text": "These"
+  },
+  {
+   "start": 102.12,
+   "end": 103.08,
+   "text": "Grow"
+  },
+  {
+   "start": 106.12,
+   "end": 107.52,
+   "text": "May"
+  },
+  {
+   "start": 107.52,
+   "end": 108.92,
+   "text": "June"
+  },
+  {
+   "start": 108.92,
+   "end": 112.2,
+   "text": "Green"
+  },
+  {
+   "start": 113.64,
+   "end": 115.04,
+   "text": "Plenty"
+  },
+  {
+   "start": 117.34,
+   "end": 118.74,
+   "text": "Cactus"
+  },
+  {
+   "start": 119.96,
+   "end": 120.98,
+   "text": "Few"
+  },
+  {
+   "start": 122.78,
+   "end": 124.18,
+   "text": "Wonder"
+  },
+  {
+   "start": 125.4,
+   "end": 126.44,
+   "text": "Main"
+  },
+  {
+   "start": 128.04,
+   "end": 129.12,
+   "text": "Difference"
+  },
+  {
+   "start": 129.12,
+   "end": 131.58,
+   "text": "Horse,"
+  },
+  {
+   "start": 132.54,
+   "end": 133.06,
+   "text": "drink,"
+  },
+  {
+   "start": 135.8,
+   "end": 135.8,
+   "text": "earth,"
+  },
+  {
+   "start": 137.06,
+   "end": 138.24,
+   "text": "egg,"
+  },
+  {
+   "start": 139.66,
+   "end": 140.96,
+   "text": "cow,"
+  },
+  {
+   "start": 142.3,
+   "end": 143.62,
+   "text": "map,"
+  },
+  {
+   "start": 145.48,
+   "end": 145.64,
+   "text": "apple,"
+  },
+  {
+   "start": 147.82,
+   "end": 148.9,
+   "text": "sky,"
+  },
+  {
+   "start": 150.76,
+   "end": 153.06,
+   "text": "windy,"
+  },
+  {
+   "start": 153.28,
+   "end": 155.22,
+   "text": "kite,"
+  },
+  {
+   "start": 156.04,
+   "end": 156.74,
+   "text": "orange,"
+  },
+  {
+   "start": 158.58,
+   "end": 159.1,
+   "text": "bee,"
+  },
+  {
+   "start": 163.12,
+   "end": 164.52,
+   "text": "Shark"
+  },
+  {
+   "start": 164.52,
+   "end": 165.92,
+   "text": "Climb"
+  },
+  {
+   "start": 165.92,
+   "end": 168.42,
+   "text": "Monkey"
+  },
+  {
+   "start": 168.42,
+   "end": 170.5,
+   "text": "Butterfly"
+  },
+  {
+   "start": 173.18,
+   "end": 174.58,
+   "text": "Duck"
+  },
+  {
+   "start": 174.58,
+   "end": 175.98,
+   "text": "Call"
+  },
+  {
+   "start": 175.98,
+   "end": 179.02,
+   "text": "Understand"
+  },
+  {
+   "start": 180.84,
+   "end": 181.54,
+   "text": "Developing"
+  },
+  {
+   "start": 181.54,
+   "end": 184.28,
+   "text": "the"
+  },
+  {
+   "start": 184.28,
+   "end": 184.28,
+   "text": "topic"
+  },
+  {
+   "start": 184.28,
+   "end": 185.3,
+   "text": "Wild"
+  },
+  {
+   "start": 185.3,
+   "end": 188.0,
+   "text": "rest"
+  },
+  {
+   "start": 188.0,
+   "end": 191.32,
+   "text": "under"
+  },
+  {
+   "start": 191.32,
+   "end": 193.0,
+   "text": "bring"
+  },
+  {
+   "start": 193.0,
+   "end": 195.02,
+   "text": "importance"
+  },
+  {
+   "start": 199.06,
+   "end": 200.46,
+   "text": "fresh"
+  },
+  {
+   "start": 200.46,
+   "end": 201.86,
+   "text": "everyday"
+  },
+  {
+   "start": 201.86,
+   "end": 204.26,
+   "text": "milk"
+  },
+  {
+   "start": 204.26,
+   "end": 206.58,
+   "text": "south"
+  },
+  {
+   "start": 206.58,
+   "end": 208.02,
+   "text": "will"
+  },
+  {
+   "start": 209.04,
+   "end": 210.44,
+   "text": "wrapping"
+  },
+  {
+   "start": 210.44,
+   "end": 210.88,
+   "text": "up"
+  },
+  {
+   "start": 210.88,
+   "end": 211.16,
+   "text": "the"
+  },
+  {
+   "start": 211.16,
+   "end": 212.1,
+   "text": "topic"
+  },
+  {
+   "start": 212.1,
+   "end": 213.68,
+   "text": "Highland"
+  },
+  {
+   "start": 213.68,
+   "end": 215.88,
+   "text": "World."
+  },
+  {
+   "start": 217.94,
+   "end": 217.94,
+   "text": "Healthy."
+  },
+  {
+   "start": 219.22,
+   "end": 220.62,
+   "text": "Fire."
+  },
+  {
+   "start": 221.68,
+   "end": 222.76,
+   "text": "Noodle."
+  },
+  {
+   "start": 224.28,
+   "end": 225.48,
+   "text": "Dumpling."
+  },
+  {
+   "start": 227.36,
+   "end": 228.02,
+   "text": "River."
+  },
+  {
+   "start": 230.82,
+   "end": 232.22,
+   "text": "Vegetable."
+  },
+  {
+   "start": 233.14,
+   "end": 233.44,
+   "text": "Rice."
+  }
+ ]
+}

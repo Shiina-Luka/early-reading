@@ -1,0 +1,822 @@
+{
+ "book": "grade7-vol2",
+ "unit": 9,
+ "file": "Unit_9.mp3",
+ "duration": 250.044,
+ "bursts": [
+  {
+   "start": 0.22,
+   "end": 1.54,
+   "text": "Unit 9",
+   "texts": [
+    "Unit 9"
+   ]
+  },
+  {
+   "start": 2.22,
+   "end": 3.92,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic.",
+    "Preparing for the topic"
+   ]
+  },
+  {
+   "start": 6.08,
+   "end": 6.42,
+   "text": "Bank.",
+   "texts": [
+    "Bank.",
+    "Bank"
+   ]
+  },
+  {
+   "start": 8.7,
+   "end": 9.36,
+   "text": "Jim.",
+   "texts": [
+    "Jim.",
+    "Gym"
+   ]
+  },
+  {
+   "start": 10.38,
+   "end": 11.44,
+   "text": "Gymnasium",
+   "texts": [
+    "Gymnasium"
+   ]
+  },
+  {
+   "start": 13.16,
+   "end": 14.0,
+   "text": "Hotel",
+   "texts": [
+    "Hotel"
+   ]
+  },
+  {
+   "start": 15.88,
+   "end": 16.56,
+   "text": "Theatre.",
+   "texts": [
+    "Theatre.",
+    "Theatre"
+   ]
+  },
+  {
+   "start": 18.58,
+   "end": 19.5,
+   "text": "Museum",
+   "texts": [
+    "Museum"
+   ]
+  },
+  {
+   "start": 21.5,
+   "end": 22.1,
+   "text": "Road.",
+   "texts": [
+    "Road.",
+    "Road"
+   ]
+  },
+  {
+   "start": 24.22,
+   "end": 24.92,
+   "text": "Bridge.",
+   "texts": [
+    "Bridge.",
+    "Bridge"
+   ]
+  },
+  {
+   "start": 27.08,
+   "end": 27.8,
+   "text": "Across.",
+   "texts": [
+    "Across.",
+    "Across"
+   ]
+  },
+  {
+   "start": 29.84,
+   "end": 30.5,
+   "text": "Corner",
+   "texts": [
+    "Corner"
+   ]
+  },
+  {
+   "start": 32.48,
+   "end": 33.46,
+   "text": "Excuse.",
+   "texts": [
+    "Excuse.",
+    "excuse"
+   ]
+  },
+  {
+   "start": 34.4,
+   "end": 35.34,
+   "text": "Excuse",
+   "texts": [
+    "Excuse",
+    "excuse"
+   ]
+  },
+  {
+   "start": 37.26,
+   "end": 37.96,
+   "text": "cinema",
+   "texts": [
+    "cinema"
+   ]
+  },
+  {
+   "start": 40.18,
+   "end": 40.94,
+   "text": "Madam.",
+   "texts": [
+    "Madam.",
+    "madam"
+   ]
+  },
+  {
+   "start": 42.14,
+   "end": 42.58,
+   "text": "Could.",
+   "texts": [
+    "Could.",
+    "could"
+   ]
+  },
+  {
+   "start": 43.98,
+   "end": 45.0,
+   "text": "police men",
+   "texts": [
+    "policeman",
+    "police men"
+   ]
+  },
+  {
+   "start": 46.02,
+   "end": 47.04,
+   "text": "police men",
+   "texts": [
+    "policeman",
+    "police men"
+   ]
+  },
+  {
+   "start": 49.04,
+   "end": 49.74,
+   "text": "Sir,",
+   "texts": [
+    "Sir",
+    "Sir,"
+   ]
+  },
+  {
+   "start": 50.6,
+   "end": 51.1,
+   "text": "Sir.",
+   "texts": [
+    "Sir."
+   ]
+  },
+  {
+   "start": 53.14,
+   "end": 53.84,
+   "text": "Line.",
+   "texts": [
+    "Line."
+   ]
+  },
+  {
+   "start": 55.92,
+   "end": 56.86,
+   "text": "Station,",
+   "texts": [
+    "Station",
+    "Station,"
+   ]
+  },
+  {
+   "start": 58.04,
+   "end": 58.86,
+   "text": "Change.",
+   "texts": [
+    "Change.",
+    "Change,"
+   ]
+  },
+  {
+   "start": 59.88,
+   "end": 60.62,
+   "text": "minutes",
+   "texts": [
+    "minutes"
+   ]
+  },
+  {
+   "start": 62.64,
+   "end": 63.4,
+   "text": "Along,",
+   "texts": [
+    "along",
+    "Along,"
+   ]
+  },
+  {
+   "start": 65.16,
+   "end": 66.04,
+   "text": "Until...",
+   "texts": [
+    "Until...",
+    "Until,"
+   ]
+  },
+  {
+   "start": 66.56,
+   "end": 67.18,
+   "text": "See you.",
+   "texts": [
+    "See you."
+   ]
+  },
+  {
+   "start": 69.24,
+   "end": 70.12,
+   "text": "Crossing.",
+   "texts": [
+    "Crossing."
+   ]
+  },
+  {
+   "start": 72.14,
+   "end": 72.5,
+   "text": "Left.",
+   "texts": [
+    "Left.",
+    "Left,"
+   ]
+  },
+  {
+   "start": 72.7,
+   "end": 72.84,
+   "text": "left.",
+   "texts": [
+    "left."
+   ]
+  },
+  {
+   "start": 75.22,
+   "end": 76.68,
+   "text": "Exploring the topic.",
+   "texts": [
+    "Exploring the topic.",
+    "Exploring the topic"
+   ]
+  },
+  {
+   "start": 78.9,
+   "end": 79.2,
+   "text": "Gift.",
+   "texts": [
+    "Gift.",
+    "gift"
+   ]
+  },
+  {
+   "start": 79.4,
+   "end": 79.56,
+   "text": "gift.",
+   "texts": [
+    "gift."
+   ]
+  },
+  {
+   "start": 81.32,
+   "end": 81.84,
+   "text": "Build.",
+   "texts": [
+    "Build.",
+    "build"
+   ]
+  },
+  {
+   "start": 84.36,
+   "end": 85.16,
+   "text": "Speed.",
+   "texts": [
+    "Speed.",
+    "speed"
+   ]
+  },
+  {
+   "start": 87.24,
+   "end": 88.04,
+   "text": "Sign.",
+   "texts": [
+    "Sign.",
+    "sign"
+   ]
+  },
+  {
+   "start": 90.06,
+   "end": 90.92,
+   "text": "Stand.",
+   "texts": [
+    "Stand.",
+    "stand"
+   ]
+  },
+  {
+   "start": 93.0,
+   "end": 93.32,
+   "text": "Dark.",
+   "texts": [
+    "Dark.",
+    "dark"
+   ]
+  },
+  {
+   "start": 95.6,
+   "end": 96.3,
+   "text": "Row.",
+   "texts": [
+    "Row.",
+    "Row"
+   ]
+  },
+  {
+   "start": 98.28,
+   "end": 99.04,
+   "text": "Island.",
+   "texts": [
+    "Island.",
+    "Island"
+   ]
+  },
+  {
+   "start": 101.16,
+   "end": 101.7,
+   "text": "Front.",
+   "texts": [
+    "Front.",
+    "Front"
+   ]
+  },
+  {
+   "start": 103.76,
+   "end": 104.3,
+   "text": "safe",
+   "texts": [
+    "safe",
+    "Safe"
+   ]
+  },
+  {
+   "start": 106.58,
+   "end": 107.3,
+   "text": "myself",
+   "texts": [
+    "myself"
+   ]
+  },
+  {
+   "start": 109.58,
+   "end": 110.34,
+   "text": "Evening.",
+   "texts": [
+    "Evening."
+   ]
+  },
+  {
+   "start": 112.4,
+   "end": 113.1,
+   "text": "Sad.",
+   "texts": [
+    "Sad."
+   ]
+  },
+  {
+   "start": 115.26,
+   "end": 115.5,
+   "text": "Back.",
+   "texts": [
+    "Back."
+   ]
+  },
+  {
+   "start": 117.74,
+   "end": 118.36,
+   "text": "Tense.",
+   "texts": [
+    "Tense."
+   ]
+  },
+  {
+   "start": 120.42,
+   "end": 120.84,
+   "text": "Camp.",
+   "texts": [
+    "Camp."
+   ]
+  },
+  {
+   "start": 123.08,
+   "end": 124.18,
+   "text": "Unforgettable.",
+   "texts": [
+    "Unforgettable."
+   ]
+  },
+  {
+   "start": 126.2,
+   "end": 126.56,
+   "text": "Trip.",
+   "texts": [
+    "trip",
+    "Trip."
+   ]
+  },
+  {
+   "start": 128.84,
+   "end": 129.42,
+   "text": "Hold.",
+   "texts": [
+    "Hold."
+   ]
+  },
+  {
+   "start": 131.76,
+   "end": 132.46,
+   "text": "Follow.",
+   "texts": [
+    "Follow."
+   ]
+  },
+  {
+   "start": 134.48,
+   "end": 135.38,
+   "text": "Return.",
+   "texts": [
+    "Return."
+   ]
+  },
+  {
+   "start": 137.4,
+   "end": 137.82,
+   "text": "Return Hug",
+   "texts": [
+    "Hug!",
+    "Return Hug"
+   ]
+  },
+  {
+   "start": 140.04,
+   "end": 140.56,
+   "text": "Clear.",
+   "texts": [
+    "Clear.",
+    "Clear"
+   ]
+  },
+  {
+   "start": 142.6,
+   "end": 143.46,
+   "text": "Safety",
+   "texts": [
+    "Safety"
+   ]
+  },
+  {
+   "start": 145.46,
+   "end": 146.28,
+   "text": "Problem.",
+   "texts": [
+    "Problem.",
+    "Problem"
+   ]
+  },
+  {
+   "start": 148.3,
+   "end": 149.02,
+   "text": "Solve",
+   "texts": [
+    "Sov",
+    "Solve"
+   ]
+  },
+  {
+   "start": 150.78,
+   "end": 151.64,
+   "text": "behind.",
+   "texts": [
+    "behind.",
+    "Behind"
+   ]
+  },
+  {
+   "start": 153.6,
+   "end": 154.2,
+   "text": "Post.",
+   "texts": [
+    "Post.",
+    "Post"
+   ]
+  },
+  {
+   "start": 156.16,
+   "end": 156.98,
+   "text": "Office",
+   "texts": [
+    "Office"
+   ]
+  },
+  {
+   "start": 159.06,
+   "end": 160.1,
+   "text": "Post Office.",
+   "texts": [
+    "Post Office.",
+    "Post Office"
+   ]
+  },
+  {
+   "start": 162.28,
+   "end": 163.14,
+   "text": "Village.",
+   "texts": [
+    "Village.",
+    "Village"
+   ]
+  },
+  {
+   "start": 165.2,
+   "end": 165.9,
+   "text": "Beside.",
+   "texts": [
+    "Beside."
+   ]
+  },
+  {
+   "start": 167.66,
+   "end": 168.42,
+   "text": "Beside Neighbor",
+   "texts": [
+    "Neighbor.",
+    "Beside Neighbor"
+   ]
+  },
+  {
+   "start": 170.96,
+   "end": 171.7,
+   "text": "happen",
+   "texts": [
+    "happen"
+   ]
+  },
+  {
+   "start": 173.7,
+   "end": 174.68,
+   "text": "Community",
+   "texts": [
+    "Community"
+   ]
+  },
+  {
+   "start": 176.68,
+   "end": 177.1,
+   "text": "Add.",
+   "texts": [
+    "Add."
+   ]
+  },
+  {
+   "start": 179.3,
+   "end": 180.04,
+   "text": "Cry.",
+   "texts": [
+    "Cry.",
+    "Cry"
+   ]
+  },
+  {
+   "start": 182.06,
+   "end": 182.72,
+   "text": "Care.",
+   "texts": [
+    "Care."
+   ]
+  },
+  {
+   "start": 184.76,
+   "end": 185.6,
+   "text": "Suddenly.",
+   "texts": [
+    "Suddenly.",
+    "Suddenly"
+   ]
+  },
+  {
+   "start": 187.62,
+   "end": 188.08,
+   "text": "Shake.",
+   "texts": [
+    "Shake.",
+    "Shake"
+   ]
+  },
+  {
+   "start": 190.0,
+   "end": 190.66,
+   "text": "Sit.",
+   "texts": [
+    "Sit.",
+    "Sit"
+   ]
+  },
+  {
+   "start": 193.12,
+   "end": 194.74,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "Developing the"
+   ]
+  },
+  {
+   "start": 197.1,
+   "end": 197.92,
+   "text": "arrive",
+   "texts": [
+    "arrive",
+    "Arrive"
+   ]
+  },
+  {
+   "start": 200.02,
+   "end": 200.5,
+   "text": "sleep",
+   "texts": [
+    "sleep",
+    "Sleep"
+   ]
+  },
+  {
+   "start": 202.58,
+   "end": 203.36,
+   "text": "Soon.",
+   "texts": [
+    "Soon.",
+    "Soon"
+   ]
+  },
+  {
+   "start": 205.88,
+   "end": 206.44,
+   "text": "Here.",
+   "texts": [
+    "Here.",
+    "Here,"
+   ]
+  },
+  {
+   "start": 208.44,
+   "end": 209.04,
+   "text": "Kiss.",
+   "texts": [
+    "Kiss.",
+    "kiss,"
+   ]
+  },
+  {
+   "start": 211.48,
+   "end": 213.24,
+   "text": "Wrapping up the topic.",
+   "texts": [
+    "Wrapping up the topic.",
+    "wrapping up the topic,"
+   ]
+  },
+  {
+   "start": 214.7,
+   "end": 215.48,
+   "text": "Easy.",
+   "texts": [
+    "Easy.",
+    "easy,"
+   ]
+  },
+  {
+   "start": 217.54,
+   "end": 218.38,
+   "text": "Center.",
+   "texts": [
+    "Center.",
+    "center,"
+   ]
+  },
+  {
+   "start": 220.18,
+   "end": 221.14,
+   "text": "service,",
+   "texts": [
+    "service",
+    "service,"
+   ]
+  },
+  {
+   "start": 223.2,
+   "end": 223.78,
+   "text": "Pet.",
+   "texts": [
+    "Pet.",
+    "pet,"
+   ]
+  },
+  {
+   "start": 225.94,
+   "end": 226.7,
+   "text": "Italian.",
+   "texts": [
+    "Italian.",
+    "Italian,"
+   ]
+  },
+  {
+   "start": 228.72,
+   "end": 229.44,
+   "text": "Police.",
+   "texts": [
+    "Police.",
+    "police,"
+   ]
+  },
+  {
+   "start": 231.04,
+   "end": 231.74,
+   "text": "China,",
+   "texts": [
+    "China",
+    "China,"
+   ]
+  },
+  {
+   "start": 233.86,
+   "end": 234.6,
+   "text": "famous",
+   "texts": [
+    "famous"
+   ]
+  },
+  {
+   "start": 236.78,
+   "end": 237.66,
+   "text": "Exciting!",
+   "texts": [
+    "Exciting!",
+    "Famous"
+   ]
+  },
+  {
+   "start": 239.66,
+   "end": 240.44,
+   "text": "Tired.",
+   "texts": [
+    "Tired.",
+    "Tired"
+   ]
+  },
+  {
+   "start": 242.68,
+   "end": 243.42,
+   "text": "yours",
+   "texts": [
+    "yours"
+   ]
+  },
+  {
+   "start": 245.46,
+   "end": 246.22,
+   "text": "Yours Turning",
+   "texts": [
+    "Turning.",
+    "Yours Turning"
+   ]
+  },
+  {
+   "start": 248.22,
+   "end": 249.04,
+   "text": "Straight.",
+   "texts": [
+    "Straight.",
+    "Straight"
+   ]
+  }
+ ]
+}

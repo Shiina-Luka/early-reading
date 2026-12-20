@@ -1,0 +1,170 @@
+[
+ {
+  "book": "grade7-vol1",
+  "words": 603,
+  "units": [
+   {
+    "id": 1,
+    "title": "Let's Be Friends!",
+    "wordCount": 139,
+    "bytes": 6715977
+   },
+   {
+    "id": 2,
+    "title": "Meet My Family!",
+    "wordCount": 110,
+    "bytes": 8328067
+   },
+   {
+    "id": 3,
+    "title": "Our Colorful School Life",
+    "wordCount": 110,
+    "bytes": 8132129
+   },
+   {
+    "id": 4,
+    "title": "Fun in the Sun!",
+    "wordCount": 77,
+    "bytes": 5469123
+   },
+   {
+    "id": 5,
+    "title": "Love Mother Nature!",
+    "wordCount": 82,
+    "bytes": 5611851
+   },
+   {
+    "id": 6,
+    "title": "Celebrating the Big Days",
+    "wordCount": 85,
+    "bytes": 3881909
+   }
+  ]
+ },
+ {
+  "book": "grade7-vol2",
+  "words": 423,
+  "units": [
+   {
+    "id": 7,
+    "title": "Being a Smart Shopper",
+    "wordCount": 90,
+    "bytes": 4458795
+   },
+   {
+    "id": 8,
+    "title": "Our Blue Planet",
+    "wordCount": 81,
+    "bytes": 3891258
+   },
+   {
+    "id": 9,
+    "title": "From Here to There",
+    "wordCount": 82,
+    "bytes": 3997593
+   },
+   {
+    "id": 10,
+    "title": "Lending a Helping Hand",
+    "wordCount": 55,
+    "bytes": 2743257
+   },
+   {
+    "id": 11,
+    "title": "Rules Matter!",
+    "wordCount": 61,
+    "bytes": 2916729
+   },
+   {
+    "id": 12,
+    "title": "Better Together",
+    "wordCount": 54,
+    "bytes": 2673201
+   }
+  ]
+ },
+ {
+  "book": "grade8-vol1",
+  "words": 525,
+  "units": [
+   {
+    "id": 1,
+    "title": "My Dream Job",
+    "wordCount": 102,
+    "bytes": 5114550
+   },
+   {
+    "id": 2,
+    "title": "The World of Art",
+    "wordCount": 104,
+    "bytes": 5058147
+   },
+   {
+    "id": 3,
+    "title": "Sound Body, Sound Mind",
+    "wordCount": 84,
+    "bytes": 4156176
+   },
+   {
+    "id": 4,
+    "title": "Changing and Growing",
+    "wordCount": 83,
+    "bytes": 3992295
+   },
+   {
+    "id": 5,
+    "title": "Amazing Places",
+    "wordCount": 83,
+    "bytes": 4015230
+   },
+   {
+    "id": 6,
+    "title": "Earth and Beyond",
+    "wordCount": 69,
+    "bytes": 3512745
+   }
+  ]
+ },
+ {
+  "book": "grade8-vol2",
+  "words": 399,
+  "units": [
+   {
+    "id": 7,
+    "title": "Be a Better Learner!",
+    "wordCount": 69,
+    "bytes": 6487307
+   },
+   {
+    "id": 8,
+    "title": "Every Coin Counts!",
+    "wordCount": 87,
+    "bytes": 8105517
+   },
+   {
+    "id": 9,
+    "title": "Forces of Nature",
+    "wordCount": 84,
+    "bytes": 7669821
+   },
+   {
+    "id": 10,
+    "title": "World in the Cloud",
+    "wordCount": 45,
+    "bytes": 4584872
+   },
+   {
+    "id": 11,
+    "title": "Fantastic Chinese Culture",
+    "wordCount": 57,
+    "bytes": 5260347
+   },
+   {
+    "id": 12,
+    "title": "The Wonderland of Literature",
+    "wordCount": 57,
+    "bytes": 5390489
+   }
+  ]
+ }
+]

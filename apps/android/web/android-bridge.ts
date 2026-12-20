@@ -1,8 +1,12 @@
-import type { BootstrapPayload } from '@early-reading/core';
+import type { BookPayload, LibraryPayload, PackManifest, VocabData } from '@early-reading/core';
+
+interface AndroidBookSource {
+  vocab: VocabData;
+  pack: PackManifest;
+}
 
 interface AndroidBootstrapSource {
-  vocab: BootstrapPayload['vocab'];
-  pack: BootstrapPayload['pack'];
+  books: AndroidBookSource[];
   e2e: boolean;
 }
 
@@ -20,19 +24,26 @@ declare global {
  * assets/public 提供。业务规则和 AudioPort 均未在本层复制。
  */
 const source = window.__EARLY_READING_ANDROID_BOOTSTRAP__;
-if (!source) throw new Error('Android bootstrap data is missing');
-
-const audioUrls: Record<string, string> = {};
-for (const unit of source.pack.units) {
-  // unit.audio 在 pack.json 中已经是 audio/unitN.mp3；这里不能再补一层 audio/。
-  const relativePath = `./packs/${source.pack.id}/${unit.audio}`;
-  audioUrls[String(unit.id)] = new URL(relativePath, document.baseURI).href;
+if (!source || !Array.isArray(source.books) || !source.books.length) {
+  throw new Error('Android bootstrap data is missing');
 }
 
-const payload: BootstrapPayload = Object.freeze({
-  vocab: source.vocab,
-  pack: source.pack,
-  audioUrls: Object.freeze(audioUrls),
+const books: BookPayload[] = source.books.map((book) => {
+  const audioUrls: Record<string, string> = {};
+  for (const unit of book.pack.units) {
+    // unit.audio 在 pack.json 中已经是 audio/unitN.mp3；这里不能再补一层 audio/。
+    const relativePath = `./packs/${book.pack.id}/${unit.audio}`;
+    audioUrls[String(unit.id)] = new URL(relativePath, document.baseURI).href;
+  }
+  return Object.freeze({
+    vocab: book.vocab,
+    pack: book.pack,
+    audioUrls: Object.freeze(audioUrls),
+  });
+});
+
+const payload: LibraryPayload = Object.freeze({
+  books,
   e2e: source.e2e,
 });
 
@@ -41,7 +52,7 @@ Object.defineProperty(window, 'earlyReading', {
   enumerable: true,
   writable: false,
   value: Object.freeze({
-    getBootstrap(): Promise<BootstrapPayload> {
+    getBootstrap(): Promise<LibraryPayload> {
       return Promise.resolve(payload);
     },
     async toggleFullscreen(): Promise<boolean> {

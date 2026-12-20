@@ -1,0 +1,676 @@
+{
+ "book": "grade7-vol1",
+ "unit": 2,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.92,
+   "text": "Unit"
+  },
+  {
+   "start": 0.92,
+   "end": 1.94,
+   "text": "2."
+  },
+  {
+   "start": 2.46,
+   "end": 2.84,
+   "text": "Preparing"
+  },
+  {
+   "start": 2.84,
+   "end": 3.38,
+   "text": "for"
+  },
+  {
+   "start": 3.38,
+   "end": 3.64,
+   "text": "the"
+  },
+  {
+   "start": 3.64,
+   "end": 4.34,
+   "text": "topic"
+  },
+  {
+   "start": 5.86,
+   "end": 7.22,
+   "text": "Family"
+  },
+  {
+   "start": 9.06,
+   "end": 10.46,
+   "text": "Grandfather"
+  },
+  {
+   "start": 11.98,
+   "end": 13.38,
+   "text": "Grandpa"
+  },
+  {
+   "start": 14.0,
+   "end": 15.22,
+   "text": "Grandmother"
+  },
+  {
+   "start": 16.88,
+   "end": 18.28,
+   "text": "Grandma"
+  },
+  {
+   "start": 18.28,
+   "end": 20.0,
+   "text": "Father"
+  },
+  {
+   "start": 22.04,
+   "end": 23.44,
+   "text": "Mother"
+  },
+  {
+   "start": 24.0,
+   "end": 25.78,
+   "text": "Uncle"
+  },
+  {
+   "start": 27.0,
+   "end": 27.78,
+   "text": "Ant"
+  },
+  {
+   "start": 32.5,
+   "end": 33.9,
+   "text": "Sister"
+  },
+  {
+   "start": 33.9,
+   "end": 35.3,
+   "text": "Cousin"
+  },
+  {
+   "start": 35.3,
+   "end": 36.68,
+   "text": "Student"
+  },
+  {
+   "start": 36.68,
+   "end": 39.4,
+   "text": "Teacher"
+  },
+  {
+   "start": 41.52,
+   "end": 42.92,
+   "text": "Man"
+  },
+  {
+   "start": 42.92,
+   "end": 44.32,
+   "text": "Men"
+  },
+  {
+   "start": 45.52,
+   "end": 46.74,
+   "text": "Always"
+  },
+  {
+   "start": 48.76,
+   "end": 50.16,
+   "text": "Where"
+  },
+  {
+   "start": 51.58,
+   "end": 52.98,
+   "text": "Tie"
+  },
+  {
+   "start": 53.86,
+   "end": 54.56,
+   "text": "Worker"
+  },
+  {
+   "start": 54.56,
+   "end": 57.28,
+   "text": "Dr."
+  },
+  {
+   "start": 60.42,
+   "end": 60.42,
+   "text": "Nurse"
+  },
+  {
+   "start": 60.42,
+   "end": 63.88,
+   "text": "White"
+  },
+  {
+   "start": 63.88,
+   "end": 66.02,
+   "text": "Shirt"
+  },
+  {
+   "start": 67.6,
+   "end": 68.58,
+   "text": "Bus"
+  },
+  {
+   "start": 68.58,
+   "end": 71.24,
+   "text": "Driver"
+  },
+  {
+   "start": 71.24,
+   "end": 73.66,
+   "text": "Woman"
+  },
+  {
+   "start": 73.66,
+   "end": 76.32,
+   "text": "Women"
+  },
+  {
+   "start": 76.32,
+   "end": 78.24,
+   "text": "Blue"
+  },
+  {
+   "start": 78.24,
+   "end": 80.96,
+   "text": "Dress"
+  },
+  {
+   "start": 80.96,
+   "end": 83.3,
+   "text": "Police"
+  },
+  {
+   "start": 83.3,
+   "end": 84.6,
+   "text": "woman"
+  },
+  {
+   "start": 84.6,
+   "end": 85.36,
+   "text": "Police"
+  },
+  {
+   "start": 85.36,
+   "end": 86.96,
+   "text": "women"
+  },
+  {
+   "start": 88.02,
+   "end": 88.72,
+   "text": "Yellow"
+  },
+  {
+   "start": 88.72,
+   "end": 91.46,
+   "text": "Child"
+  },
+  {
+   "start": 91.46,
+   "end": 93.68,
+   "text": "Children"
+  },
+  {
+   "start": 93.68,
+   "end": 96.08,
+   "text": "Pink"
+  },
+  {
+   "start": 97.02,
+   "end": 98.84,
+   "text": "Toy"
+  },
+  {
+   "start": 98.84,
+   "end": 101.68,
+   "text": "Rabbit"
+  },
+  {
+   "start": 101.68,
+   "end": 104.48,
+   "text": "Factory"
+  },
+  {
+   "start": 104.48,
+   "end": 106.18,
+   "text": "Factory"
+  },
+  {
+   "start": 109.74,
+   "end": 111.14,
+   "text": "Hospital"
+  },
+  {
+   "start": 111.14,
+   "end": 112.54,
+   "text": "Restaurant"
+  },
+  {
+   "start": 112.54,
+   "end": 115.3,
+   "text": "Work"
+  },
+  {
+   "start": 115.3,
+   "end": 117.42,
+   "text": "People"
+  },
+  {
+   "start": 120.26,
+   "end": 121.66,
+   "text": "There"
+  },
+  {
+   "start": 121.66,
+   "end": 123.06,
+   "text": "Photo"
+  },
+  {
+   "start": 123.06,
+   "end": 124.7,
+   "text": "photograph"
+  },
+  {
+   "start": 124.7,
+   "end": 127.48,
+   "text": "of"
+  },
+  {
+   "start": 127.48,
+   "end": 129.98,
+   "text": "P"
+  },
+  {
+   "start": 129.98,
+   "end": 131.12,
+   "text": ".E."
+  },
+  {
+   "start": 131.46,
+   "end": 131.98,
+   "text": "Physical"
+  },
+  {
+   "start": 131.98,
+   "end": 133.42,
+   "text": "Education"
+  },
+  {
+   "start": 134.98,
+   "end": 135.94,
+   "text": "Teach"
+  },
+  {
+   "start": 137.58,
+   "end": 138.98,
+   "text": "Us"
+  },
+  {
+   "start": 138.98,
+   "end": 139.68,
+   "text": "Us"
+  },
+  {
+   "start": 142.1,
+   "end": 143.5,
+   "text": "8"
+  },
+  {
+   "start": 143.5,
+   "end": 144.5,
+   "text": "So"
+  },
+  {
+   "start": 146.04,
+   "end": 147.44,
+   "text": "Pretty"
+  },
+  {
+   "start": 147.44,
+   "end": 150.0,
+   "text": "Only"
+  },
+  {
+   "start": 150.9,
+   "end": 151.68,
+   "text": "Exploring"
+  },
+  {
+   "start": 151.68,
+   "end": 152.04,
+   "text": "the"
+  },
+  {
+   "start": 152.04,
+   "end": 152.8,
+   "text": "topic"
+  },
+  {
+   "start": 155.44,
+   "end": 156.84,
+   "text": "Busy"
+  },
+  {
+   "start": 156.84,
+   "end": 158.96,
+   "text": "On"
+  },
+  {
+   "start": 159.8,
+   "end": 161.06,
+   "text": "Saturday"
+  },
+  {
+   "start": 162.8,
+   "end": 163.68,
+   "text": "basketball"
+  },
+  {
+   "start": 165.8,
+   "end": 166.6,
+   "text": "noon"
+  },
+  {
+   "start": 169.14,
+   "end": 170.54,
+   "text": "afternoon"
+  },
+  {
+   "start": 171.8,
+   "end": 172.56,
+   "text": "parent"
+  },
+  {
+   "start": 174.5,
+   "end": 175.2,
+   "text": "visit"
+  },
+  {
+   "start": 177.18,
+   "end": 178.58,
+   "text": "grandparent"
+  },
+  {
+   "start": 179.8,
+   "end": 180.86,
+   "text": "eat"
+  },
+  {
+   "start": 215.4,
+   "end": 216.8,
+   "text": "Some..."
+  },
+  {
+   "start": 219.62,
+   "end": 221.02,
+   "text": "Most..."
+  },
+  {
+   "start": 221.02,
+   "end": 221.62,
+   "text": "There..."
+  },
+  {
+   "start": 221.62,
+   "end": 222.86,
+   "text": "Text..."
+  },
+  {
+   "start": 225.8,
+   "end": 227.2,
+   "text": "About..."
+  },
+  {
+   "start": 229.12,
+   "end": 229.86,
+   "text": "Tree..."
+  },
+  {
+   "start": 231.74,
+   "end": 233.14,
+   "text": "Show..."
+  },
+  {
+   "start": 234.56,
+   "end": 235.96,
+   "text": "After..."
+  },
+  {
+   "start": 235.96,
+   "end": 237.68,
+   "text": "Them..."
+  },
+  {
+   "start": 239.44,
+   "end": 240.14,
+   "text": "Them..."
+  },
+  {
+   "start": 240.14,
+   "end": 241.38,
+   "text": "Weekend"
+  },
+  {
+   "start": 241.38,
+   "end": 243.98,
+   "text": "Dinner"
+  },
+  {
+   "start": 243.98,
+   "end": 247.48,
+   "text": "Something"
+  },
+  {
+   "start": 247.48,
+   "end": 249.26,
+   "text": "Fur"
+  },
+  {
+   "start": 249.26,
+   "end": 250.3,
+   "text": "Four"
+  },
+  {
+   "start": 253.82,
+   "end": 255.22,
+   "text": "Food"
+  },
+  {
+   "start": 255.22,
+   "end": 256.62,
+   "text": "Set"
+  },
+  {
+   "start": 256.62,
+   "end": 257.98,
+   "text": "Table"
+  },
+  {
+   "start": 259.64,
+   "end": 261.04,
+   "text": "Clean."
+  },
+  {
+   "start": 265.66,
+   "end": 266.7,
+   "text": "Job."
+  },
+  {
+   "start": 268.5,
+   "end": 269.24,
+   "text": "Whose."
+  },
+  {
+   "start": 271.3,
+   "end": 272.7,
+   "text": "It's."
+  },
+  {
+   "start": 273.66,
+   "end": 274.22,
+   "text": "Mrs."
+  },
+  {
+   "start": 276.82,
+   "end": 277.82,
+   "text": "Son."
+  },
+  {
+   "start": 279.96,
+   "end": 280.36,
+   "text": "Ride."
+  },
+  {
+   "start": 282.22,
+   "end": 282.8,
+   "text": "Bike."
+  },
+  {
+   "start": 284.04,
+   "end": 284.38,
+   "text": "Bicycle."
+  },
+  {
+   "start": 285.82,
+   "end": 287.22,
+   "text": "Well,"
+  },
+  {
+   "start": 288.24,
+   "end": 288.64,
+   "text": "developing"
+  },
+  {
+   "start": 288.64,
+   "end": 289.22,
+   "text": "the"
+  },
+  {
+   "start": 289.22,
+   "end": 291.32,
+   "text": "topic"
+  },
+  {
+   "start": 291.32,
+   "end": 293.3,
+   "text": "Or"
+  },
+  {
+   "start": 294.38,
+   "end": 296.04,
+   "text": "Me"
+  },
+  {
+   "start": 297.22,
+   "end": 297.92,
+   "text": "Me"
+  },
+  {
+   "start": 300.16,
+   "end": 300.86,
+   "text": "Tell"
+  },
+  {
+   "start": 302.38,
+   "end": 303.1,
+   "text": "Sport"
+  },
+  {
+   "start": 305.36,
+   "end": 306.76,
+   "text": "Sometimes"
+  },
+  {
+   "start": 308.14,
+   "end": 308.84,
+   "text": "Film"
+  },
+  {
+   "start": 308.84,
+   "end": 311.26,
+   "text": "Home."
+  },
+  {
+   "start": 312.1,
+   "end": 312.58,
+   "text": "Wrapping"
+  },
+  {
+   "start": 312.58,
+   "end": 312.96,
+   "text": "up"
+  },
+  {
+   "start": 312.96,
+   "end": 313.28,
+   "text": "the"
+  },
+  {
+   "start": 313.28,
+   "end": 314.84,
+   "text": "topic."
+  },
+  {
+   "start": 316.3,
+   "end": 316.84,
+   "text": "Member."
+  },
+  {
+   "start": 318.86,
+   "end": 319.68,
+   "text": "Activity."
+  },
+  {
+   "start": 322.16,
+   "end": 322.44,
+   "text": "Math."
+  },
+  {
+   "start": 325.0,
+   "end": 326.4,
+   "text": "Maths."
+  },
+  {
+   "start": 326.48,
+   "end": 327.32,
+   "text": "Study."
+  },
+  {
+   "start": 329.36,
+   "end": 329.96,
+   "text": "Hard."
+  },
+  {
+   "start": 331.98,
+   "end": 332.58,
+   "text": "Middle."
+  },
+  {
+   "start": 334.76,
+   "end": 335.48,
+   "text": "Every."
+  },
+  {
+   "start": 335.48,
+   "end": 337.98,
+   "text": "Day."
+  },
+  {
+   "start": 340.12,
+   "end": 340.98,
+   "text": "Look."
+  },
+  {
+   "start": 343.58,
+   "end": 344.42,
+   "text": "High."
+  },
+  {
+   "start": 346.34,
+   "end": 346.58,
+   "text": "Lot."
+  }
+ ]
+}

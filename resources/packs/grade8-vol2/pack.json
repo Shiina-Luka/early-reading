@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "grade8-vol2",
+  "grade": 8,
+  "volume": "下册",
+  "scope": "8年级下册 Unit 7–12",
+  "vocab": "vocab.json",
+  "units": [
+    {
+      "id": 7,
+      "title": "Be a Better Learner!",
+      "audio": "audio/unit7.mp3",
+      "bytes": 6487307,
+      "sha256": "0a8e63c6f822b76921431cc7f751ef28b20549bd64c5bb777148eeed04a61555",
+      "wordCount": 69
+    },
+    {
+      "id": 8,
+      "title": "Every Coin Counts!",
+      "audio": "audio/unit8.mp3",
+      "bytes": 8105517,
+      "sha256": "7187404c3057af44f0886bf6037fa9fb959871108e98ff5bc4f259fba5d69f98",
+      "wordCount": 87
+    },
+    {
+      "id": 9,
+      "title": "Forces of Nature",
+      "audio": "audio/unit9.mp3",
+      "bytes": 7669821,
+      "sha256": "438f8e7e1cf0c497c957fc7a1b4b1af144b68754a95ef0a86c0399bf2327f773",
+      "wordCount": 84
+    },
+    {
+      "id": 10,
+      "title": "World in the Cloud",
+      "audio": "audio/unit10.mp3",
+      "bytes": 4584872,
+      "sha256": "fced9a562539a85b71bc700a146a1138ce13b3d657b28f639ecafaaf5e883282",
+      "wordCount": 45
+    },
+    {
+      "id": 11,
+      "title": "Fantastic Chinese Culture",
+      "audio": "audio/unit11.mp3",
+      "bytes": 5260347,
+      "sha256": "66d3ea781676c0239ee0ad1ecbb6ea7b2bc49e763aae00e1027c7394a3c18d2c",
+      "wordCount": 57
+    },
+    {
+      "id": 12,
+      "title": "The Wonderland of Literature",
+      "audio": "audio/unit12.mp3",
+      "bytes": 5390489,
+      "sha256": "b11587f406214d62c6c89d45fb232e9aa69ec4ac0e0ba530ced37fd48e58f871",
+      "wordCount": 57
+    }
+  ]
+}

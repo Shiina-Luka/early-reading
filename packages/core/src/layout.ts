@@ -66,9 +66,37 @@ export function resultCount(wordsLength: number, filteredLength: number): string
   return '共 ' + wordsLength + ' 词 · 当前 ' + filteredLength + ' 词';
 }
 
-export function documentTitle(state: ReadingState, q: string): string {
-  const base = (state.unit === 'all' ? 'Unit 1–6' : 'Unit ' + state.unit) + ' · 早读跟读词汇';
+export function documentTitle(state: ReadingState, q: string, bookLabel = '', unitRange = '1–6'): string {
+  const unitText = state.unit === 'all' ? 'Unit ' + unitRange : 'Unit ' + state.unit;
+  const base = (bookLabel ? bookLabel + ' · ' : '') + unitText + ' · 早读跟读词汇';
   return base + (q ? ' · 搜索「' + q + '」' : '');
+}
+
+const GRADE_LABELS: Record<number, string> = {
+  1: '一年级',
+  2: '二年级',
+  3: '三年级',
+  4: '四年级',
+  5: '五年级',
+  6: '六年级',
+  7: '七年级',
+  8: '八年级',
+  9: '九年级',
+};
+
+/** 册标签，如 “九年级上册”；未知年级回落到 “7年级上册”。 */
+export function bookLabel(pack: Pick<PackManifest, 'grade' | 'volume'>): string {
+  const grade = GRADE_LABELS[pack.grade] ?? pack.grade + '年级';
+  return grade + (pack.volume || '');
+}
+
+/** 单元范围标签：连续则 “1–6” / “7–12”，否则用顿号连接。 */
+export function unitRangeLabel(units: ReadonlyArray<{ id: number }>): string {
+  const ids = units.map((u) => u.id).sort((a, b) => a - b);
+  if (!ids.length) return '';
+  const contiguous = ids.every((id, i) => i === 0 || id === ids[i - 1] + 1);
+  if (contiguous) return ids.length === 1 ? String(ids[0]) : ids[0] + '–' + ids[ids.length - 1];
+  return ids.join('、');
 }
 
 export function escapeHtml(s: unknown): string {
@@ -322,21 +350,26 @@ export function validatePackAndVocab(payload: BootstrapPayload): string[] {
   if (!pack || !vocab || !Array.isArray(vocab.words) || !Array.isArray(pack.units)) {
     return ['bootstrap shape invalid'];
   }
-  if (vocab.words.length !== 263) errors.push('expected 263 words');
+  if (vocab.words.length === 0) errors.push('empty vocab');
+  if (pack.units.length === 0) errors.push('empty pack units');
   const ids = new Set<number>();
   for (const u of pack.units) {
     if (ids.has(u.id)) errors.push('duplicate pack unit ' + u.id);
     ids.add(u.id);
     if (!audioUrls[String(u.id)]) errors.push('missing audio URL for unit ' + u.id);
-    if (!/^audio\/unit[1-6]\.mp3$/.test(u.audio)) errors.push('non-normalized audio path for unit ' + u.id);
+    if (!/^audio\/unit\d{1,2}\.mp3$/.test(u.audio)) errors.push('non-normalized audio path for unit ' + u.id);
     const count = vocab.words.filter((w) => w.unit === u.id).length;
     if (count !== u.wordCount) errors.push('word count mismatch for unit ' + u.id);
   }
-  if (pack.units.length !== 6) errors.push('expected 6 units');
   for (const u of vocab.meta.units) {
     const p = pack.units.find((x) => x.id === u.id);
     if (!p || p.title !== u.title) errors.push('unit title mismatch for ' + u.id);
   }
+  for (const u of pack.units) {
+    if (!vocab.meta.units.some((x) => x.id === u.id)) errors.push('missing vocab meta unit ' + u.id);
+  }
+  const unknown = vocab.words.find((w) => !ids.has(w.unit));
+  if (unknown) errors.push('word unit not in pack: ' + unknown.unit);
   return errors;
 }
 

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "grade7-vol2",
+  "grade": 7,
+  "volume": "下册",
+  "scope": "7年级下册 Unit 7–12",
+  "vocab": "vocab.json",
+  "units": [
+    {
+      "id": 7,
+      "title": "Being a Smart Shopper",
+      "audio": "audio/unit7.mp3",
+      "bytes": 4458795,
+      "sha256": "e0617a837a97cdc235a51aa5cd57cda6686012fa81cead6d87f96cbc447fc49d",
+      "wordCount": 90
+    },
+    {
+      "id": 8,
+      "title": "Our Blue Planet",
+      "audio": "audio/unit8.mp3",
+      "bytes": 3891258,
+      "sha256": "8d2cf4084e69dbd6a6f1a8768c7db63e755e3b4b76e0b51e9ae6fd399095cc95",
+      "wordCount": 81
+    },
+    {
+      "id": 9,
+      "title": "From Here to There",
+      "audio": "audio/unit9.mp3",
+      "bytes": 3997593,
+      "sha256": "9aa0c38baaf42601eeca946b57f268e58243e8ad43b0833fea994ae7d7e82c9a",
+      "wordCount": 82
+    },
+    {
+      "id": 10,
+      "title": "Lending a Helping Hand",
+      "audio": "audio/unit10.mp3",
+      "bytes": 2743257,
+      "sha256": "0b17c35596575e1b956d8d2f529e03ecce54165af259b7dffddb56f9b8fa4a65",
+      "wordCount": 55
+    },
+    {
+      "id": 11,
+      "title": "Rules Matter!",
+      "audio": "audio/unit11.mp3",
+      "bytes": 2916729,
+      "sha256": "ea07294feca2cde06749d54ab160c56ea38be53831b9a9914086f0178b3a55fb",
+      "wordCount": 61
+    },
+    {
+      "id": 12,
+      "title": "Better Together",
+      "audio": "audio/unit12.mp3",
+      "bytes": 2673201,
+      "sha256": "4ad7f6cd724806f8213d6750efa925209ab13bd4f99e2ad44895f207eac6ba8e",
+      "wordCount": 54
+    }
+  ]
+}

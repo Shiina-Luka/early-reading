@@ -1,0 +1,837 @@
+{
+ "book": "grade7-vol1",
+ "unit": 6,
+ "file": "Unit_6.mp3",
+ "duration": 242.73,
+ "bursts": [
+  {
+   "start": 0.36,
+   "end": 1.88,
+   "text": "Unit 6.",
+   "texts": [
+    "Unit 6",
+    "Unit 6."
+   ]
+  },
+  {
+   "start": 2.56,
+   "end": 4.3,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic."
+   ]
+  },
+  {
+   "start": 6.54,
+   "end": 7.58,
+   "text": "Celebrate.",
+   "texts": [
+    "Celebrate."
+   ]
+  },
+  {
+   "start": 9.6,
+   "end": 10.22,
+   "text": "Double.",
+   "texts": [
+    "Double",
+    "Double."
+   ]
+  },
+  {
+   "start": 12.2,
+   "end": 12.72,
+   "text": "9th.",
+   "texts": [
+    "9th.",
+    "9."
+   ]
+  },
+  {
+   "start": 15.12,
+   "end": 15.9,
+   "text": "Festival.",
+   "texts": [
+    "Festival",
+    "Festival."
+   ]
+  },
+  {
+   "start": 17.9,
+   "end": 18.62,
+   "text": "Tomb.",
+   "texts": [
+    "Tomb",
+    "Tomb."
+   ]
+  },
+  {
+   "start": 21.0,
+   "end": 21.54,
+   "text": "Sweet!",
+   "texts": [
+    "Sweet!",
+    "Sweep."
+   ]
+  },
+  {
+   "start": 23.84,
+   "end": 24.74,
+   "text": "Dragon!",
+   "texts": [
+    "Dragon!",
+    "Dragon."
+   ]
+  },
+  {
+   "start": 26.74,
+   "end": 27.7,
+   "text": "Lantern.",
+   "texts": [
+    "Lantern",
+    "Lantern."
+   ]
+  },
+  {
+   "start": 29.68,
+   "end": 30.46,
+   "text": "Lunar",
+   "texts": [
+    "Lunar"
+   ]
+  },
+  {
+   "start": 32.44,
+   "end": 33.18,
+   "text": "Lunar August",
+   "texts": [
+    "August.",
+    "Lunar August"
+   ]
+  },
+  {
+   "start": 35.34,
+   "end": 36.1,
+   "text": "Mooncake.",
+   "texts": [
+    "Mooncake.",
+    "Mooncake"
+   ]
+  },
+  {
+   "start": 38.34,
+   "end": 39.08,
+   "text": "Moon",
+   "texts": [
+    "Moon"
+   ]
+  },
+  {
+   "start": 41.06,
+   "end": 42.08,
+   "text": "January",
+   "texts": [
+    "January"
+   ]
+  },
+  {
+   "start": 44.08,
+   "end": 44.8,
+   "text": "Lucky.",
+   "texts": [
+    "Lucky.",
+    "Lucky"
+   ]
+  },
+  {
+   "start": 46.8,
+   "end": 47.48,
+   "text": "Money.",
+   "texts": [
+    "Money.",
+    "Money"
+   ]
+  },
+  {
+   "start": 49.4,
+   "end": 50.2,
+   "text": "Around.",
+   "texts": [
+    "Around.",
+    "around"
+   ]
+  },
+  {
+   "start": 52.6,
+   "end": 53.34,
+   "text": "April",
+   "texts": [
+    "April"
+   ]
+  },
+  {
+   "start": 55.34,
+   "end": 56.02,
+   "text": "Late.",
+   "texts": [
+    "Late.",
+    "late"
+   ]
+  },
+  {
+   "start": 58.04,
+   "end": 58.54,
+   "text": "Month!",
+   "texts": [
+    "Month!",
+    "month"
+   ]
+  },
+  {
+   "start": 60.8,
+   "end": 61.6,
+   "text": "July",
+   "texts": [
+    "July"
+   ]
+  },
+  {
+   "start": 63.74,
+   "end": 64.02,
+   "text": "SIST!",
+   "texts": [
+    "SIST!",
+    "5th"
+   ]
+  },
+  {
+   "start": 66.34,
+   "end": 67.12,
+   "text": "Labor.",
+   "texts": [
+    "Labor.",
+    "labor"
+   ]
+  },
+  {
+   "start": 69.66,
+   "end": 70.48,
+   "text": "Holiday",
+   "texts": [
+    "Holiday"
+   ]
+  },
+  {
+   "start": 72.52,
+   "end": 73.18,
+   "text": "Holiday by",
+   "texts": [
+    "Bye!",
+    "Holiday by"
+   ]
+  },
+  {
+   "start": 74.74,
+   "end": 75.64,
+   "text": "Remember",
+   "texts": [
+    "Remember"
+   ]
+  },
+  {
+   "start": 77.3,
+   "end": 77.66,
+   "text": "Thank",
+   "texts": [
+    "Thank"
+   ]
+  },
+  {
+   "start": 79.46,
+   "end": 80.98,
+   "text": "Exploring the topic",
+   "texts": [
+    "Exploring the topic",
+    "Exploring the"
+   ]
+  },
+  {
+   "start": 83.2,
+   "end": 84.1,
+   "text": "topic Christmas",
+   "texts": [
+    "Christmas!",
+    "topic Christmas"
+   ]
+  },
+  {
+   "start": 86.12,
+   "end": 86.82,
+   "text": "Light.",
+   "texts": [
+    "Light.",
+    "Light"
+   ]
+  },
+  {
+   "start": 88.82,
+   "end": 89.5,
+   "text": "Paper.",
+   "texts": [
+    "Paper.",
+    "Paper"
+   ]
+  },
+  {
+   "start": 91.5,
+   "end": 92.18,
+   "text": "Then...",
+   "texts": [
+    "Then...",
+    "Then,"
+   ]
+  },
+  {
+   "start": 94.24,
+   "end": 95.12,
+   "text": "Present.",
+   "texts": [
+    "Present.",
+    "present,"
+   ]
+  },
+  {
+   "start": 96.16,
+   "end": 97.12,
+   "text": "Present.",
+   "texts": [
+    "Present."
+   ]
+  },
+  {
+   "start": 98.22,
+   "end": 99.3,
+   "text": "Confucius.",
+   "texts": [
+    "Confucius.",
+    "Confucius,"
+   ]
+  },
+  {
+   "start": 101.42,
+   "end": 102.06,
+   "text": "Thank her.",
+   "texts": [
+    "Thank her.",
+    "Finger,"
+   ]
+  },
+  {
+   "start": 104.06,
+   "end": 104.68,
+   "text": "Word.",
+   "texts": [
+    "Word.",
+    "Word,"
+   ]
+  },
+  {
+   "start": 106.3,
+   "end": 107.06,
+   "text": "another,",
+   "texts": [
+    "Another",
+    "another,"
+   ]
+  },
+  {
+   "start": 108.32,
+   "end": 109.32,
+   "text": "September,",
+   "texts": [
+    "September",
+    "September,"
+   ]
+  },
+  {
+   "start": 111.34,
+   "end": 112.02,
+   "text": "Should.",
+   "texts": [
+    "Should.",
+    "should,"
+   ]
+  },
+  {
+   "start": 114.24,
+   "end": 115.04,
+   "text": "Couplets.",
+   "texts": [
+    "Couplets.",
+    "Copplet"
+   ]
+  },
+  {
+   "start": 116.3,
+   "end": 116.94,
+   "text": "Last.",
+   "texts": [
+    "Last.",
+    "Last"
+   ]
+  },
+  {
+   "start": 118.56,
+   "end": 119.7,
+   "text": "Celebration.",
+   "texts": [
+    "Celebration.",
+    "Celebration"
+   ]
+  },
+  {
+   "start": 122.04,
+   "end": 122.84,
+   "text": "Kitchen",
+   "texts": [
+    "Kitchen"
+   ]
+  },
+  {
+   "start": 124.62,
+   "end": 125.54,
+   "text": "Delicious!",
+   "texts": [
+    "Delicious!",
+    "Delicious"
+   ]
+  },
+  {
+   "start": 128.32,
+   "end": 128.94,
+   "text": "Meal",
+   "texts": [
+    "Mio",
+    "Meal"
+   ]
+  },
+  {
+   "start": 131.08,
+   "end": 132.02,
+   "text": "Finally!",
+   "texts": [
+    "Finally!",
+    "Finally"
+   ]
+  },
+  {
+   "start": 134.0,
+   "end": 134.94,
+   "text": "Excited!",
+   "texts": [
+    "Excited!",
+    "Excited"
+   ]
+  },
+  {
+   "start": 137.38,
+   "end": 138.06,
+   "text": "Author",
+   "texts": [
+    "Author"
+   ]
+  },
+  {
+   "start": 140.44,
+   "end": 141.28,
+   "text": "13th.",
+   "texts": [
+    "13th."
+   ]
+  },
+  {
+   "start": 143.38,
+   "end": 144.2,
+   "text": "13th birthday",
+   "texts": [
+    "First day.",
+    "13th birthday"
+   ]
+  },
+  {
+   "start": 146.22,
+   "end": 147.06,
+   "text": "100",
+   "texts": [
+    "100"
+   ]
+  },
+  {
+   "start": 149.1,
+   "end": 149.98,
+   "text": "Second.",
+   "texts": [
+    "Second.",
+    "second"
+   ]
+  },
+  {
+   "start": 152.14,
+   "end": 152.64,
+   "text": "Third.",
+   "texts": [
+    "Third."
+   ]
+  },
+  {
+   "start": 155.0,
+   "end": 155.72,
+   "text": "3rd 9",
+   "texts": [
+    "9",
+    "3rd 9"
+   ]
+  },
+  {
+   "start": 157.84,
+   "end": 158.22,
+   "text": "12th.",
+   "texts": [
+    "12th."
+   ]
+  },
+  {
+   "start": 160.44,
+   "end": 161.08,
+   "text": "20th.",
+   "texts": [
+    "20th."
+   ]
+  },
+  {
+   "start": 163.36,
+   "end": 164.02,
+   "text": "40",
+   "texts": [
+    "40"
+   ]
+  },
+  {
+   "start": 166.16,
+   "end": 166.68,
+   "text": "40th.",
+   "texts": [
+    "40th."
+   ]
+  },
+  {
+   "start": 168.94,
+   "end": 169.62,
+   "text": "40th 50",
+   "texts": [
+    "50",
+    "40th 50"
+   ]
+  },
+  {
+   "start": 171.62,
+   "end": 172.46,
+   "text": "90",
+   "texts": [
+    "90"
+   ]
+  },
+  {
+   "start": 174.6,
+   "end": 175.0,
+   "text": "Fourth.",
+   "texts": [
+    "Fourth."
+   ]
+  },
+  {
+   "start": 176.92,
+   "end": 178.04,
+   "text": "themselves.",
+   "texts": [
+    "themselves.",
+    "Themselves"
+   ]
+  },
+  {
+   "start": 179.48,
+   "end": 180.14,
+   "text": "Hang!",
+   "texts": [
+    "Hang!",
+    "Hang"
+   ]
+  },
+  {
+   "start": 181.88,
+   "end": 183.5,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "Developing the topic"
+   ]
+  },
+  {
+   "start": 185.74,
+   "end": 186.4,
+   "text": "Date.",
+   "texts": [
+    "Date.",
+    "Date"
+   ]
+  },
+  {
+   "start": 188.46,
+   "end": 188.6,
+   "text": "Octo",
+   "texts": [
+    "Octo"
+   ]
+  },
+  {
+   "start": 188.8,
+   "end": 189.52,
+   "text": "October",
+   "texts": [
+    "October"
+   ]
+  },
+  {
+   "start": 191.56,
+   "end": 191.72,
+   "text": "Octo",
+   "texts": [
+    "Octo"
+   ]
+  },
+  {
+   "start": 191.96,
+   "end": 192.64,
+   "text": "October",
+   "texts": [
+    "October"
+   ]
+  },
+  {
+   "start": 195.16,
+   "end": 196.02,
+   "text": "Oktober Square",
+   "texts": [
+    "Square.",
+    "Oktober Square"
+   ]
+  },
+  {
+   "start": 198.3,
+   "end": 199.06,
+   "text": "Street.",
+   "texts": [
+    "Street.",
+    "Street"
+   ]
+  },
+  {
+   "start": 200.56,
+   "end": 201.36,
+   "text": "Calendar.",
+   "texts": [
+    "Calendar.",
+    "Calendar"
+   ]
+  },
+  {
+   "start": 202.34,
+   "end": 203.16,
+   "text": "Prepare.",
+   "texts": [
+    "Prepare.",
+    "Prepare"
+   ]
+  },
+  {
+   "start": 204.74,
+   "end": 205.36,
+   "text": "Guess",
+   "texts": [
+    "Guess"
+   ]
+  },
+  {
+   "start": 207.4,
+   "end": 208.12,
+   "text": "Riddle.",
+   "texts": [
+    "Riddle."
+   ]
+  },
+  {
+   "start": 210.1,
+   "end": 211.04,
+   "text": "Lastly...",
+   "texts": [
+    "Lastly...",
+    "Lastly"
+   ]
+  },
+  {
+   "start": 212.92,
+   "end": 213.78,
+   "text": "Wrapping up the top.",
+   "texts": [
+    "Wrapping up the top.",
+    "Wrapping up"
+   ]
+  },
+  {
+   "start": 214.04,
+   "end": 214.58,
+   "text": "up the topic.",
+   "texts": [
+    "up the topic.",
+    "the topic"
+   ]
+  },
+  {
+   "start": 215.96,
+   "end": 216.68,
+   "text": "poster",
+   "texts": [
+    "poster",
+    "Poster"
+   ]
+  },
+  {
+   "start": 217.64,
+   "end": 218.6,
+   "text": "traditional",
+   "texts": [
+    "traditional",
+    "Traditional"
+   ]
+  },
+  {
+   "start": 219.6,
+   "end": 220.42,
+   "text": "February",
+   "texts": [
+    "February"
+   ]
+  },
+  {
+   "start": 221.62,
+   "end": 222.44,
+   "text": "February",
+   "texts": [
+    "February"
+   ]
+  },
+  {
+   "start": 223.26,
+   "end": 223.98,
+   "text": "March.",
+   "texts": [
+    "March.",
+    "March"
+   ]
+  },
+  {
+   "start": 224.72,
+   "end": 225.4,
+   "text": "Republic",
+   "texts": [
+    "Republic"
+   ]
+  },
+  {
+   "start": 226.3,
+   "end": 227.18,
+   "text": "Sunday",
+   "texts": [
+    "Sunday"
+   ]
+  },
+  {
+   "start": 228.36,
+   "end": 228.7,
+   "text": "Cake!",
+   "texts": [
+    "Cake!",
+    "Cake"
+   ]
+  },
+  {
+   "start": 230.16,
+   "end": 231.1,
+   "text": "Wonderful.",
+   "texts": [
+    "Wonderful.",
+    "Wonderful"
+   ]
+  },
+  {
+   "start": 232.04,
+   "end": 232.9,
+   "text": "December",
+   "texts": [
+    "December"
+   ]
+  },
+  {
+   "start": 233.84,
+   "end": 234.76,
+   "text": "Midnight.",
+   "texts": [
+    "Midnight.",
+    "Midnight"
+   ]
+  },
+  {
+   "start": 235.54,
+   "end": 236.12,
+   "text": "Bell",
+   "texts": [
+    "Bell"
+   ]
+  },
+  {
+   "start": 236.88,
+   "end": 237.56,
+   "text": "Ring",
+   "texts": [
+    "Ring"
+   ]
+  },
+  {
+   "start": 238.04,
+   "end": 238.84,
+   "text": "Say...",
+   "texts": [
+    "Say...",
+    "Say"
+   ]
+  },
+  {
+   "start": 239.46,
+   "end": 239.76,
+   "text": "Luck.",
+   "texts": [
+    "Luck.",
+    "Luck"
+   ]
+  },
+  {
+   "start": 240.92,
+   "end": 241.74,
+   "text": "Idea.",
+   "texts": [
+    "Idea",
+    "Idea."
+   ]
+  }
+ ]
+}

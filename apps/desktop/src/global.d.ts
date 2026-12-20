@@ -1,7 +1,10 @@
-import type { BootstrapPayload, PlayMode, ReadingState } from '@early-reading/core';
+import type { LibraryPayload, PlayMode, ReadingState } from '@early-reading/core';
 
 export interface TestSnapshot {
   state: ReadingState;
+  book: string;
+  sidebarCollapsed: boolean;
+  openBooks: string[];
   playMode: PlayMode;
   playing: boolean;
   audio: {
@@ -25,7 +28,7 @@ export interface TestSnapshot {
 declare global {
   interface Window {
     earlyReading: {
-      getBootstrap(): Promise<BootstrapPayload>;
+      getBootstrap(): Promise<LibraryPayload>;
       toggleFullscreen(): Promise<boolean>;
     };
     __earlyReadingTest?: {

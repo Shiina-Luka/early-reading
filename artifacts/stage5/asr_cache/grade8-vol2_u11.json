@@ -1,0 +1,692 @@
+{
+ "book": "grade8-vol2",
+ "unit": 11,
+ "file": "Unit_11.mp3",
+ "duration": 219.507,
+ "bursts": [
+  {
+   "start": 2.1,
+   "end": 2.66,
+   "text": "Unit",
+   "texts": [
+    "Unit"
+   ]
+  },
+  {
+   "start": 3.0,
+   "end": 3.78,
+   "text": "11.",
+   "texts": [
+    "11.",
+    "11"
+   ]
+  },
+  {
+   "start": 4.78,
+   "end": 6.68,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic.",
+    "Preparing for the topic"
+   ]
+  },
+  {
+   "start": 9.02,
+   "end": 9.98,
+   "text": "Fantastic!",
+   "texts": [
+    "Fantastic!",
+    "Fantastic"
+   ]
+  },
+  {
+   "start": 12.2,
+   "end": 13.2,
+   "text": "Kung Fu",
+   "texts": [
+    "Kung Fu"
+   ]
+  },
+  {
+   "start": 15.22,
+   "end": 15.84,
+   "text": "Pops.",
+   "texts": [
+    "Pops.",
+    "Pot"
+   ]
+  },
+  {
+   "start": 16.84,
+   "end": 17.5,
+   "text": "Pot.",
+   "texts": [
+    "Pot.",
+    "Pot"
+   ]
+  },
+  {
+   "start": 19.52,
+   "end": 20.3,
+   "text": "Hable!",
+   "texts": [
+    "Hable!",
+    "Herbal"
+   ]
+  },
+  {
+   "start": 21.32,
+   "end": 22.06,
+   "text": "Herbal",
+   "texts": [
+    "Herbal"
+   ]
+  },
+  {
+   "start": 24.06,
+   "end": 24.68,
+   "text": "Ill",
+   "texts": [
+    "Ill"
+   ]
+  },
+  {
+   "start": 26.7,
+   "end": 27.68,
+   "text": "Talented.",
+   "texts": [
+    "Talented.",
+    "Talented"
+   ]
+  },
+  {
+   "start": 31.84,
+   "end": 33.74,
+   "text": "Exploring the topic.",
+   "texts": [
+    "Exploring the topic.",
+    "Exploring the topic"
+   ]
+  },
+  {
+   "start": 35.78,
+   "end": 36.68,
+   "text": "Lion.",
+   "texts": [
+    "Lion.",
+    "Lion"
+   ]
+  },
+  {
+   "start": 38.68,
+   "end": 39.68,
+   "text": "President",
+   "texts": [
+    "President"
+   ]
+  },
+  {
+   "start": 41.72,
+   "end": 42.7,
+   "text": "Bravely",
+   "texts": [
+    "Bravely"
+   ]
+  },
+  {
+   "start": 44.7,
+   "end": 45.6,
+   "text": "Monitor",
+   "texts": [
+    "Monitor"
+   ]
+  },
+  {
+   "start": 46.64,
+   "end": 47.58,
+   "text": "Monitor.",
+   "texts": [
+    "Monitor.",
+    "Monitor"
+   ]
+  },
+  {
+   "start": 49.58,
+   "end": 50.66,
+   "text": "Clarify.",
+   "texts": [
+    "Clarify.",
+    "Clarify"
+   ]
+  },
+  {
+   "start": 52.68,
+   "end": 53.44,
+   "text": "Clue",
+   "texts": [
+    "Clue"
+   ]
+  },
+  {
+   "start": 55.48,
+   "end": 56.54,
+   "text": "embroidery",
+   "texts": [
+    "embroidery"
+   ]
+  },
+  {
+   "start": 58.56,
+   "end": 59.54,
+   "text": "Manchu.",
+   "texts": [
+    "Manchu.",
+    "Manchu"
+   ]
+  },
+  {
+   "start": 60.54,
+   "end": 61.52,
+   "text": "Manchu.",
+   "texts": [
+    "Manchu."
+   ]
+  },
+  {
+   "start": 63.66,
+   "end": 64.44,
+   "text": "Fashion",
+   "texts": [
+    "Fashion"
+   ]
+  },
+  {
+   "start": 66.46,
+   "end": 67.24,
+   "text": "Wedding.",
+   "texts": [
+    "Wedding.",
+    "Wedding"
+   ]
+  },
+  {
+   "start": 69.26,
+   "end": 70.1,
+   "text": "Married.",
+   "texts": [
+    "Married.",
+    "Married"
+   ]
+  },
+  {
+   "start": 72.12,
+   "end": 72.86,
+   "text": "Trader.",
+   "texts": [
+    "Trader.",
+    "Trader"
+   ]
+  },
+  {
+   "start": 74.86,
+   "end": 75.68,
+   "text": "Warmly.",
+   "texts": [
+    "Warmly.",
+    "Warmly"
+   ]
+  },
+  {
+   "start": 76.7,
+   "end": 77.6,
+   "text": "Warmly.",
+   "texts": [
+    "Warmly."
+   ]
+  },
+  {
+   "start": 79.6,
+   "end": 80.44,
+   "text": "Reli...",
+   "texts": [
+    "Reli...",
+    "Warmly"
+   ]
+  },
+  {
+   "start": 82.42,
+   "end": 83.12,
+   "text": "Camel",
+   "texts": [
+    "Camel"
+   ]
+  },
+  {
+   "start": 85.12,
+   "end": 86.24,
+   "text": "Transport",
+   "texts": [
+    "Transport"
+   ]
+  },
+  {
+   "start": 87.26,
+   "end": 88.36,
+   "text": "Transport",
+   "texts": [
+    "Transport"
+   ]
+  },
+  {
+   "start": 89.38,
+   "end": 90.4,
+   "text": "Transport",
+   "texts": [
+    "Transport"
+   ]
+  },
+  {
+   "start": 91.4,
+   "end": 92.48,
+   "text": "Transport Transport",
+   "texts": [
+    "Transport",
+    "Transport Transport"
+   ]
+  },
+  {
+   "start": 94.5,
+   "end": 95.82,
+   "text": "North Western",
+   "texts": [
+    "North Western"
+   ]
+  },
+  {
+   "start": 96.84,
+   "end": 98.12,
+   "text": "North Western.",
+   "texts": [
+    "North Western.",
+    "North Western"
+   ]
+  },
+  {
+   "start": 100.12,
+   "end": 101.04,
+   "text": "Tradition!",
+   "texts": [
+    "Tradition!",
+    "tradition"
+   ]
+  },
+  {
+   "start": 103.02,
+   "end": 104.06,
+   "text": "Water wheel",
+   "texts": [
+    "Water wheel",
+    "waterwheel"
+   ]
+  },
+  {
+   "start": 105.08,
+   "end": 106.1,
+   "text": "Water wheel.",
+   "texts": [
+    "Water wheel.",
+    "waterwheel"
+   ]
+  },
+  {
+   "start": 108.04,
+   "end": 108.86,
+   "text": "Grand!",
+   "texts": [
+    "Grand!",
+    "grand"
+   ]
+  },
+  {
+   "start": 110.88,
+   "end": 111.62,
+   "text": "Can now...",
+   "texts": [
+    "Can now...",
+    "canal"
+   ]
+  },
+  {
+   "start": 112.64,
+   "end": 113.32,
+   "text": "miss",
+   "texts": [
+    "Ms.",
+    "miss"
+   ]
+  },
+  {
+   "start": 114.34,
+   "end": 115.0,
+   "text": "MESS",
+   "texts": [
+    "MESS",
+    "mers"
+   ]
+  },
+  {
+   "start": 117.0,
+   "end": 117.58,
+   "text": "Leaf.",
+   "texts": [
+    "Leaf.",
+    "leaf"
+   ]
+  },
+  {
+   "start": 118.8,
+   "end": 119.64,
+   "text": "Leaves.",
+   "texts": [
+    "Leaves.",
+    "leaves"
+   ]
+  },
+  {
+   "start": 121.64,
+   "end": 122.38,
+   "text": "Tense.",
+   "texts": [
+    "Tense.",
+    "tents"
+   ]
+  },
+  {
+   "start": 124.42,
+   "end": 125.3,
+   "text": "Actual",
+   "texts": [
+    "Actual",
+    "actual"
+   ]
+  },
+  {
+   "start": 127.3,
+   "end": 127.98,
+   "text": "Roll.",
+   "texts": [
+    "Roll.",
+    "role"
+   ]
+  },
+  {
+   "start": 130.0,
+   "end": 130.9,
+   "text": "Swing.",
+   "texts": [
+    "Swing."
+   ]
+  },
+  {
+   "start": 132.92,
+   "end": 133.8,
+   "text": "Korean",
+   "texts": [
+    "Korean"
+   ]
+  },
+  {
+   "start": 135.8,
+   "end": 136.56,
+   "text": "On to...",
+   "texts": [
+    "On to..."
+   ]
+  },
+  {
+   "start": 137.56,
+   "end": 138.36,
+   "text": "On to...",
+   "texts": [
+    "On to...",
+    "Onto"
+   ]
+  },
+  {
+   "start": 140.38,
+   "end": 141.26,
+   "text": "Onto Article",
+   "texts": [
+    "Article",
+    "Onto Article"
+   ]
+  },
+  {
+   "start": 142.26,
+   "end": 143.1,
+   "text": "Article",
+   "texts": [
+    "Article"
+   ]
+  },
+  {
+   "start": 147.12,
+   "end": 149.08,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "Developing"
+   ]
+  },
+  {
+   "start": 151.12,
+   "end": 151.76,
+   "text": "Knee.",
+   "texts": [
+    "Knee.",
+    "knee"
+   ]
+  },
+  {
+   "start": 153.78,
+   "end": 154.54,
+   "text": "Treats.",
+   "texts": [
+    "Treats.",
+    "treat"
+   ]
+  },
+  {
+   "start": 156.56,
+   "end": 156.92,
+   "text": "Pack!",
+   "texts": [
+    "Pack!",
+    "pack"
+   ]
+  },
+  {
+   "start": 159.26,
+   "end": 159.9,
+   "text": "Boil!",
+   "texts": [
+    "Boil!",
+    "boil"
+   ]
+  },
+  {
+   "start": 161.9,
+   "end": 162.66,
+   "text": "Press.",
+   "texts": [
+    "Press.",
+    "press"
+   ]
+  },
+  {
+   "start": 164.74,
+   "end": 165.72,
+   "text": "Traditional.",
+   "texts": [
+    "Traditional.",
+    "traditional"
+   ]
+  },
+  {
+   "start": 167.72,
+   "end": 168.52,
+   "text": "Roast.",
+   "texts": [
+    "Roast.",
+    "roast"
+   ]
+  },
+  {
+   "start": 170.54,
+   "end": 171.2,
+   "text": "oven",
+   "texts": [
+    "oven"
+   ]
+  },
+  {
+   "start": 173.22,
+   "end": 174.12,
+   "text": "Skin!",
+   "texts": [
+    "Skin!",
+    "skin"
+   ]
+  },
+  {
+   "start": 176.12,
+   "end": 176.9,
+   "text": "Onion",
+   "texts": [
+    "Onion",
+    "onion"
+   ]
+  },
+  {
+   "start": 178.9,
+   "end": 179.78,
+   "text": "Invite.",
+   "texts": [
+    "Invite.",
+    "invite"
+   ]
+  },
+  {
+   "start": 181.78,
+   "end": 182.82,
+   "text": "Someday.",
+   "texts": [
+    "Someday."
+   ]
+  },
+  {
+   "start": 186.84,
+   "end": 187.64,
+   "text": "Wrapping up the top.",
+   "texts": [
+    "Wrapping up the top.",
+    "wrapping up"
+   ]
+  },
+  {
+   "start": 187.96,
+   "end": 188.74,
+   "text": "up the topic.",
+   "texts": [
+    "up the topic.",
+    "the topic"
+   ]
+  },
+  {
+   "start": 190.82,
+   "end": 191.6,
+   "text": "Feature!",
+   "texts": [
+    "Feature!",
+    "feature"
+   ]
+  },
+  {
+   "start": 193.6,
+   "end": 194.42,
+   "text": "Suit!",
+   "texts": [
+    "Suit!",
+    "suit"
+   ]
+  },
+  {
+   "start": 196.44,
+   "end": 197.36,
+   "text": "Jacket!",
+   "texts": [
+    "Jacket!",
+    "jacket"
+   ]
+  },
+  {
+   "start": 199.36,
+   "end": 200.44,
+   "text": "Characteristic.",
+   "texts": [
+    "Characteristic."
+   ]
+  },
+  {
+   "start": 202.68,
+   "end": 203.86,
+   "text": "Characteristic Overseas",
+   "texts": [
+    "Overseas",
+    "Characteristic Overseas"
+   ]
+  },
+  {
+   "start": 204.88,
+   "end": 205.98,
+   "text": "Overseas.",
+   "texts": [
+    "Overseas.",
+    "Overseas"
+   ]
+  },
+  {
+   "start": 207.98,
+   "end": 208.8,
+   "text": "Local.",
+   "texts": [
+    "Local.",
+    "Local"
+   ]
+  },
+  {
+   "start": 210.82,
+   "end": 211.42,
+   "text": "Inc.",
+   "texts": [
+    "Inc."
+   ]
+  },
+  {
+   "start": 213.5,
+   "end": 214.58,
+   "text": "Movement.",
+   "texts": [
+    "Movement."
+   ]
+  },
+  {
+   "start": 216.62,
+   "end": 217.46,
+   "text": "Beauty",
+   "texts": [
+    "Beauty"
+   ]
+  }
+ ]
+}

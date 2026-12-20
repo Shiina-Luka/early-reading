@@ -1,0 +1,466 @@
+{
+ "book": "grade8-vol2",
+ "unit": 11,
+ "tokens": [
+  {
+   "start": 1.56,
+   "end": 2.96,
+   "text": "Unit"
+  },
+  {
+   "start": 2.96,
+   "end": 4.36,
+   "text": "11"
+  },
+  {
+   "start": 4.36,
+   "end": 5.62,
+   "text": "Preparing"
+  },
+  {
+   "start": 5.62,
+   "end": 6.08,
+   "text": "for"
+  },
+  {
+   "start": 6.08,
+   "end": 6.34,
+   "text": "the"
+  },
+  {
+   "start": 6.34,
+   "end": 7.04,
+   "text": "topic"
+  },
+  {
+   "start": 9.92,
+   "end": 11.32,
+   "text": "Fantastic"
+  },
+  {
+   "start": 11.32,
+   "end": 12.72,
+   "text": "Kung"
+  },
+  {
+   "start": 12.72,
+   "end": 14.46,
+   "text": "Fu"
+  },
+  {
+   "start": 14.46,
+   "end": 16.08,
+   "text": "Pot"
+  },
+  {
+   "start": 16.08,
+   "end": 17.88,
+   "text": "Pot"
+  },
+  {
+   "start": 19.72,
+   "end": 21.12,
+   "text": "Herbal"
+  },
+  {
+   "start": 21.12,
+   "end": 23.6,
+   "text": "Herbal"
+  },
+  {
+   "start": 23.6,
+   "end": 25.22,
+   "text": "Ill"
+  },
+  {
+   "start": 27.28,
+   "end": 28.68,
+   "text": "Talented"
+  },
+  {
+   "start": 31.3,
+   "end": 32.7,
+   "text": "Exploring"
+  },
+  {
+   "start": 32.7,
+   "end": 33.1,
+   "text": "the"
+  },
+  {
+   "start": 33.1,
+   "end": 33.8,
+   "text": "topic"
+  },
+  {
+   "start": 35.88,
+   "end": 37.28,
+   "text": "Lion"
+  },
+  {
+   "start": 38.94,
+   "end": 40.34,
+   "text": "President"
+  },
+  {
+   "start": 43.14,
+   "end": 43.84,
+   "text": "Bravely"
+  },
+  {
+   "start": 44.54,
+   "end": 45.66,
+   "text": "Monitor"
+  },
+  {
+   "start": 47.44,
+   "end": 48.22,
+   "text": "Monitor"
+  },
+  {
+   "start": 48.84,
+   "end": 50.98,
+   "text": "Clarify"
+  },
+  {
+   "start": 52.22,
+   "end": 53.54,
+   "text": "Clue"
+  },
+  {
+   "start": 56.98,
+   "end": 57.68,
+   "text": "embroidery"
+  },
+  {
+   "start": 58.98,
+   "end": 60.38,
+   "text": "Manchu"
+  },
+  {
+   "start": 61.94,
+   "end": 62.64,
+   "text": "Manchu"
+  },
+  {
+   "start": 64.0,
+   "end": 65.4,
+   "text": "Fashion"
+  },
+  {
+   "start": 66.82,
+   "end": 68.22,
+   "text": "Wedding"
+  },
+  {
+   "start": 69.22,
+   "end": 70.34,
+   "text": "Married"
+  },
+  {
+   "start": 72.3,
+   "end": 73.7,
+   "text": "Trader"
+  },
+  {
+   "start": 75.4,
+   "end": 76.8,
+   "text": "Warmly"
+  },
+  {
+   "start": 78.26,
+   "end": 79.66,
+   "text": "Warmly"
+  },
+  {
+   "start": 81.22,
+   "end": 82.3,
+   "text": "Relie"
+  },
+  {
+   "start": 82.3,
+   "end": 83.5,
+   "text": "Camel"
+  },
+  {
+   "start": 83.5,
+   "end": 86.26,
+   "text": "Transport"
+  },
+  {
+   "start": 86.26,
+   "end": 88.7,
+   "text": "Transport"
+  },
+  {
+   "start": 88.7,
+   "end": 90.54,
+   "text": "Transport"
+  },
+  {
+   "start": 90.54,
+   "end": 92.08,
+   "text": "Transport"
+  },
+  {
+   "start": 92.08,
+   "end": 92.78,
+   "text": "Transport"
+  },
+  {
+   "start": 94.04,
+   "end": 95.02,
+   "text": "North"
+  },
+  {
+   "start": 95.02,
+   "end": 96.7,
+   "text": "Western"
+  },
+  {
+   "start": 96.7,
+   "end": 97.32,
+   "text": "North"
+  },
+  {
+   "start": 97.32,
+   "end": 99.56,
+   "text": "Western"
+  },
+  {
+   "start": 99.56,
+   "end": 101.32,
+   "text": "tradition"
+  },
+  {
+   "start": 101.32,
+   "end": 104.9,
+   "text": "waterwheel"
+  },
+  {
+   "start": 104.9,
+   "end": 106.56,
+   "text": "waterwheel"
+  },
+  {
+   "start": 107.26,
+   "end": 109.1,
+   "text": "grand"
+  },
+  {
+   "start": 109.1,
+   "end": 111.66,
+   "text": "canal"
+  },
+  {
+   "start": 112.56,
+   "end": 114.14,
+   "text": "miss"
+  },
+  {
+   "start": 114.14,
+   "end": 116.8,
+   "text": "mers"
+  },
+  {
+   "start": 116.8,
+   "end": 117.86,
+   "text": "leaf"
+  },
+  {
+   "start": 117.86,
+   "end": 120.68,
+   "text": "leaves"
+  },
+  {
+   "start": 121.56,
+   "end": 123.24,
+   "text": "tents"
+  },
+  {
+   "start": 123.24,
+   "end": 125.54,
+   "text": "actual"
+  },
+  {
+   "start": 125.54,
+   "end": 128.06,
+   "text": "role"
+  },
+  {
+   "start": 131.28,
+   "end": 132.68,
+   "text": "Swing"
+  },
+  {
+   "start": 132.68,
+   "end": 134.08,
+   "text": "Korean"
+  },
+  {
+   "start": 137.6,
+   "end": 139.0,
+   "text": "Onto"
+  },
+  {
+   "start": 139.0,
+   "end": 140.4,
+   "text": "Onto"
+  },
+  {
+   "start": 140.4,
+   "end": 141.44,
+   "text": "Article"
+  },
+  {
+   "start": 141.44,
+   "end": 145.32,
+   "text": "Article"
+  },
+  {
+   "start": 148.0,
+   "end": 149.4,
+   "text": "Developing"
+  },
+  {
+   "start": 149.4,
+   "end": 150.8,
+   "text": "the"
+  },
+  {
+   "start": 150.8,
+   "end": 150.8,
+   "text": "topic"
+  },
+  {
+   "start": 150.8,
+   "end": 152.2,
+   "text": "knee"
+  },
+  {
+   "start": 152.2,
+   "end": 154.68,
+   "text": "treat"
+  },
+  {
+   "start": 154.68,
+   "end": 158.18,
+   "text": "pack"
+  },
+  {
+   "start": 158.18,
+   "end": 160.34,
+   "text": "boil"
+  },
+  {
+   "start": 160.34,
+   "end": 163.14,
+   "text": "press"
+  },
+  {
+   "start": 163.14,
+   "end": 165.8,
+   "text": "traditional"
+  },
+  {
+   "start": 165.8,
+   "end": 169.06,
+   "text": "roast"
+  },
+  {
+   "start": 169.06,
+   "end": 171.94,
+   "text": "oven"
+  },
+  {
+   "start": 171.94,
+   "end": 174.4,
+   "text": "skin"
+  },
+  {
+   "start": 174.4,
+   "end": 177.22,
+   "text": "onion"
+  },
+  {
+   "start": 177.22,
+   "end": 178.94,
+   "text": "invite"
+  },
+  {
+   "start": 183.34,
+   "end": 184.74,
+   "text": "someday"
+  },
+  {
+   "start": 186.66,
+   "end": 187.36,
+   "text": "wrapping"
+  },
+  {
+   "start": 187.36,
+   "end": 187.86,
+   "text": "up"
+  },
+  {
+   "start": 187.86,
+   "end": 188.24,
+   "text": "the"
+  },
+  {
+   "start": 188.24,
+   "end": 189.96,
+   "text": "topic"
+  },
+  {
+   "start": 190.84,
+   "end": 192.74,
+   "text": "feature"
+  },
+  {
+   "start": 192.74,
+   "end": 195.1,
+   "text": "suit"
+  },
+  {
+   "start": 196.44,
+   "end": 197.46,
+   "text": "jacket"
+  },
+  {
+   "start": 202.08,
+   "end": 203.48,
+   "text": "Characteristic"
+  },
+  {
+   "start": 203.48,
+   "end": 204.88,
+   "text": "Overseas"
+  },
+  {
+   "start": 204.88,
+   "end": 207.02,
+   "text": "Overseas"
+  },
+  {
+   "start": 207.02,
+   "end": 209.06,
+   "text": "Local"
+  },
+  {
+   "start": 209.06,
+   "end": 211.42,
+   "text": "Inc."
+  },
+  {
+   "start": 214.6,
+   "end": 216.0,
+   "text": "Movement"
+  },
+  {
+   "start": 216.0,
+   "end": 217.4,
+   "text": "Beauty"
+  }
+ ]
+}

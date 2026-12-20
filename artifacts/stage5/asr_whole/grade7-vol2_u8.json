@@ -1,0 +1,511 @@
+{
+ "book": "grade7-vol2",
+ "unit": 8,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.78,
+   "text": "Unit"
+  },
+  {
+   "start": 0.78,
+   "end": 1.8,
+   "text": "8."
+  },
+  {
+   "start": 2.5,
+   "end": 2.96,
+   "text": "Preparing"
+  },
+  {
+   "start": 2.96,
+   "end": 3.46,
+   "text": "for"
+  },
+  {
+   "start": 3.46,
+   "end": 3.72,
+   "text": "the"
+  },
+  {
+   "start": 3.72,
+   "end": 4.42,
+   "text": "topic."
+  },
+  {
+   "start": 6.34,
+   "end": 7.14,
+   "text": "Planet."
+  },
+  {
+   "start": 9.14,
+   "end": 9.86,
+   "text": "Ocean."
+  },
+  {
+   "start": 12.86,
+   "end": 14.26,
+   "text": "Metre."
+  },
+  {
+   "start": 14.64,
+   "end": 15.56,
+   "text": "Kilometer."
+  },
+  {
+   "start": 17.64,
+   "end": 18.42,
+   "text": "Through."
+  },
+  {
+   "start": 20.3,
+   "end": 20.92,
+   "text": "Eastern."
+  },
+  {
+   "start": 22.86,
+   "end": 24.06,
+   "text": "Freshwater."
+  },
+  {
+   "start": 25.9,
+   "end": 26.66,
+   "text": "Million."
+  },
+  {
+   "start": 28.42,
+   "end": 29.24,
+   "text": "Inland."
+  },
+  {
+   "start": 32.06,
+   "end": 33.46,
+   "text": "inland"
+  },
+  {
+   "start": 33.46,
+   "end": 34.86,
+   "text": "northeast"
+  },
+  {
+   "start": 34.86,
+   "end": 37.6,
+   "text": "large"
+  },
+  {
+   "start": 37.6,
+   "end": 40.86,
+   "text": "deep"
+  },
+  {
+   "start": 40.86,
+   "end": 43.56,
+   "text": "wide"
+  },
+  {
+   "start": 46.16,
+   "end": 47.56,
+   "text": "everywhere"
+  },
+  {
+   "start": 47.56,
+   "end": 48.96,
+   "text": "ground"
+  },
+  {
+   "start": 48.96,
+   "end": 51.14,
+   "text": "into"
+  },
+  {
+   "start": 51.14,
+   "end": 53.6,
+   "text": "into"
+  },
+  {
+   "start": 53.6,
+   "end": 56.4,
+   "text": "form"
+  },
+  {
+   "start": 56.4,
+   "end": 58.28,
+   "text": "cloud"
+  },
+  {
+   "start": 58.28,
+   "end": 60.98,
+   "text": "ice"
+  },
+  {
+   "start": 60.98,
+   "end": 64.68,
+   "text": "drop"
+  },
+  {
+   "start": 66.18,
+   "end": 67.58,
+   "text": "full"
+  },
+  {
+   "start": 68.28,
+   "end": 69.96,
+   "text": "exploring"
+  },
+  {
+   "start": 69.96,
+   "end": 70.44,
+   "text": "the"
+  },
+  {
+   "start": 70.44,
+   "end": 71.28,
+   "text": "topic"
+  },
+  {
+   "start": 71.88,
+   "end": 73.06,
+   "text": "useful"
+  },
+  {
+   "start": 73.06,
+   "end": 75.52,
+   "text": "wash"
+  },
+  {
+   "start": 77.26,
+   "end": 78.66,
+   "text": "outside"
+  },
+  {
+   "start": 80.3,
+   "end": 81.7,
+   "text": "cycle"
+  },
+  {
+   "start": 82.28,
+   "end": 84.4,
+   "text": "quick"
+  },
+  {
+   "start": 85.28,
+   "end": 86.32,
+   "text": "shower"
+  },
+  {
+   "start": 86.32,
+   "end": 88.54,
+   "text": "off,"
+  },
+  {
+   "start": 90.0,
+   "end": 91.18,
+   "text": "tap,"
+  },
+  {
+   "start": 92.44,
+   "end": 93.24,
+   "text": "while,"
+  },
+  {
+   "start": 95.98,
+   "end": 95.98,
+   "text": "brush,"
+  },
+  {
+   "start": 97.3,
+   "end": 98.18,
+   "text": "tooth,"
+  },
+  {
+   "start": 99.26,
+   "end": 100.82,
+   "text": "teeth,"
+  },
+  {
+   "start": 102.28,
+   "end": 102.98,
+   "text": "reuse,"
+  },
+  {
+   "start": 105.14,
+   "end": 105.88,
+   "text": "matter,"
+  },
+  {
+   "start": 107.64,
+   "end": 108.5,
+   "text": "fact,"
+  },
+  {
+   "start": 110.32,
+   "end": 111.06,
+   "text": "valuable,"
+  },
+  {
+   "start": 113.4,
+   "end": 114.06,
+   "text": "enough,"
+  },
+  {
+   "start": 116.06,
+   "end": 116.3,
+   "text": "one"
+  },
+  {
+   "start": 120.32,
+   "end": 121.72,
+   "text": "must"
+  },
+  {
+   "start": 121.72,
+   "end": 123.12,
+   "text": "collect"
+  },
+  {
+   "start": 123.12,
+   "end": 125.96,
+   "text": "dig"
+  },
+  {
+   "start": 125.96,
+   "end": 128.38,
+   "text": "worry"
+  },
+  {
+   "start": 128.38,
+   "end": 130.96,
+   "text": "story"
+  },
+  {
+   "start": 130.96,
+   "end": 133.78,
+   "text": "cover"
+  },
+  {
+   "start": 133.78,
+   "end": 136.42,
+   "text": "coastline"
+  },
+  {
+   "start": 136.42,
+   "end": 138.64,
+   "text": "Then,"
+  },
+  {
+   "start": 140.18,
+   "end": 141.48,
+   "text": "1000,"
+  },
+  {
+   "start": 143.16,
+   "end": 144.18,
+   "text": "80,"
+  },
+  {
+   "start": 145.94,
+   "end": 147.44,
+   "text": "60,"
+  },
+  {
+   "start": 148.88,
+   "end": 149.98,
+   "text": "billion,"
+  },
+  {
+   "start": 151.16,
+   "end": 152.1,
+   "text": "percent,"
+  },
+  {
+   "start": 154.16,
+   "end": 154.16,
+   "text": "percent,"
+  },
+  {
+   "start": 156.26,
+   "end": 156.26,
+   "text": "land,"
+  },
+  {
+   "start": 157.16,
+   "end": 158.58,
+   "text": "knock,"
+  },
+  {
+   "start": 159.88,
+   "end": 160.86,
+   "text": "door,"
+  },
+  {
+   "start": 162.66,
+   "end": 163.74,
+   "text": "oh,"
+  },
+  {
+   "start": 165.46,
+   "end": 165.94,
+   "text": "step,"
+  },
+  {
+   "start": 170.0,
+   "end": 171.4,
+   "text": "litter"
+  },
+  {
+   "start": 171.4,
+   "end": 172.8,
+   "text": "developing"
+  },
+  {
+   "start": 172.8,
+   "end": 173.5,
+   "text": "the"
+  },
+  {
+   "start": 173.5,
+   "end": 175.56,
+   "text": "topic"
+  },
+  {
+   "start": 175.56,
+   "end": 177.54,
+   "text": "suggestion"
+  },
+  {
+   "start": 177.54,
+   "end": 180.58,
+   "text": "search"
+  },
+  {
+   "start": 180.58,
+   "end": 183.28,
+   "text": "information"
+  },
+  {
+   "start": 185.98,
+   "end": 187.38,
+   "text": "Introduce"
+  },
+  {
+   "start": 187.38,
+   "end": 188.78,
+   "text": "Machine"
+  },
+  {
+   "start": 188.78,
+   "end": 191.56,
+   "text": "Dirty"
+  },
+  {
+   "start": 191.56,
+   "end": 194.1,
+   "text": "Bath"
+  },
+  {
+   "start": 195.16,
+   "end": 196.64,
+   "text": "Throw"
+  },
+  {
+   "start": 196.64,
+   "end": 199.96,
+   "text": "Away"
+  },
+  {
+   "start": 199.96,
+   "end": 203.04,
+   "text": "Still"
+  },
+  {
+   "start": 203.04,
+   "end": 204.72,
+   "text": "wrapping"
+  },
+  {
+   "start": 204.72,
+   "end": 205.14,
+   "text": "up"
+  },
+  {
+   "start": 205.14,
+   "end": 207.46,
+   "text": "the"
+  },
+  {
+   "start": 207.46,
+   "end": 207.46,
+   "text": "topic"
+  },
+  {
+   "start": 207.46,
+   "end": 209.46,
+   "text": "provide"
+  },
+  {
+   "start": 209.46,
+   "end": 212.36,
+   "text": "protect"
+  },
+  {
+   "start": 212.36,
+   "end": 214.64,
+   "text": "soil"
+  },
+  {
+   "start": 214.64,
+   "end": 216.62,
+   "text": "human"
+  },
+  {
+   "start": 216.62,
+   "end": 219.72,
+   "text": "body"
+  },
+  {
+   "start": 219.72,
+   "end": 222.6,
+   "text": "plastic"
+  },
+  {
+   "start": 222.6,
+   "end": 225.0,
+   "text": "rubbish"
+  },
+  {
+   "start": 225.0,
+   "end": 227.86,
+   "text": "bin"
+  },
+  {
+   "start": 227.86,
+   "end": 228.86,
+   "text": "shock"
+  },
+  {
+   "start": 228.86,
+   "end": 231.6,
+   "text": "later"
+  },
+  {
+   "start": 231.6,
+   "end": 235.48,
+   "text": "develop"
+  },
+  {
+   "start": 235.48,
+   "end": 237.74,
+   "text": "habit"
+  },
+  {
+   "start": 237.74,
+   "end": 240.46,
+   "text": "count"
+  },
+  {
+   "start": 240.46,
+   "end": 242.1,
+   "text": "daily"
+  }
+ ]
+}

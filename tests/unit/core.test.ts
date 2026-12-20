@@ -5,6 +5,7 @@ import path from 'node:path';
 import {
   SPEEDS,
   WordLoop,
+  bookLabel,
   buildUnitModels,
   cardHtml,
   computeScaleVariables,
@@ -31,6 +32,7 @@ import {
   stopAtFor,
   stopThresholdFor,
   totalPages,
+  unitRangeLabel,
   validatePackAndVocab,
   wantFor,
   wordIndexAtTime,
@@ -366,6 +368,49 @@ test('T-03/T-06 数据包校验：当前 pack 通过、只认规范化音频路�
   assert.ok(validatePackAndVocab(broken).includes('missing audio URL for unit 2'));
   const badPath: PackManifest = { ...pack, units: pack.units.map((u) => (u.id === 2 ? { ...u, audio: 'audio/Unit_3.mp3' } : u)) };
   assert.ok(validatePackAndVocab({ ...payload, pack: badPath }).some((e) => e.includes('non-normalized audio path for unit 2')));
+});
+
+test('多册：册标签、单元范围标签与 book/sidebarCollapsed 偏好往返', () => {
+  assert.equal(bookLabel(pack), '九年级上册');
+  assert.equal(bookLabel({ grade: 7, volume: '下册' }), '七年级下册');
+  assert.equal(bookLabel({ grade: 8, volume: '' }), '八年级');
+  assert.equal(unitRangeLabel(pack.units), '1–6');
+  assert.equal(unitRangeLabel([{ id: 7 }, { id: 8 }, { id: 9 }, { id: 10 }, { id: 11 }, { id: 12 }]), '7–12');
+  assert.equal(unitRangeLabel([{ id: 3 }]), '3');
+  assert.equal(unitRangeLabel([{ id: 2 }, { id: 4 }]), '2、4');
+  assert.equal(unitRangeLabel([]), '');
+
+  const s = state({ theme: 'dark', wordGap: 2 });
+  const raw = serializePrefs(s, 2, { book: 'grade7-vol2', sidebarCollapsed: true });
+  assert.equal(
+    raw,
+    JSON.stringify({ theme: 'dark', scale: 1, perPage: 1, mode: 'page', speedIdx: 2, playmode: 2, wordGap: 2, book: 'grade7-vol2', sidebarCollapsed: true }),
+  );
+  const loaded = loadPrefs(raw);
+  assert.equal(loaded.book, 'grade7-vol2');
+  assert.equal(loaded.sidebarCollapsed, true);
+  assert.equal(loaded.playMode, 2);
+  assert.equal(loadPrefs('{"book":"","sidebarCollapsed":"yes"}').book, undefined);
+  assert.equal(loadPrefs('{"book":"","sidebarCollapsed":"yes"}').sidebarCollapsed, false);
+  assert.equal(serializePrefs(s, 1, { sidebarCollapsed: false }), JSON.stringify({ theme: 'dark', scale: 1, perPage: 1, mode: 'page', speedIdx: 2, playmode: 1, wordGap: 2, sidebarCollapsed: false }));
+});
+
+test('多册：七上 / 七下 / 八上 / 八下 pack 均通过校验且单元 1–6 或 7–12', () => {
+  for (const id of ['grade7-vol1', 'grade7-vol2', 'grade8-vol1', 'grade8-vol2']) {
+    const p = JSON.parse(readFileSync(path.join(ROOT, 'resources', 'packs', id, 'pack.json'), 'utf8')) as PackManifest;
+    const v = JSON.parse(readFileSync(path.join(ROOT, 'resources', 'packs', id, 'vocab.json'), 'utf8')) as VocabData;
+    const payload: BootstrapPayload = {
+      vocab: v,
+      pack: p,
+      audioUrls: Object.fromEntries(p.units.map((u) => [String(u.id), `early-reading://pack/${p.id}/${u.audio}`])),
+      e2e: false,
+    };
+    assert.deepEqual(validatePackAndVocab(payload), [], id);
+    assert.equal(p.id, id);
+    assert.equal(v.words.length, p.units.reduce((sum, u) => sum + u.wordCount, 0), id);
+    assert.ok(p.units.every((u) => /^audio\/unit\d{1,2}\.mp3$/.test(u.audio)), id);
+    assert.ok(v.words.every((w) => typeof w.start === 'number' && typeof w.end === 'number' && w.end2 > w.end && (w.natural === 1 || w.natural === 2)), id);
+  }
 });
 
 function loopWords(...names: string[]): VocabWord[] {

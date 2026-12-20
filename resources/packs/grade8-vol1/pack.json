@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "grade8-vol1",
+  "grade": 8,
+  "volume": "上册",
+  "scope": "8年级上册 Unit 1–6",
+  "vocab": "vocab.json",
+  "units": [
+    {
+      "id": 1,
+      "title": "My Dream Job",
+      "audio": "audio/unit1.mp3",
+      "bytes": 5114550,
+      "sha256": "82d1a3e51cbc06b8af0fc6c561224c515ab60ae32846bf65e8921c47301c1bb0",
+      "wordCount": 102
+    },
+    {
+      "id": 2,
+      "title": "The World of Art",
+      "audio": "audio/unit2.mp3",
+      "bytes": 5058147,
+      "sha256": "44d80495ac3db79a125350a720c7116260f837eff2af6114eb53da8e9536990d",
+      "wordCount": 104
+    },
+    {
+      "id": 3,
+      "title": "Sound Body, Sound Mind",
+      "audio": "audio/unit3.mp3",
+      "bytes": 4156176,
+      "sha256": "41429f78e1ed589c8e31380fcc53ec8c4a82f04b3744914653286888eae77334",
+      "wordCount": 84
+    },
+    {
+      "id": 4,
+      "title": "Changing and Growing",
+      "audio": "audio/unit4.mp3",
+      "bytes": 3992295,
+      "sha256": "8fcd735662f6204b9431dae508006b5ec3c341bfb96203a0017c6a6e7c7c51dc",
+      "wordCount": 83
+    },
+    {
+      "id": 5,
+      "title": "Amazing Places",
+      "audio": "audio/unit5.mp3",
+      "bytes": 4015230,
+      "sha256": "c912340f2bbb2719e92f34018b4582ddcdfc83b1a294b0e6669ac78e691e21ef",
+      "wordCount": 83
+    },
+    {
+      "id": 6,
+      "title": "Earth and Beyond",
+      "audio": "audio/unit6.mp3",
+      "bytes": 3512745,
+      "sha256": "755b4da6e6a719adc75f8b97f94bff1035372dae7c772572d327875c5e6591af",
+      "wordCount": 69
+    }
+  ]
+}

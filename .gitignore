@@ -12,6 +12,9 @@ apps/android/android/app/build/
 apps/android/android/app/src/main/assets/public/
 apps/android/android/capacitor-cordova-android-plugins/build/
 
+# 本地下载的原始素材（官方电子课本 PDF 与原始音频，不入库）
+Download/
+
 # 本地会话存档与助手工作目录（不随仓库分发）
 .workbuddy-ai/
 .dsh_migration/

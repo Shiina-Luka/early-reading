@@ -1,4 +1,5 @@
 import {
+  bookLabel,
   buildUnitModels,
   cardHtml,
   computeScaleVariables,
@@ -21,12 +22,14 @@ import {
   stopThresholdFor,
   TOAST_DURATION_MS,
   totalPages,
+  unitRangeLabel,
   wantFor,
   WordLoop,
   wordIndexAtTime,
 } from '@early-reading/core';
 import type {
-  BootstrapPayload,
+  BookPayload,
+  LibraryPayload,
   PlayMode,
   ReadingState,
   Theme,
@@ -45,6 +48,19 @@ function $<T extends Element>(selector: string): T {
   return el as T;
 }
 
+function escapeAttr(s: unknown): string {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => {
+    const table: Record<string, string> = {
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;',
+    };
+    return table[c];
+  });
+}
+
 /**
  * 桌面控制器：对应原网页 <script> 的状态、事件与时间逻辑。
  * 纯规则在 @early-reading/core；声音唯一出入口是 AudioPort（桌面为 HtmlAudioAdapter）。
@@ -52,9 +68,13 @@ function $<T extends Element>(selector: string): T {
 class ReadingApp {
   private state: ReadingState = createDefaultState();
   private playMode: PlayMode = 1;
-  private readonly data: VocabData;
-  private readonly words: VocabWord[];
-  private readonly audioUrls: Record<string, string>;
+  private readonly books: BookPayload[];
+  private activeBookId = '';
+  private data: VocabData;
+  private words: VocabWord[];
+  private audioUrls: Record<string, string>;
+  private sidebarCollapsed = false;
+  private readonly openBooks = new Set<string>();
   private readonly audio: AudioPort;
   private readonly loop = new WordLoop();
   private playing = false;
@@ -81,7 +101,11 @@ class ReadingApp {
   private readonly fontPlus = $<HTMLButtonElement>('#fontPlus');
   private readonly themeBtn = $<HTMLButtonElement>('#themeBtn');
   private readonly fsBtn = $<HTMLButtonElement>('#fsBtn');
-  private readonly unitBar = $<HTMLElement>('#unitBar');
+  private readonly sidebar = $<HTMLElement>('#sidebar');
+  private readonly bookList = $<HTMLElement>('#bookList');
+  private readonly sidebarToggle = $<HTMLButtonElement>('#sidebarToggle');
+  private readonly brandTitle = $<HTMLDivElement>('#brandTitle');
+  private readonly brandSub = $<HTMLDivElement>('#brandSub');
   private readonly stage = $<HTMLElement>('#stage');
   private readonly cards = $<HTMLDivElement>('#cards');
   private readonly empty = $<HTMLDivElement>('#empty');
@@ -89,10 +113,14 @@ class ReadingApp {
   private readonly toastEl = $<HTMLDivElement>('#toast');
   private readonly gapButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('.gap-btn'));
 
-  constructor(payload: BootstrapPayload) {
-    this.data = payload.vocab;
-    this.words = payload.vocab.words;
-    this.audioUrls = payload.audioUrls;
+  constructor(payload: LibraryPayload) {
+    if (!payload.books.length) throw new Error('No books in bootstrap payload');
+    this.books = payload.books;
+    const initial = this.books[this.books.length - 1];
+    this.data = initial.vocab;
+    this.words = initial.vocab.words;
+    this.audioUrls = initial.audioUrls;
+    this.activeBookId = initial.pack.id;
     this.audio = new HtmlAudioAdapter();
 
     this.audio.on('timeupdate', () => this.onAudioTime());
@@ -119,6 +147,15 @@ class ReadingApp {
     const loaded = loadPrefs(raw);
     this.state = loaded.state;
     this.playMode = loaded.playMode;
+    this.sidebarCollapsed = loaded.sidebarCollapsed;
+    // 窄屏（Android 竖屏/小窗）首次启动默认收起抽屉，避免侧边栏盖住单词卡。
+    if (!(typeof raw === 'string' && raw.includes('"sidebarCollapsed"')) && this.isNarrowLayout()) {
+      this.sidebarCollapsed = true;
+    }
+    const initial = this.bookById(loaded.book) ?? this.defaultBook();
+    this.applyBook(initial);
+    this.openBooks.add(initial.pack.id);
+    this.applySidebarCollapsed();
     this.setPlayMode(this.playMode);
     this.setGap(this.state.wordGap);
     document.body.setAttribute('data-theme', this.state.theme);
@@ -127,9 +164,79 @@ class ReadingApp {
     this.perPageSel.value = String(this.state.perPage);
     this.followBtn.textContent = '▶ 跟读';
     this.applyScale();
-    this.buildUnitBar();
+    this.buildSidebar();
     this.render();
     this.autoBtn.textContent = '▶ 播放';
+  }
+
+  // ------------------------------------------------------------------
+  // 多册：当前册切换、侧边栏（每册一个隔断）
+  // ------------------------------------------------------------------
+
+  private bookById(id: string | undefined): BookPayload | undefined {
+    if (!id) return undefined;
+    return this.books.find((book) => book.pack.id === id);
+  }
+
+  private defaultBook(): BookPayload {
+    return this.bookById('grade9-vol1') ?? this.books[this.books.length - 1];
+  }
+
+  private get activeBook(): BookPayload {
+    return this.bookById(this.activeBookId) ?? this.books[0];
+  }
+
+  private applyBook(book: BookPayload): void {
+    this.activeBookId = book.pack.id;
+    this.data = book.vocab;
+    this.words = book.vocab.words;
+    this.audioUrls = book.audioUrls;
+    this.brandTitle.textContent = '早读跟读 · ' + bookLabel(book.pack) + '英语词汇';
+    const range = unitRangeLabel(book.vocab.meta.units);
+    this.brandSub.textContent = book.vocab.meta.book + ' · Unit ' + range + ' · 共 ' + book.vocab.words.length + ' 词';
+  }
+
+  private applySidebarCollapsed(): void {
+    this.sidebar.classList.toggle('collapsed', this.sidebarCollapsed);
+    this.sidebarToggle.textContent = this.sidebarCollapsed ? '☰' : '«';
+    this.sidebarToggle.title = this.sidebarCollapsed ? '展开早读列表' : '折叠侧边栏';
+    this.sidebarToggle.setAttribute('aria-expanded', String(!this.sidebarCollapsed));
+  }
+
+  private isNarrowLayout(): boolean {
+    return typeof window.matchMedia === 'function' && window.matchMedia('(max-width:760px)').matches;
+  }
+
+  private toggleSidebar(): void {
+    this.sidebarCollapsed = !this.sidebarCollapsed;
+    this.applySidebarCollapsed();
+    this.savePrefs();
+  }
+
+  private selectUnit(bookId: string, unit: UnitSelection): void {
+    const book = this.bookById(bookId);
+    if (!book) return;
+    if (bookId !== this.activeBookId) {
+      if (this.state.follow) this.stopFollow(true);
+      else {
+        this.stopOfficial();
+        this.stopAuto();
+      }
+      this.applyBook(book);
+    }
+    this.openBooks.add(bookId);
+    this.state.unit = unit;
+    this.state.page = 1;
+    this.stopAuto();
+    this.buildSidebar();
+    this.render();
+    // 窄屏上选完单元自动收起抽屉，让单词卡完整显示。
+    if (!this.sidebarCollapsed && this.isNarrowLayout()) {
+      this.sidebarCollapsed = true;
+      this.applySidebarCollapsed();
+    }
+    this.savePrefs();
+    if (this.state.follow) this.followCurrent();
   }
 
   // ------------------------------------------------------------------
@@ -157,7 +264,7 @@ class ReadingApp {
 
   /** 原版 playUnitFrom（L232–L262）。返回 false 的路径与原版一致。 */
   private playUnitFrom(word: string | null): boolean {
-    let u: number = this.state.unit === 'all' ? 1 : this.state.unit;
+    let u: number = this.state.unit === 'all' ? this.firstUnitId() : this.state.unit;
     let target: VocabWord | null = null;
     if (word) {
       const needle = String(word).toLowerCase();
@@ -183,7 +290,7 @@ class ReadingApp {
       this.render();
     }
     try {
-      this.audio.load(String(u), src);
+      this.audio.load(this.activeBookId + ':' + u, src);
       const request = ++this.playRequestId;
       const start = target ? target.start : 0;
       void (async () => {
@@ -201,8 +308,16 @@ class ReadingApp {
     }
   }
 
+  private firstUnitId(): number {
+    const units = this.data.meta.units;
+    return units.length ? units[0].id : 1;
+  }
+
   private audioUnit(): number {
-    return this.audio.currentSourceKey ? Number(this.audio.currentSourceKey) : 0;
+    const key = this.audio.currentSourceKey;
+    if (!key) return 0;
+    const sep = key.lastIndexOf(':');
+    return Number(sep >= 0 ? key.slice(sep + 1) : key);
   }
 
   /** 原版 currentWordByTime（L263–L273）。 */
@@ -342,7 +457,13 @@ class ReadingApp {
 
   private savePrefs(): void {
     try {
-      localStorage.setItem(PREFS_KEY, serializePrefs(this.state, this.playMode));
+      localStorage.setItem(
+        PREFS_KEY,
+        serializePrefs(this.state, this.playMode, {
+          book: this.activeBookId,
+          sidebarCollapsed: this.sidebarCollapsed,
+        }),
+      );
     } catch {
       // 原版静默。
     }
@@ -396,40 +517,56 @@ class ReadingApp {
   // 渲染：与原版 cardHTML / soloHTML / buildUnitBar / render 同 DOM
   // ------------------------------------------------------------------
 
-  private buildUnitBar(): void {
-    const models = buildUnitModels(this.data, this.state.unit);
+  private buildSidebar(): void {
     let html = '';
-    for (const m of models) {
+    for (const book of this.books) {
+      const id = book.pack.id;
+      const isActive = id === this.activeBookId;
+      const isOpen = this.openBooks.has(id);
+      const models = buildUnitModels(book.vocab, isActive ? this.state.unit : -1);
+      let unitsHtml = '';
+      for (const m of models) {
+        unitsHtml +=
+          '<button class="unit-btn' +
+          (m.active ? ' active' : '') +
+          '" data-book="' +
+          escapeAttr(id) +
+          '" data-unit="' +
+          m.key +
+          '" type="button"><b>' +
+          m.heading +
+          '</b><small>' +
+          m.detail +
+          '</small></button>';
+      }
       html +=
-        '<button class="unit-btn' +
-        (m.active ? ' active' : '') +
-        '" data-unit="' +
-        m.key +
-        '" type="button"><b>' +
-        m.heading +
-        '</b><small>' +
-        m.detail +
-        '</small></button>';
+        '<section class="book-group' +
+        (isActive ? ' active' : '') +
+        (isOpen ? ' open' : '') +
+        '" data-book="' +
+        escapeAttr(id) +
+        '">' +
+        '<button class="book-head" type="button" data-book-toggle="' +
+        escapeAttr(id) +
+        '" aria-expanded="' +
+        (isOpen ? 'true' : 'false') +
+        '"><span class="book-caret">' +
+        (isOpen ? '▾' : '▸') +
+        '</span><span class="book-name">' +
+        escapeAttr(bookLabel(book.pack)) +
+        '</span><span class="book-count">' +
+        book.vocab.words.length +
+        ' 词</span></button>' +
+        (isOpen ? '<div class="book-units">' + unitsHtml + '</div>' : '') +
+        '</section>';
     }
-    this.unitBar.innerHTML = html;
-    this.unitBar.querySelectorAll<HTMLButtonElement>('.unit-btn').forEach((b) => {
-      b.addEventListener('click', () => {
-        const raw = b.getAttribute('data-unit');
-        const unit: UnitSelection = raw === 'all' ? 'all' : Number(raw);
-        this.state.unit = unit;
-        this.state.page = 1;
-        this.stopAuto();
-        this.buildUnitBar();
-        this.render();
-        this.savePrefs();
-        if (this.state.follow) this.followCurrent();
-      });
-    });
+    this.bookList.innerHTML = html;
   }
 
   private syncUnitBarActive(): void {
-    this.unitBar.querySelectorAll<HTMLElement>('[data-unit]').forEach((b) => {
-      b.classList.toggle('active', b.getAttribute('data-unit') === String(this.state.unit));
+    this.bookList.querySelectorAll<HTMLElement>('.unit-btn').forEach((b) => {
+      const on = b.getAttribute('data-book') === this.activeBookId && b.getAttribute('data-unit') === String(this.state.unit);
+      b.classList.toggle('active', on);
     });
   }
 
@@ -453,7 +590,7 @@ class ReadingApp {
     this.modeScroll.classList.toggle('on', this.state.mode === 'scroll');
     this.stage.scrollTop = 0;
     this.progressBar.style.width = '0%';
-    document.title = documentTitle(this.state, q);
+    document.title = documentTitle(this.state, q, bookLabel(this.activeBook.pack), unitRangeLabel(this.data.meta.units));
   }
 
   // ------------------------------------------------------------------
@@ -670,6 +807,25 @@ class ReadingApp {
   }
 
   private bindEvents(): void {
+    this.sidebarToggle.addEventListener('click', () => this.toggleSidebar());
+    this.bookList.addEventListener('click', (ev) => {
+      const target = ev.target as Element | null;
+      const toggle = target?.closest<HTMLElement>('[data-book-toggle]');
+      if (toggle) {
+        const id = toggle.getAttribute('data-book-toggle') || '';
+        if (this.openBooks.has(id)) this.openBooks.delete(id);
+        else this.openBooks.add(id);
+        this.buildSidebar();
+        return;
+      }
+      const btn = target?.closest<HTMLElement>('.unit-btn');
+      if (btn) {
+        const bookId = btn.getAttribute('data-book') || '';
+        const raw = btn.getAttribute('data-unit');
+        const unit: UnitSelection = raw === 'all' ? 'all' : Number(raw);
+        this.selectUnit(bookId, unit);
+      }
+    });
     this.prevBtn.addEventListener('click', () => this.userNav(() => this.prev()));
     this.nextBtn.addEventListener('click', () => this.userNav(() => this.next()));
     this.autoBtn.addEventListener('click', () => this.toggleAuto());
@@ -766,6 +922,9 @@ class ReadingApp {
   testSnapshot(): TestSnapshot {
     return {
       state: { ...this.state },
+      book: this.activeBookId,
+      sidebarCollapsed: this.sidebarCollapsed,
+      openBooks: [...this.openBooks],
       playMode: this.playMode,
       playing: this.playing,
       audio: {

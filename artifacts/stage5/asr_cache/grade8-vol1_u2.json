@@ -1,0 +1,1024 @@
+{
+ "book": "grade8-vol1",
+ "unit": 2,
+ "file": "Unit_2.mp3",
+ "duration": 316.474,
+ "bursts": [
+  {
+   "start": 0.1,
+   "end": 0.5,
+   "text": "Unit 2",
+   "texts": [
+    "Unit 2",
+    "Unit"
+   ]
+  },
+  {
+   "start": 0.72,
+   "end": 1.3,
+   "text": "Unit 2",
+   "texts": [
+    "Unit 2",
+    "2."
+   ]
+  },
+  {
+   "start": 2.18,
+   "end": 4.02,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic.",
+    "Preparing for the topic"
+   ]
+  },
+  {
+   "start": 6.26,
+   "end": 7.14,
+   "text": "Literature",
+   "texts": [
+    "Literature"
+   ]
+  },
+  {
+   "start": 9.16,
+   "end": 10.16,
+   "text": "calligraphy",
+   "texts": [
+    "calligraphy"
+   ]
+  },
+  {
+   "start": 12.16,
+   "end": 13.0,
+   "text": "Swan",
+   "texts": [
+    "Swan"
+   ]
+  },
+  {
+   "start": 15.62,
+   "end": 16.34,
+   "text": "West.",
+   "texts": [
+    "West.",
+    "West"
+   ]
+  },
+  {
+   "start": 18.36,
+   "end": 19.26,
+   "text": "Tea house.",
+   "texts": [
+    "Tea house."
+   ]
+  },
+  {
+   "start": 21.28,
+   "end": 22.02,
+   "text": "ballet",
+   "texts": [
+    "ballet",
+    "Ballet"
+   ]
+  },
+  {
+   "start": 24.04,
+   "end": 24.94,
+   "text": "Century.",
+   "texts": [
+    "Century.",
+    "Century"
+   ]
+  },
+  {
+   "start": 27.0,
+   "end": 27.84,
+   "text": "Express.",
+   "texts": [
+    "Express.",
+    "Express"
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 30.9,
+   "text": "Spirit.",
+   "texts": [
+    "Spirit."
+   ]
+  },
+  {
+   "start": 32.92,
+   "end": 33.58,
+   "text": "Classic.",
+   "texts": [
+    "Classic.",
+    "classic"
+   ]
+  },
+  {
+   "start": 35.78,
+   "end": 36.56,
+   "text": "Novel",
+   "texts": [
+    "Novel",
+    "novel"
+   ]
+  },
+  {
+   "start": 38.54,
+   "end": 39.2,
+   "text": "oil",
+   "texts": [
+    "oil"
+   ]
+  },
+  {
+   "start": 41.18,
+   "end": 42.18,
+   "text": "Caligra fur.",
+   "texts": [
+    "Caligra fur."
+   ]
+  },
+  {
+   "start": 44.18,
+   "end": 45.04,
+   "text": "Ancient",
+   "texts": [
+    "Ancient",
+    "ancient"
+   ]
+  },
+  {
+   "start": 47.24,
+   "end": 48.1,
+   "text": "Photography",
+   "texts": [
+    "Photography",
+    "photography"
+   ]
+  },
+  {
+   "start": 50.1,
+   "end": 50.72,
+   "text": "Wood.",
+   "texts": [
+    "Wood.",
+    "wood"
+   ]
+  },
+  {
+   "start": 52.76,
+   "end": 53.64,
+   "text": "Sand",
+   "texts": [
+    "Sand",
+    "sand"
+   ]
+  },
+  {
+   "start": 55.66,
+   "end": 56.4,
+   "text": "correct",
+   "texts": [
+    "correct"
+   ]
+  },
+  {
+   "start": 58.44,
+   "end": 59.12,
+   "text": "Wow.",
+   "texts": [
+    "Wow.",
+    "wow"
+   ]
+  },
+  {
+   "start": 61.12,
+   "end": 61.76,
+   "text": "Pity.",
+   "texts": [
+    "Pity.",
+    "pity"
+   ]
+  },
+  {
+   "start": 62.7,
+   "end": 64.28,
+   "text": "Exploring the topic.",
+   "texts": [
+    "Exploring the topic.",
+    "exploring the topic"
+   ]
+  },
+  {
+   "start": 66.52,
+   "end": 66.88,
+   "text": "type",
+   "texts": [
+    "type"
+   ]
+  },
+  {
+   "start": 69.16,
+   "end": 70.16,
+   "text": "Musical.",
+   "texts": [
+    "Musical.",
+    "musical"
+   ]
+  },
+  {
+   "start": 72.14,
+   "end": 73.14,
+   "text": "instrument",
+   "texts": [
+    "instrument"
+   ]
+  },
+  {
+   "start": 75.18,
+   "end": 75.98,
+   "text": "string",
+   "texts": [
+    "string"
+   ]
+  },
+  {
+   "start": 77.98,
+   "end": 78.58,
+   "text": "beat",
+   "texts": [
+    "beat"
+   ]
+  },
+  {
+   "start": 80.64,
+   "end": 81.56,
+   "text": "keyboard",
+   "texts": [
+    "keyboard",
+    "Keyboard"
+   ]
+  },
+  {
+   "start": 83.6,
+   "end": 84.46,
+   "text": "violin",
+   "texts": [
+    "violin",
+    "Violin"
+   ]
+  },
+  {
+   "start": 86.3,
+   "end": 87.06,
+   "text": "belong",
+   "texts": [
+    "belong",
+    "Belong"
+   ]
+  },
+  {
+   "start": 89.06,
+   "end": 89.74,
+   "text": "Drum",
+   "texts": [
+    "Drum"
+   ]
+  },
+  {
+   "start": 91.74,
+   "end": 92.58,
+   "text": "Trumpets",
+   "texts": [
+    "Trumpets",
+    "Trumpet"
+   ]
+  },
+  {
+   "start": 94.6,
+   "end": 95.6,
+   "text": "language",
+   "texts": [
+    "language",
+    "Language"
+   ]
+  },
+  {
+   "start": 97.62,
+   "end": 98.38,
+   "text": "Allow.",
+   "texts": [
+    "Allow.",
+    "Allow"
+   ]
+  },
+  {
+   "start": 100.38,
+   "end": 101.48,
+   "text": "Communicates",
+   "texts": [
+    "Communicates",
+    "communicate"
+   ]
+  },
+  {
+   "start": 103.64,
+   "end": 104.34,
+   "text": "Feeling",
+   "texts": [
+    "Feeling",
+    "feeling"
+   ]
+  },
+  {
+   "start": 106.32,
+   "end": 107.28,
+   "text": "Relax.",
+   "texts": [
+    "Relax.",
+    "relax"
+   ]
+  },
+  {
+   "start": 109.3,
+   "end": 110.2,
+   "text": "Afraid.",
+   "texts": [
+    "Afraid.",
+    "afraid"
+   ]
+  },
+  {
+   "start": 112.42,
+   "end": 113.28,
+   "text": "Medium.",
+   "texts": [
+    "Medium.",
+    "medium"
+   ]
+  },
+  {
+   "start": 115.28,
+   "end": 116.06,
+   "text": "Media",
+   "texts": [
+    "Media",
+    "media"
+   ]
+  },
+  {
+   "start": 118.06,
+   "end": 118.7,
+   "text": "Bye!",
+   "texts": [
+    "Bye!",
+    "I"
+   ]
+  },
+  {
+   "start": 120.66,
+   "end": 121.42,
+   "text": "Pigeon.",
+   "texts": [
+    "Pigeon.",
+    "pigeon"
+   ]
+  },
+  {
+   "start": 123.3,
+   "end": 124.0,
+   "text": "Opera",
+   "texts": [
+    "Opera",
+    "opera"
+   ]
+  },
+  {
+   "start": 125.7,
+   "end": 126.1,
+   "text": "Strict.",
+   "texts": [
+    "Strict.",
+    "strict"
+   ]
+  },
+  {
+   "start": 126.32,
+   "end": 126.46,
+   "text": "Strict.",
+   "texts": [
+    "Strict."
+   ]
+  },
+  {
+   "start": 128.92,
+   "end": 129.48,
+   "text": "Perfect!",
+   "texts": [
+    "Perfect!"
+   ]
+  },
+  {
+   "start": 129.66,
+   "end": 129.82,
+   "text": "effect.",
+   "texts": [
+    "effect."
+   ]
+  },
+  {
+   "start": 132.58,
+   "end": 133.3,
+   "text": "Painter.",
+   "texts": [
+    "Painter.",
+    "Painter"
+   ]
+  },
+  {
+   "start": 135.32,
+   "end": 136.18,
+   "text": "Popular",
+   "texts": [
+    "Popular"
+   ]
+  },
+  {
+   "start": 138.2,
+   "end": 139.28,
+   "text": "sentence",
+   "texts": [
+    "sentence",
+    "Sentence"
+   ]
+  },
+  {
+   "start": 140.26,
+   "end": 141.16,
+   "text": "Huge.",
+   "texts": [
+    "Huge.",
+    "Huge"
+   ]
+  },
+  {
+   "start": 142.38,
+   "end": 143.04,
+   "text": "Gates.",
+   "texts": [
+    "Gates.",
+    "Gate"
+   ]
+  },
+  {
+   "start": 144.84,
+   "end": 145.56,
+   "text": "Tower",
+   "texts": [
+    "Tower"
+   ]
+  },
+  {
+   "start": 147.36,
+   "end": 148.28,
+   "text": "Value.",
+   "texts": [
+    "Value.",
+    "Value"
+   ]
+  },
+  {
+   "start": 150.36,
+   "end": 151.3,
+   "text": "Northern.",
+   "texts": [
+    "Northern.",
+    "Northern"
+   ]
+  },
+  {
+   "start": 153.3,
+   "end": 154.26,
+   "text": "Dynasty",
+   "texts": [
+    "Dynasty"
+   ]
+  },
+  {
+   "start": 156.26,
+   "end": 157.32,
+   "text": "Dynasty Amazing",
+   "texts": [
+    "Amazing!",
+    "Dynasty Amazing"
+   ]
+  },
+  {
+   "start": 159.32,
+   "end": 160.42,
+   "text": "centimeter",
+   "texts": [
+    "centimeter"
+   ]
+  },
+  {
+   "start": 162.44,
+   "end": 163.06,
+   "text": "Centimeter Pull",
+   "texts": [
+    "Pull.",
+    "Centimeter Pull"
+   ]
+  },
+  {
+   "start": 165.08,
+   "end": 165.74,
+   "text": "Shout.",
+   "texts": [
+    "Shout."
+   ]
+  },
+  {
+   "start": 167.76,
+   "end": 168.74,
+   "text": "Shout Riverside",
+   "texts": [
+    "Riverside",
+    "Shout Riverside"
+   ]
+  },
+  {
+   "start": 170.86,
+   "end": 171.66,
+   "text": "Riverbank.",
+   "texts": [
+    "Riverbank.",
+    "Riverbank"
+   ]
+  },
+  {
+   "start": 173.92,
+   "end": 174.38,
+   "text": "Mark.",
+   "texts": [
+    "Mark."
+   ]
+  },
+  {
+   "start": 176.66,
+   "end": 177.68,
+   "text": "Business man.",
+   "texts": [
+    "Business man."
+   ]
+  },
+  {
+   "start": 179.84,
+   "end": 180.72,
+   "text": "Explore!",
+   "texts": [
+    "Explore!"
+   ]
+  },
+  {
+   "start": 183.16,
+   "end": 183.84,
+   "text": "Crowd!",
+   "texts": [
+    "Crowd!",
+    "Crowd."
+   ]
+  },
+  {
+   "start": 186.24,
+   "end": 187.24,
+   "text": "Besides...",
+   "texts": [
+    "Besides...",
+    "Besides."
+   ]
+  },
+  {
+   "start": 189.66,
+   "end": 190.5,
+   "text": "Nothing.",
+   "texts": [
+    "Nothing."
+   ]
+  },
+  {
+   "start": 192.5,
+   "end": 193.44,
+   "text": "Anybody?",
+   "texts": [
+    "Anybody?",
+    "Anybody."
+   ]
+  },
+  {
+   "start": 194.44,
+   "end": 195.32,
+   "text": "Anyone.",
+   "texts": [
+    "Anyone."
+   ]
+  },
+  {
+   "start": 197.34,
+   "end": 198.22,
+   "text": "Nobody.",
+   "texts": [
+    "Nobody."
+   ]
+  },
+  {
+   "start": 200.28,
+   "end": 201.16,
+   "text": "Anything.",
+   "texts": [
+    "Anything."
+   ]
+  },
+  {
+   "start": 202.06,
+   "end": 202.76,
+   "text": "Harm",
+   "texts": [
+    "Harm",
+    "harm"
+   ]
+  },
+  {
+   "start": 204.76,
+   "end": 205.68,
+   "text": "Somewhere.",
+   "texts": [
+    "Somewhere.",
+    "somewhere"
+   ]
+  },
+  {
+   "start": 206.76,
+   "end": 207.68,
+   "text": "Someone",
+   "texts": [
+    "Someone",
+    "someone"
+   ]
+  },
+  {
+   "start": 208.68,
+   "end": 209.64,
+   "text": "Somebody",
+   "texts": [
+    "Somebody",
+    "somebody"
+   ]
+  },
+  {
+   "start": 210.52,
+   "end": 211.34,
+   "text": "Anywhere.",
+   "texts": [
+    "Anywhere.",
+    "anywhere"
+   ]
+  },
+  {
+   "start": 212.66,
+   "end": 213.46,
+   "text": "Create.",
+   "texts": [
+    "Create.",
+    "create"
+   ]
+  },
+  {
+   "start": 215.0,
+   "end": 215.96,
+   "text": "Magical.",
+   "texts": [
+    "Magical.",
+    "magical"
+   ]
+  },
+  {
+   "start": 217.96,
+   "end": 218.68,
+   "text": "Rio.",
+   "texts": [
+    "Rio.",
+    "real"
+   ]
+  },
+  {
+   "start": 220.58,
+   "end": 221.46,
+   "text": "Unknown.",
+   "texts": [
+    "Unknown."
+   ]
+  },
+  {
+   "start": 223.66,
+   "end": 224.64,
+   "text": "unknown anytime",
+   "texts": [
+    "Anytime.",
+    "unknown anytime"
+   ]
+  },
+  {
+   "start": 227.1,
+   "end": 227.72,
+   "text": "Magic.",
+   "texts": [
+    "Magic.",
+    "magic"
+   ]
+  },
+  {
+   "start": 230.0,
+   "end": 231.04,
+   "text": "Impossible",
+   "texts": [
+    "Impossible"
+   ]
+  },
+  {
+   "start": 232.98,
+   "end": 233.9,
+   "text": "Impossible Concert",
+   "texts": [
+    "Concert.",
+    "Impossible Concert"
+   ]
+  },
+  {
+   "start": 235.9,
+   "end": 236.66,
+   "text": "Sweet!",
+   "texts": [
+    "Sweet!",
+    "Sweet"
+   ]
+  },
+  {
+   "start": 237.92,
+   "end": 238.64,
+   "text": "Fat.",
+   "texts": [
+    "Fat.",
+    "Fat"
+   ]
+  },
+  {
+   "start": 240.68,
+   "end": 241.46,
+   "text": "Awful.",
+   "texts": [
+    "Awful.",
+    "Awful"
+   ]
+  },
+  {
+   "start": 242.56,
+   "end": 244.24,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "Developing The"
+   ]
+  },
+  {
+   "start": 246.66,
+   "end": 247.2,
+   "text": "Foke.",
+   "texts": [
+    "Foke.",
+    "Folk"
+   ]
+  },
+  {
+   "start": 249.58,
+   "end": 250.06,
+   "text": "Shape.",
+   "texts": [
+    "Shape."
+   ]
+  },
+  {
+   "start": 252.36,
+   "end": 253.24,
+   "text": "character",
+   "texts": [
+    "character"
+   ]
+  },
+  {
+   "start": 255.26,
+   "end": 256.2,
+   "text": "upside",
+   "texts": [
+    "upside"
+   ]
+  },
+  {
+   "start": 259.02,
+   "end": 259.82,
+   "text": "symbol",
+   "texts": [
+    "symbol"
+   ]
+  },
+  {
+   "start": 261.82,
+   "end": 262.52,
+   "text": "Clay.",
+   "texts": [
+    "Clay.",
+    "clay"
+   ]
+  },
+  {
+   "start": 263.82,
+   "end": 264.86,
+   "text": "Immediately.",
+   "texts": [
+    "Immediately.",
+    "immediately"
+   ]
+  },
+  {
+   "start": 267.0,
+   "end": 267.74,
+   "text": "Mask.",
+   "texts": [
+    "Mask.",
+    "mask"
+   ]
+  },
+  {
+   "start": 269.98,
+   "end": 270.7,
+   "text": "Row.",
+   "texts": [
+    "Row.",
+    "roll"
+   ]
+  },
+  {
+   "start": 272.7,
+   "end": 273.58,
+   "text": "Style.",
+   "texts": [
+    "Style.",
+    "style"
+   ]
+  },
+  {
+   "start": 275.58,
+   "end": 276.28,
+   "text": "Among.",
+   "texts": [
+    "Among."
+   ]
+  },
+  {
+   "start": 278.44,
+   "end": 279.08,
+   "text": "Among Fan",
+   "texts": [
+    "Fan!",
+    "Among Fan"
+   ]
+  },
+  {
+   "start": 281.96,
+   "end": 282.84,
+   "text": "Pleasant.",
+   "texts": [
+    "Pleasant.",
+    "Pleasant"
+   ]
+  },
+  {
+   "start": 284.04,
+   "end": 284.86,
+   "text": "Wrapping up the top.",
+   "texts": [
+    "Wrapping up the top.",
+    "Wrapping Up"
+   ]
+  },
+  {
+   "start": 285.04,
+   "end": 285.74,
+   "text": "up the topic.",
+   "texts": [
+    "up the topic.",
+    "The Topic"
+   ]
+  },
+  {
+   "start": 287.9,
+   "end": 288.86,
+   "text": "Stadium",
+   "texts": [
+    "Stadium"
+   ]
+  },
+  {
+   "start": 290.66,
+   "end": 291.64,
+   "text": "Stadium Creative",
+   "texts": [
+    "Creative.",
+    "Stadium Creative"
+   ]
+  },
+  {
+   "start": 293.8,
+   "end": 294.82,
+   "text": "Musician.",
+   "texts": [
+    "Musician.",
+    "Musician"
+   ]
+  },
+  {
+   "start": 296.86,
+   "end": 297.88,
+   "text": "Relaxed.",
+   "texts": [
+    "Relaxed.",
+    "Relaxed"
+   ]
+  },
+  {
+   "start": 299.9,
+   "end": 300.8,
+   "text": "Operate.",
+   "texts": [
+    "Operate.",
+    "Operate"
+   ]
+  },
+  {
+   "start": 302.14,
+   "end": 303.0,
+   "text": "Control.",
+   "texts": [
+    "Control.",
+    "Control"
+   ]
+  },
+  {
+   "start": 304.2,
+   "end": 305.1,
+   "text": "Electronic.",
+   "texts": [
+    "Electronic.",
+    "Electronic"
+   ]
+  },
+  {
+   "start": 306.86,
+   "end": 307.7,
+   "text": "Photographer",
+   "texts": [
+    "Photographer"
+   ]
+  },
+  {
+   "start": 309.82,
+   "end": 311.0,
+   "text": "Photographer Sportswoman",
+   "texts": [
+    "Sportswoman",
+    "Photographer Sportswoman"
+   ]
+  },
+  {
+   "start": 312.24,
+   "end": 313.44,
+   "text": "Sports women.",
+   "texts": [
+    "Sports women.",
+    "Sports Women"
+   ]
+  },
+  {
+   "start": 314.76,
+   "end": 315.46,
+   "text": "Singer.",
+   "texts": [
+    "Singer.",
+    "Singer"
+   ]
+  }
+ ]
+}

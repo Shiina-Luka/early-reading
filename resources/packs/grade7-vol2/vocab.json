@@ -1,0 +1,9316 @@
+{
+ "meta": {
+  "book": "新仁爱英语 七年级下册（2024课标）",
+  "source": "课本印刷页 141–152 / Words in Each Unit（各单元词汇表）",
+  "ipa_note": "音标据课本整理，多音以「又读」并列；∗ 为小学阶段已学二级词",
+  "units": [
+   {
+    "id": 7,
+    "title": "Being a Smart Shopper"
+   },
+   {
+    "id": 8,
+    "title": "Our Blue Planet"
+   },
+   {
+    "id": 9,
+    "title": "From Here to There"
+   },
+   {
+    "id": 10,
+    "title": "Lending a Helping Hand"
+   },
+   {
+    "id": 11,
+    "title": "Rules Matter!"
+   },
+   {
+    "id": 12,
+    "title": "Better Together"
+   }
+  ]
+ },
+ "words": [
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "smart",
+   "ipa": [
+    "/smɑːt/",
+    "/smɑːrt/"
+   ],
+   "star": false,
+   "page": 1,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "聪明的"
+    }
+   ],
+   "start": 8.06,
+   "end": 8.68,
+   "natural": 1,
+   "end2": 8.83
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "shopper",
+   "ipa": [
+    "/ˈʃɒpə(r)/",
+    "/ˈʃɑːpər/"
+   ],
+   "star": false,
+   "page": 1,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "购物者"
+    }
+   ],
+   "start": 10.88,
+   "end": 11.76,
+   "natural": 1,
+   "end2": 11.91
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "mall",
+   "ipa": [
+    "/mɔːl/"
+   ],
+   "star": false,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "购物商场；购物广场"
+    }
+   ],
+   "start": 13.66,
+   "end": 14.48,
+   "natural": 1,
+   "end2": 14.63
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "market",
+   "ipa": [
+    "/ˈmɑːkɪt/",
+    "/ˈmɑːrkɪt/"
+   ],
+   "star": false,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "市场"
+    }
+   ],
+   "start": 16.4,
+   "end": 17.4,
+   "natural": 1,
+   "end2": 17.55
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "bookstore",
+   "ipa": [
+    "/ˈbʊkstɔː(r)/"
+   ],
+   "star": false,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "书店"
+    }
+   ],
+   "start": 19.32,
+   "end": 20.28,
+   "natural": 1,
+   "end2": 20.43
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "supermarket",
+   "ipa": [
+    "/ˈsuːpəmɑːkɪt/",
+    "/ˈsuːpərmɑːrkɪt/"
+   ],
+   "star": true,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "超市；超级市场"
+    }
+   ],
+   "start": 22.24,
+   "end": 23.46,
+   "natural": 1,
+   "end2": 23.61
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "spend",
+   "ipa": [
+    "/spend/"
+   ],
+   "star": false,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "度过；用，花（钱或时间）；花费"
+    }
+   ],
+   "start": 24.94,
+   "end": 25.9,
+   "natural": 1,
+   "end2": 26.05
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "yuan",
+   "ipa": [
+    "/juˈɑːn/"
+   ],
+   "star": false,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "元（中国货币单位）"
+    }
+   ],
+   "start": 27.22,
+   "end": 28.0,
+   "natural": 1,
+   "end2": 28.15
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "sell",
+   "ipa": [
+    "/sel/"
+   ],
+   "star": true,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "出售，售卖；销售得……；卖出"
+    }
+   ],
+   "start": 29.92,
+   "end": 30.72,
+   "natural": 1,
+   "end2": 30.87
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "fruit",
+   "ipa": [
+    "/fruːt/"
+   ],
+   "star": true,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "水果；果实"
+    }
+   ],
+   "start": 32.72,
+   "end": 33.36,
+   "natural": 1,
+   "end2": 33.51
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "scarf",
+   "ipa": [
+    "/skɑːf/",
+    "/skɑːrf/"
+   ],
+   "star": false,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "围巾；披巾；头巾"
+    }
+   ],
+   "start": 35.3,
+   "end": 36.06,
+   "natural": 1,
+   "end2": 36.21
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "would",
+   "ipa": [
+    "/wʊd/",
+    "/wəd/"
+   ],
+   "star": false,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "modal v.",
+     "meaning": "（客气地建议或邀请）；（表示愿意、不愿意等）；将会"
+    }
+   ],
+   "start": 38.14,
+   "end": 38.7,
+   "natural": 2,
+   "end2": 40.1
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "sure",
+   "ipa": [
+    "/ʃuə(r)/",
+    "/ʃʊr/"
+   ],
+   "star": true,
+   "page": 2,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "当然"
+    }
+   ],
+   "start": 42.08,
+   "end": 42.92,
+   "natural": 1,
+   "end2": 43.07
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "list",
+   "ipa": [
+    "/lɪst/"
+   ],
+   "star": false,
+   "page": 3,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "清单；目录"
+    }
+   ],
+   "start": 44.82,
+   "end": 45.4,
+   "natural": 1,
+   "end2": 45.55
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "salt",
+   "ipa": [
+    "/sɔːlt/",
+    "/sɒlt/"
+   ],
+   "star": false,
+   "page": 3,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "盐，食盐"
+    }
+   ],
+   "start": 47.54,
+   "end": 48.16,
+   "natural": 2,
+   "end2": 49.68
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "bag",
+   "ipa": [
+    "/bæg/"
+   ],
+   "star": true,
+   "page": 3,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "购物袋；手提袋；提包"
+    }
+   ],
+   "start": 51.84,
+   "end": 52.44,
+   "natural": 1,
+   "end2": 52.59
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "strawberry",
+   "ipa": [
+    "/ˈstrɔːbəri/",
+    "/ˈstrɔːberi/"
+   ],
+   "star": false,
+   "page": 3,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "草莓"
+    }
+   ],
+   "start": 54.66,
+   "end": 55.54,
+   "natural": 1,
+   "end2": 55.69
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "kilo",
+   "ipa": [
+    "/ˈkiːləʊ/"
+   ],
+   "star": false,
+   "page": 3,
+   "note": "亦作 kilogram /ˈkɪləgræm/",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "千克；公斤"
+    }
+   ],
+   "start": 57.46,
+   "end": 58.34,
+   "natural": 2,
+   "end2": 60.22
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "coffee",
+   "ipa": [
+    "/ˈkɒfi/",
+    "/ˈkɔːfi/"
+   ],
+   "star": false,
+   "page": 3,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "咖啡"
+    }
+   ],
+   "start": 62.12,
+   "end": 62.94,
+   "natural": 1,
+   "end2": 63.09
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "cabbage",
+   "ipa": [
+    "/ˈkæbɪdʒ/"
+   ],
+   "star": false,
+   "page": 3,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "甘蓝；卷心菜"
+    }
+   ],
+   "start": 64.86,
+   "end": 65.8,
+   "natural": 1,
+   "end2": 65.95
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "chicken",
+   "ipa": [
+    "/ˈtʃɪkɪn/"
+   ],
+   "star": true,
+   "page": 3,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "鸡肉；鸡"
+    }
+   ],
+   "start": 67.72,
+   "end": 68.52,
+   "natural": 1,
+   "end2": 68.67
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "tofu",
+   "ipa": [
+    "/ˈtəʊfuː/"
+   ],
+   "star": false,
+   "page": 3,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "豆腐"
+    }
+   ],
+   "start": 70.42,
+   "end": 71.3,
+   "natural": 1,
+   "end2": 71.45
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "watermelon",
+   "ipa": [
+    "/ˈwɔːtəmelən/",
+    "/ˈwɔːtərmelən/"
+   ],
+   "star": false,
+   "page": 3,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "西瓜"
+    }
+   ],
+   "start": 73.2,
+   "end": 74.24,
+   "natural": 1,
+   "end2": 74.39
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "carrot",
+   "ipa": [
+    "/ˈkærət/"
+   ],
+   "star": false,
+   "page": 3,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "胡萝卜"
+    }
+   ],
+   "start": 76.14,
+   "end": 76.68,
+   "natural": 1,
+   "end2": 76.83
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "camera",
+   "ipa": [
+    "/ˈkæmrə/"
+   ],
+   "star": false,
+   "page": 4,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "照相机；摄影机"
+    }
+   ],
+   "start": 78.84,
+   "end": 79.6,
+   "natural": 1,
+   "end2": 79.75
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "trousers",
+   "ipa": [
+    "/ˈtraʊzəz/",
+    "/ˈtraʊzərz/"
+   ],
+   "star": true,
+   "page": 4,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "（pl．）裤子"
+    }
+   ],
+   "start": 81.52,
+   "end": 82.52,
+   "natural": 1,
+   "end2": 82.67
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "party",
+   "ipa": [
+    "/ˈpɑːti/",
+    "/ˈpɑːrti/"
+   ],
+   "star": true,
+   "page": 4,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "聚会，宴会，联欢会；政党"
+    }
+   ],
+   "start": 84.46,
+   "end": 85.24,
+   "natural": 1,
+   "end2": 85.39
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "everything",
+   "ipa": [
+    "/ˈevriθɪŋ/"
+   ],
+   "star": false,
+   "page": 4,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "所有事物；一切；每件事"
+    }
+   ],
+   "start": 87.14,
+   "end": 88.2,
+   "natural": 1,
+   "end2": 88.35
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "sale",
+   "ipa": [
+    "/seɪl/"
+   ],
+   "star": false,
+   "page": 4,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "特价销售；出售"
+    }
+   ],
+   "start": 90.12,
+   "end": 90.96,
+   "natural": 1,
+   "end2": 91.11
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "online",
+   "ipa": [
+    "/ˌɒnˈlaɪn/",
+    "/ˌɑːnˈlaɪn/"
+   ],
+   "star": false,
+   "page": 4,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "线上的；网上的"
+    },
+    {
+     "pos": "adv.",
+     "meaning": "在网上"
+    }
+   ],
+   "start": 92.76,
+   "end": 93.7,
+   "natural": 1,
+   "end2": 93.85
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "mum",
+   "ipa": [
+    "/mʌm/"
+   ],
+   "star": true,
+   "page": 4,
+   "note": "美式拼写：mom /mɒm/；/mɑːm/",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "妈妈"
+    }
+   ],
+   "start": 95.48,
+   "end": 96.26,
+   "natural": 2,
+   "end2": 98.02
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "OK",
+   "ipa": [
+    "/əʊˈkeɪ/"
+   ],
+   "star": true,
+   "page": 4,
+   "note": "",
+   "defs": [
+    {
+     "pos": "excl.",
+     "meaning": "好；行"
+    },
+    {
+     "pos": "adj.",
+     "meaning": "安然无恙"
+    }
+   ],
+   "start": 99.48,
+   "end": 100.4,
+   "natural": 1,
+   "end2": 100.55
+  },
+  {
+   "unit": 7,
+   "section": "Preparing for the Topic",
+   "word": "plan",
+   "ipa": [
+    "/plæn/"
+   ],
+   "star": false,
+   "page": 4,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "计划，谋划；打算"
+    },
+    {
+     "pos": "n.",
+     "meaning": "计划；（详细）规划"
+    }
+   ],
+   "start": 102.34,
+   "end": 103.14,
+   "natural": 1,
+   "end2": 103.29
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "carry",
+   "ipa": [
+    "/ˈkæri/"
+   ],
+   "star": false,
+   "page": 6,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "拿；提；搬"
+    }
+   ],
+   "start": 110.18,
+   "end": 110.92,
+   "natural": 1,
+   "end2": 111.07
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "heavy",
+   "ipa": [
+    "/ˈhevi/"
+   ],
+   "star": true,
+   "page": 6,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "重的；厚的"
+    }
+   ],
+   "start": 112.86,
+   "end": 113.6,
+   "natural": 1,
+   "end2": 113.75
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "price",
+   "ipa": [
+    "/praɪs/"
+   ],
+   "star": false,
+   "page": 6,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "价格；价钱"
+    }
+   ],
+   "start": 115.52,
+   "end": 116.38,
+   "natural": 1,
+   "end2": 116.53
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "skirt",
+   "ipa": [
+    "/skɜːt/",
+    "/skɜːrt/"
+   ],
+   "star": true,
+   "page": 6,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "女裙；裙子"
+    }
+   ],
+   "start": 118.38,
+   "end": 119.28,
+   "natural": 1,
+   "end2": 119.43
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "decide",
+   "ipa": [
+    "/dɪˈsaɪd/"
+   ],
+   "star": false,
+   "page": 6,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "决定"
+    }
+   ],
+   "start": 121.22,
+   "end": 122.08,
+   "natural": 1,
+   "end2": 122.23
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "pocket",
+   "ipa": [
+    "/ˈpɒkɪt/",
+    "/ˈpɑːkɪt/"
+   ],
+   "star": false,
+   "page": 7,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "口袋"
+    }
+   ],
+   "start": 124.08,
+   "end": 124.9,
+   "natural": 1,
+   "end2": 125.05
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "pocket money",
+   "ipa": [],
+   "star": false,
+   "page": 7,
+   "note": "课本未注音标",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "零花钱"
+    }
+   ],
+   "start": 126.4,
+   "end": 127.48,
+   "natural": 1,
+   "end2": 127.63
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "save",
+   "ipa": [
+    "/seɪv/"
+   ],
+   "star": false,
+   "page": 7,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "节省；攒钱；挽救"
+    }
+   ],
+   "start": 128.78,
+   "end": 129.66,
+   "natural": 1,
+   "end2": 129.81
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "notebook",
+   "ipa": [
+    "/ˈnəʊtbʊk/"
+   ],
+   "star": false,
+   "page": 7,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "笔记本"
+    }
+   ],
+   "start": 131.7,
+   "end": 132.5,
+   "natural": 1,
+   "end2": 132.65
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "between",
+   "ipa": [
+    "/bɪˈtwiːn/"
+   ],
+   "star": true,
+   "page": 7,
+   "note": "",
+   "defs": [
+    {
+     "pos": "prep.",
+     "meaning": "在……之间；介于……之间"
+    }
+   ],
+   "start": 134.84,
+   "end": 135.54,
+   "natural": 1,
+   "end2": 135.69
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "wisely",
+   "ipa": [
+    "/ˈwaɪzli/"
+   ],
+   "star": false,
+   "page": 7,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "明智地"
+    }
+   ],
+   "start": 137.46,
+   "end": 138.52,
+   "natural": 1,
+   "end2": 138.67
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "waste",
+   "ipa": [
+    "/weɪst/"
+   ],
+   "star": false,
+   "page": 7,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "浪费"
+    },
+    {
+     "pos": "n.",
+     "meaning": "浪费；垃圾"
+    }
+   ],
+   "start": 140.42,
+   "end": 141.18,
+   "natural": 1,
+   "end2": 141.33
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "try",
+   "ipa": [
+    "/traɪ/"
+   ],
+   "star": true,
+   "page": 7,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v. / n.",
+     "meaning": "试图，努力；试用；试"
+    }
+   ],
+   "start": 143.3,
+   "end": 144.06,
+   "natural": 1,
+   "end2": 144.21
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "possible",
+   "ipa": [
+    "/ˈpɒsəbl/",
+    "/ˈpɑːsəbl/"
+   ],
+   "star": false,
+   "page": 7,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "可能；能做到（或取得）"
+    },
+    {
+     "pos": "n.",
+     "meaning": "合适的人（或物）"
+    }
+   ],
+   "start": 145.9,
+   "end": 146.82,
+   "natural": 1,
+   "end2": 146.97
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "store",
+   "ipa": [
+    "/stɔː(r)/"
+   ],
+   "star": false,
+   "page": 7,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "（大型）百货商店，商店"
+    },
+    {
+     "pos": "v.",
+     "meaning": "保存"
+    }
+   ],
+   "start": 148.76,
+   "end": 149.58,
+   "natural": 1,
+   "end2": 149.73
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "careful",
+   "ipa": [
+    "/ˈkeəfl/",
+    "/ˈkerfl/"
+   ],
+   "star": true,
+   "page": 8,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "慎重的，细致的，精心的；小心，注意，谨慎"
+    }
+   ],
+   "start": 151.12,
+   "end": 151.98,
+   "natural": 1,
+   "end2": 152.13
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "expensive",
+   "ipa": [
+    "/ɪkˈspensɪv/"
+   ],
+   "star": false,
+   "page": 8,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "昂贵的；价格高的"
+    }
+   ],
+   "start": 154.54,
+   "end": 155.26,
+   "natural": 1,
+   "end2": 155.41
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "choice",
+   "ipa": [
+    "/tʃɔɪs/"
+   ],
+   "star": false,
+   "page": 8,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "选择；选中的人（或物）"
+    }
+   ],
+   "start": 156.96,
+   "end": 157.72,
+   "natural": 1,
+   "end2": 157.87
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "check",
+   "ipa": [
+    "/tʃek/"
+   ],
+   "star": false,
+   "page": 8,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "检查；查看"
+    }
+   ],
+   "start": 159.9,
+   "end": 160.3,
+   "natural": 1,
+   "end2": 160.45
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "payment",
+   "ipa": [
+    "/ˈpeɪmənt/"
+   ],
+   "star": false,
+   "page": 8,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "付款；支付；收款"
+    }
+   ],
+   "start": 162.76,
+   "end": 163.66,
+   "natural": 1,
+   "end2": 163.81
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "again",
+   "ipa": [
+    "/əˈgeɪn/"
+   ],
+   "star": true,
+   "page": 8,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "再一次；又一次"
+    }
+   ],
+   "start": 165.72,
+   "end": 166.66,
+   "natural": 1,
+   "end2": 166.81
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "example",
+   "ipa": [
+    "/ɪgˈzɑːmpl/",
+    "/ɪgˈzæmpl/"
+   ],
+   "star": false,
+   "page": 8,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "例子；实例"
+    }
+   ],
+   "start": 168.38,
+   "end": 169.42,
+   "natural": 1,
+   "end2": 169.57
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "if",
+   "ipa": [
+    "/ɪf/"
+   ],
+   "star": false,
+   "page": 8,
+   "note": "",
+   "defs": [
+    {
+     "pos": "conj.",
+     "meaning": "如果；倘若"
+    }
+   ],
+   "start": 171.64,
+   "end": 172.02,
+   "natural": 1,
+   "end2": 172.17
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "share",
+   "ipa": [
+    "/ʃeə(r)/",
+    "/ʃer/"
+   ],
+   "star": true,
+   "page": 8,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "分享；合用"
+    }
+   ],
+   "start": 173.92,
+   "end": 174.76,
+   "natural": 1,
+   "end2": 174.91
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "same",
+   "ipa": [
+    "/seɪm/"
+   ],
+   "star": false,
+   "page": 8,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "相同的"
+    }
+   ],
+   "start": 176.7,
+   "end": 177.54,
+   "natural": 1,
+   "end2": 177.69
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "pay",
+   "ipa": [
+    "/peɪ/"
+   ],
+   "star": false,
+   "page": 9,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "付费；付酬"
+    }
+   ],
+   "start": 179.08,
+   "end": 179.74,
+   "natural": 1,
+   "end2": 179.89
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "piece",
+   "ipa": [
+    "/piːs/"
+   ],
+   "star": false,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "片；块"
+    }
+   ],
+   "start": 181.28,
+   "end": 182.02,
+   "natural": 1,
+   "end2": 182.17
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "bread",
+   "ipa": [
+    "/bred/"
+   ],
+   "star": true,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "面包"
+    }
+   ],
+   "start": 183.92,
+   "end": 184.5,
+   "natural": 1,
+   "end2": 184.65
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "sandwich",
+   "ipa": [
+    "/ˈsænwɪtʃ/",
+    "/ˈsænwɪdʒ/"
+   ],
+   "star": false,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "三明治"
+    }
+   ],
+   "start": 186.58,
+   "end": 187.64,
+   "natural": 2,
+   "end2": 190.02
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "thirsty",
+   "ipa": [
+    "/ˈθɜːsti/",
+    "/ˈθɜːrsti/"
+   ],
+   "star": false,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "口渴的"
+    }
+   ],
+   "start": 191.36,
+   "end": 192.2,
+   "natural": 1,
+   "end2": 192.35
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "packet",
+   "ipa": [
+    "/ˈpækɪt/"
+   ],
+   "star": false,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "小袋；小包装纸袋；小件包裹"
+    }
+   ],
+   "start": 194.12,
+   "end": 195.0,
+   "natural": 1,
+   "end2": 195.15
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "meat",
+   "ipa": [
+    "/miːt/"
+   ],
+   "star": true,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "肉"
+    }
+   ],
+   "start": 196.94,
+   "end": 197.7,
+   "natural": 1,
+   "end2": 197.85
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "cost",
+   "ipa": [
+    "/kɒst/",
+    "/kɔːst/"
+   ],
+   "star": false,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "价钱为"
+    },
+    {
+     "pos": "n.",
+     "meaning": "费用"
+    }
+   ],
+   "start": 199.62,
+   "end": 200.3,
+   "natural": 1,
+   "end2": 200.45
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "bed",
+   "ipa": [
+    "/bed/"
+   ],
+   "star": true,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "床"
+    }
+   ],
+   "start": 202.36,
+   "end": 202.88,
+   "natural": 1,
+   "end2": 203.03
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "breakfast",
+   "ipa": [
+    "/ˈbrekfəst/"
+   ],
+   "star": true,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "早餐；早饭"
+    }
+   ],
+   "start": 204.94,
+   "end": 205.22,
+   "natural": 2,
+   "end2": 205.8
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "bowl",
+   "ipa": [
+    "/bəʊl/"
+   ],
+   "star": false,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "碗；盆"
+    }
+   ],
+   "start": 207.46,
+   "end": 208.16,
+   "natural": 1,
+   "end2": 208.31
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "scissors",
+   "ipa": [
+    "/ˈsɪzəz/",
+    "/ˈsɪzərz/"
+   ],
+   "star": false,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "（pl．）剪刀"
+    }
+   ],
+   "start": 210.04,
+   "end": 210.98,
+   "natural": 1,
+   "end2": 211.13
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "colored",
+   "ipa": [
+    "/ˈkʌləd/",
+    "/ˈkʌlərd/"
+   ],
+   "star": false,
+   "page": 10,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "有……色的；色彩……的"
+    }
+   ],
+   "start": 212.94,
+   "end": 213.8,
+   "natural": 1,
+   "end2": 213.95
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "cup",
+   "ipa": [
+    "/kʌp/"
+   ],
+   "star": true,
+   "page": 11,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "杯子；一杯（的量）"
+    }
+   ],
+   "start": 215.9,
+   "end": 216.26,
+   "natural": 1,
+   "end2": 216.41
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "cotton",
+   "ipa": [
+    "/ˈkɒtn/",
+    "/ˈkɑːtn/"
+   ],
+   "star": false,
+   "page": 11,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "棉织物；棉布；棉花"
+    }
+   ],
+   "start": 218.4,
+   "end": 219.2,
+   "natural": 1,
+   "end2": 219.35
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "sock",
+   "ipa": [
+    "/sɒk/",
+    "/sɑːk/"
+   ],
+   "star": true,
+   "page": 11,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "短袜"
+    }
+   ],
+   "start": 221.14,
+   "end": 221.7,
+   "natural": 1,
+   "end2": 221.85
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "may",
+   "ipa": [
+    "/meɪ/"
+   ],
+   "star": true,
+   "page": 11,
+   "note": "",
+   "defs": [
+    {
+     "pos": "modal v.",
+     "meaning": "可以；也许"
+    }
+   ],
+   "start": 223.82,
+   "end": 224.54,
+   "natural": 1,
+   "end2": 224.69
+  },
+  {
+   "unit": 7,
+   "section": "Exploring the Topic",
+   "word": "honey",
+   "ipa": [
+    "/ˈhʌni/"
+   ],
+   "star": false,
+   "page": 11,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "蜂蜜"
+    }
+   ],
+   "start": 226.48,
+   "end": 227.14,
+   "natural": 1,
+   "end2": 227.29
+  },
+  {
+   "unit": 7,
+   "section": "Developing the Topic",
+   "word": "sweater",
+   "ipa": [
+    "/ˈswetə(r)/"
+   ],
+   "star": true,
+   "page": 12,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "套头衫；套头毛衣"
+    }
+   ],
+   "start": 232.62,
+   "end": 233.56,
+   "natural": 1,
+   "end2": 233.71
+  },
+  {
+   "unit": 7,
+   "section": "Developing the Topic",
+   "word": "cheap",
+   "ipa": [
+    "/tʃiːp/"
+   ],
+   "star": false,
+   "page": 12,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "便宜的"
+    }
+   ],
+   "start": 235.28,
+   "end": 235.76,
+   "natural": 1,
+   "end2": 235.91
+  },
+  {
+   "unit": 7,
+   "section": "Developing the Topic",
+   "word": "bad",
+   "ipa": [
+    "/bæd/"
+   ],
+   "star": true,
+   "page": 12,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "不适合的；质量差的；感到愧疚；令人不快的，坏的"
+    }
+   ],
+   "start": 237.6,
+   "end": 238.2,
+   "natural": 1,
+   "end2": 238.35
+  },
+  {
+   "unit": 7,
+   "section": "Developing the Topic",
+   "word": "group",
+   "ipa": [
+    "/gruːp/"
+   ],
+   "star": false,
+   "page": 12,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "组；群"
+    }
+   ],
+   "start": 240.18,
+   "end": 240.68,
+   "natural": 1,
+   "end2": 240.83
+  },
+  {
+   "unit": 7,
+   "section": "Developing the Topic",
+   "word": "carefully",
+   "ipa": [
+    "/ˈkeəfəli/",
+    "/ˈkerfəli/"
+   ],
+   "star": false,
+   "page": 13,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "小心地，谨慎地；细致地"
+    }
+   ],
+   "start": 242.82,
+   "end": 243.72,
+   "natural": 1,
+   "end2": 243.87
+  },
+  {
+   "unit": 7,
+   "section": "Developing the Topic",
+   "word": "ad",
+   "ipa": [
+    "/æd/"
+   ],
+   "star": false,
+   "page": 13,
+   "note": "亦作 advertisement /ədˈvɜːtɪsmənt/；/ˌædvərˈtaɪzmənt/",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "广告"
+    }
+   ],
+   "start": 245.62,
+   "end": 246.18,
+   "natural": 2,
+   "end2": 248.5
+  },
+  {
+   "unit": 7,
+   "section": "Developing the Topic",
+   "word": "beginning",
+   "ipa": [
+    "/bɪˈgɪnɪŋ/"
+   ],
+   "star": false,
+   "page": 13,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "开头；开端"
+    }
+   ],
+   "start": 250.42,
+   "end": 251.3,
+   "natural": 1,
+   "end2": 251.45
+  },
+  {
+   "unit": 7,
+   "section": "Wrapping Up the Topic",
+   "word": "banana",
+   "ipa": [
+    "/bəˈnɑːnə/",
+    "/bəˈnænə/"
+   ],
+   "star": true,
+   "page": 15,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "香蕉"
+    }
+   ],
+   "start": 257.22,
+   "end": 258.06,
+   "natural": 1,
+   "end2": 258.21
+  },
+  {
+   "unit": 7,
+   "section": "Wrapping Up the Topic",
+   "word": "just",
+   "ipa": [
+    "/dʒʌst/"
+   ],
+   "star": false,
+   "page": 16,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "仅仅；只是；刚好；刚才"
+    }
+   ],
+   "start": 259.96,
+   "end": 260.58,
+   "natural": 1,
+   "end2": 260.73
+  },
+  {
+   "unit": 7,
+   "section": "Wrapping Up the Topic",
+   "word": "stay",
+   "ipa": [
+    "/steɪ/"
+   ],
+   "star": false,
+   "page": 16,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "待；保持"
+    }
+   ],
+   "start": 262.66,
+   "end": 263.54,
+   "natural": 1,
+   "end2": 263.69
+  },
+  {
+   "unit": 7,
+   "section": "Wrapping Up the Topic",
+   "word": "size",
+   "ipa": [
+    "/saɪz/"
+   ],
+   "star": false,
+   "page": 17,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "尺码，号；大小"
+    },
+    {
+     "pos": "v.",
+     "meaning": "标定……的大小"
+    }
+   ],
+   "start": 266.02,
+   "end": 266.88,
+   "natural": 1,
+   "end2": 267.03
+  },
+  {
+   "unit": 7,
+   "section": "Wrapping Up the Topic",
+   "word": "special",
+   "ipa": [
+    "/ˈspeʃl/"
+   ],
+   "star": false,
+   "page": 17,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "特殊的，特别的；特设的"
+    },
+    {
+     "pos": "n.",
+     "meaning": "特别活动；特价（1 7） ∗wait ／weIt ／"
+    },
+    {
+     "pos": "v.",
+     "meaning": "等；等待"
+    }
+   ],
+   "start": 268.86,
+   "end": 269.8,
+   "natural": 2,
+   "end2": 272.92
+  },
+  {
+   "unit": 7,
+   "section": "Wrapping Up the Topic",
+   "word": "free",
+   "ipa": [
+    "/friː/"
+   ],
+   "star": true,
+   "page": 17,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "不收费的；空闲的；自由的"
+    },
+    {
+     "pos": "v.",
+     "meaning": "释放；使摆脱"
+    }
+   ],
+   "start": 275.06,
+   "end": 275.68,
+   "natural": 1,
+   "end2": 275.83
+  },
+  {
+   "unit": 7,
+   "section": "Wrapping Up the Topic",
+   "word": "order",
+   "ipa": [
+    "/ˈɔːdə(r)/",
+    "/ˈɔːrdər/"
+   ],
+   "star": false,
+   "page": 17,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "订单；顺序；条理；秩序；命令"
+    }
+   ],
+   "start": 277.6,
+   "end": 278.32,
+   "natural": 1,
+   "end2": 278.47
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "planet",
+   "ipa": [
+    "/ˈplænɪt/"
+   ],
+   "star": false,
+   "page": 19,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "行星"
+    }
+   ],
+   "start": 6.18,
+   "end": 7.04,
+   "natural": 1,
+   "end2": 7.19
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "ocean",
+   "ipa": [
+    "/ˈəʊʃn/"
+   ],
+   "star": false,
+   "page": 20,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "大海，海洋（the ocean）"
+    }
+   ],
+   "start": 9.02,
+   "end": 9.9,
+   "natural": 1,
+   "end2": 10.05
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "metre",
+   "ipa": [
+    "/ˈmiːtə(r)/"
+   ],
+   "star": false,
+   "page": 20,
+   "note": "美式拼写：meter",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "米"
+    }
+   ],
+   "start": 11.82,
+   "end": 12.66,
+   "natural": 1,
+   "end2": 12.81
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "kilometre",
+   "ipa": [
+    "/kɪˈlɒmɪtə(r)/",
+    "/kɪˈlɑːmɪtər/"
+   ],
+   "star": false,
+   "page": 20,
+   "note": "美式拼写：kilometer",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "千米；公里"
+    }
+   ],
+   "start": 14.54,
+   "end": 15.52,
+   "natural": 1,
+   "end2": 15.67
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "through",
+   "ipa": [
+    "/θruː/"
+   ],
+   "star": false,
+   "page": 20,
+   "note": "",
+   "defs": [
+    {
+     "pos": "prep.",
+     "meaning": "穿过；贯穿"
+    }
+   ],
+   "start": 17.52,
+   "end": 18.22,
+   "natural": 1,
+   "end2": 18.37
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "eastern",
+   "ipa": [
+    "/ˈiːstən/",
+    "/ˈiːstərn/"
+   ],
+   "star": false,
+   "page": 20,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "东方的；东部的"
+    }
+   ],
+   "start": 20.1,
+   "end": 21.0,
+   "natural": 1,
+   "end2": 21.15
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "freshwater",
+   "ipa": [
+    "/ˈfreʃwɔːtə(r)/"
+   ],
+   "star": false,
+   "page": 20,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "淡水的"
+    }
+   ],
+   "start": 22.64,
+   "end": 23.9,
+   "natural": 1,
+   "end2": 24.05
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "million",
+   "ipa": [
+    "/ˈmɪljən/"
+   ],
+   "star": true,
+   "page": 20,
+   "note": "",
+   "defs": [
+    {
+     "pos": "num.",
+     "meaning": "一百万"
+    }
+   ],
+   "start": 25.66,
+   "end": 26.66,
+   "natural": 1,
+   "end2": 26.81
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "inland",
+   "ipa": [
+    "/ˈɪnlænd/"
+   ],
+   "star": false,
+   "page": 20,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "（在）内陆的 ／ ˌInˈlænd ／"
+    },
+    {
+     "pos": "adv.",
+     "meaning": "向（或在）内陆"
+    }
+   ],
+   "start": 28.32,
+   "end": 29.24,
+   "natural": 2,
+   "end2": 32.18
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "north-east",
+   "ipa": [
+    "/ˌnɔːrθˈiːst/"
+   ],
+   "star": false,
+   "page": 20,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "东北；东北方；东北地区"
+    }
+   ],
+   "start": 33.34,
+   "end": 34.24,
+   "natural": 1,
+   "end2": 34.39
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "large",
+   "ipa": [
+    "/lɑːdʒ/",
+    "/lɑːrdʒ/"
+   ],
+   "star": false,
+   "page": 20,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "大的，大量的；大号的；广泛的，众多的"
+    }
+   ],
+   "start": 36.56,
+   "end": 37.5,
+   "natural": 1,
+   "end2": 37.65
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "deep",
+   "ipa": [
+    "/diːp/"
+   ],
+   "star": false,
+   "page": 20,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "深的，厚的；纵深的，宽的"
+    },
+    {
+     "pos": "adv.",
+     "meaning": "深深地；至深处"
+    }
+   ],
+   "start": 39.42,
+   "end": 39.82,
+   "natural": 1,
+   "end2": 39.97
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "wide",
+   "ipa": [
+    "/waɪd/"
+   ],
+   "star": false,
+   "page": 21,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "宽的；宽阔的"
+    }
+   ],
+   "start": 42.22,
+   "end": 43.1,
+   "natural": 1,
+   "end2": 43.25
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "everywhere",
+   "ipa": [
+    "/ˈevriweə(r)/",
+    "/ˈevriwer/"
+   ],
+   "star": false,
+   "page": 22,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "到处"
+    }
+   ],
+   "start": 45.02,
+   "end": 46.0,
+   "natural": 1,
+   "end2": 46.15
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "ground",
+   "ipa": [
+    "/graʊnd/"
+   ],
+   "star": false,
+   "page": 22,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "地，地面"
+    }
+   ],
+   "start": 47.92,
+   "end": 48.82,
+   "natural": 1,
+   "end2": 48.97
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "into",
+   "ipa": [
+    "/ˈɪntə/",
+    "/ˈɪntuː/"
+   ],
+   "star": false,
+   "page": 22,
+   "note": "",
+   "defs": [
+    {
+     "pos": "prep.",
+     "meaning": "到……里面，进入"
+    }
+   ],
+   "start": 50.22,
+   "end": 50.94,
+   "natural": 2,
+   "end2": 52.88
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "form",
+   "ipa": [
+    "/fɔːm/",
+    "/fɔːrm/"
+   ],
+   "star": false,
+   "page": 22,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "（使）形成；产生；建立"
+    }
+   ],
+   "start": 54.82,
+   "end": 55.52,
+   "natural": 1,
+   "end2": 55.67
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "cloud",
+   "ipa": [
+    "/klaʊd/"
+   ],
+   "star": false,
+   "page": 22,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "云；云彩"
+    }
+   ],
+   "start": 57.42,
+   "end": 58.34,
+   "natural": 1,
+   "end2": 58.49
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "ice",
+   "ipa": [
+    "/aɪs/"
+   ],
+   "star": true,
+   "page": 22,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "冰"
+    }
+   ],
+   "start": 60.24,
+   "end": 60.98,
+   "natural": 1,
+   "end2": 61.13
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "drop",
+   "ipa": [
+    "/drɒp/",
+    "/drɑːp/"
+   ],
+   "star": false,
+   "page": 22,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "滴，水珠"
+    },
+    {
+     "pos": "v.",
+     "meaning": "（使）掉落"
+    }
+   ],
+   "start": 62.92,
+   "end": 63.4,
+   "natural": 1,
+   "end2": 63.55
+  },
+  {
+   "unit": 8,
+   "section": "Preparing for the Topic",
+   "word": "full",
+   "ipa": [
+    "/fʊl/"
+   ],
+   "star": false,
+   "page": 22,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "（有）大量的，丰富的；充满的；完全的"
+    }
+   ],
+   "start": 65.72,
+   "end": 66.34,
+   "natural": 1,
+   "end2": 66.49
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "useful",
+   "ipa": [
+    "/ˈjuːsfl/"
+   ],
+   "star": false,
+   "page": 24,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "有用的；有帮助的"
+    }
+   ],
+   "start": 72.12,
+   "end": 73.02,
+   "natural": 1,
+   "end2": 73.17
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "wash",
+   "ipa": [
+    "/wɒʃ/",
+    "/wɑːʃ/"
+   ],
+   "star": true,
+   "page": 24,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "洗"
+    }
+   ],
+   "start": 73.96,
+   "end": 74.76,
+   "natural": 1,
+   "end2": 74.91
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "outside",
+   "ipa": [
+    "/ˌaʊtˈsaɪd/"
+   ],
+   "star": false,
+   "page": 24,
+   "note": "",
+   "defs": [
+    {
+     "pos": "prep.",
+     "meaning": "在……外面"
+    },
+    {
+     "pos": "adv.",
+     "meaning": "在外面"
+    }
+   ],
+   "start": 76.9,
+   "end": 77.84,
+   "natural": 1,
+   "end2": 77.99
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "cycle",
+   "ipa": [
+    "/ˈsaɪkl/"
+   ],
+   "star": false,
+   "page": 25,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "循环"
+    }
+   ],
+   "start": 80.08,
+   "end": 81.0,
+   "natural": 1,
+   "end2": 81.15
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "quick",
+   "ipa": [
+    "/kwɪk/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "快的；迅速的"
+    }
+   ],
+   "start": 82.9,
+   "end": 83.3,
+   "natural": 1,
+   "end2": 83.45
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "shower",
+   "ipa": [
+    "/ˈʃaʊə(r)/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "淋浴；淋浴间，淋浴器"
+    },
+    {
+     "pos": "v.",
+     "meaning": "（洗）淋浴"
+    }
+   ],
+   "start": 85.44,
+   "end": 86.34,
+   "natural": 1,
+   "end2": 86.49
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "off",
+   "ipa": [
+    "/ɒf/",
+    "/ɔːf/"
+   ],
+   "star": true,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "（用以表示除去了某物）；休假；休息"
+    }
+   ],
+   "start": 87.8,
+   "end": 88.3,
+   "natural": 1,
+   "end2": 88.45
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "tap",
+   "ipa": [
+    "/tæp/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "水龙头"
+    }
+   ],
+   "start": 89.88,
+   "end": 90.32,
+   "natural": 1,
+   "end2": 90.47
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "while",
+   "ipa": [
+    "/waɪl/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "conj.",
+     "meaning": "当……的时候；而，然而"
+    }
+   ],
+   "start": 92.08,
+   "end": 92.88,
+   "natural": 1,
+   "end2": 93.03
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "brush",
+   "ipa": [
+    "/brʌʃ/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "（用刷子）刷净，刷亮"
+    },
+    {
+     "pos": "n.",
+     "meaning": "刷子"
+    }
+   ],
+   "start": 94.58,
+   "end": 95.38,
+   "natural": 1,
+   "end2": 95.53
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "tooth",
+   "ipa": [
+    "/tuːθ/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "复数 teeth /tiːθ/",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "牙；齿"
+    }
+   ],
+   "start": 97.34,
+   "end": 97.88,
+   "natural": 2,
+   "end2": 99.6
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "reuse",
+   "ipa": [
+    "/ˌriːˈjuːz/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "再次使用；重复使用"
+    }
+   ],
+   "start": 101.72,
+   "end": 102.72,
+   "natural": 1,
+   "end2": 102.87
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "matter",
+   "ipa": [
+    "/ˈmætə(r)/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "关乎……的事情；事情"
+    },
+    {
+     "pos": "v.",
+     "meaning": "事关紧要；要紧"
+    }
+   ],
+   "start": 104.64,
+   "end": 105.5,
+   "natural": 1,
+   "end2": 105.65
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "fact",
+   "ipa": [
+    "/fækt/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "事实，真相；现实"
+    }
+   ],
+   "start": 107.58,
+   "end": 107.9,
+   "natural": 1,
+   "end2": 108.05
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "valuable",
+   "ipa": [
+    "/ˈvæljuəbl/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "宝贵的"
+    }
+   ],
+   "start": 110.14,
+   "end": 111.3,
+   "natural": 1,
+   "end2": 111.45
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "enough",
+   "ipa": [
+    "/ɪˈnʌf/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "det.",
+     "meaning": "足够的，充足的"
+    },
+    {
+     "pos": "adv.",
+     "meaning": "足够地"
+    }
+   ],
+   "start": 113.2,
+   "end": 113.78,
+   "natural": 1,
+   "end2": 113.93
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "once",
+   "ipa": [
+    "/wʌns/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "仅一次；一次；曾经"
+    },
+    {
+     "pos": "conj.",
+     "meaning": "一……就"
+    }
+   ],
+   "start": 115.94,
+   "end": 116.78,
+   "natural": 1,
+   "end2": 116.93
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "must",
+   "ipa": [
+    "/mʌst/"
+   ],
+   "star": true,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "modal v.",
+     "meaning": "必须"
+    },
+    {
+     "pos": "n.",
+     "meaning": "必须做（或看、买等）的事"
+    }
+   ],
+   "start": 118.8,
+   "end": 119.44,
+   "natural": 1,
+   "end2": 119.59
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "collect",
+   "ipa": [
+    "/kəˈlekt/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "收集；采集"
+    }
+   ],
+   "start": 121.52,
+   "end": 122.04,
+   "natural": 1,
+   "end2": 122.19
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "dig",
+   "ipa": [
+    "/dɪg/"
+   ],
+   "star": false,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "掘（地）；挖（土）"
+    }
+   ],
+   "start": 124.34,
+   "end": 124.84,
+   "natural": 1,
+   "end2": 124.99
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "worry",
+   "ipa": [
+    "/ˈwʌri/",
+    "/ˈwɜːri/"
+   ],
+   "star": true,
+   "page": 26,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "担心，发愁；使担忧，使发愁"
+    },
+    {
+     "pos": "n.",
+     "meaning": "令人担忧的事；担心，忧虑"
+    }
+   ],
+   "start": 126.88,
+   "end": 127.68,
+   "natural": 1,
+   "end2": 127.83
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "story",
+   "ipa": [
+    "/ˈstɔːri/"
+   ],
+   "star": true,
+   "page": 27,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "故事；小说"
+    }
+   ],
+   "start": 129.4,
+   "end": 130.32,
+   "natural": 1,
+   "end2": 130.47
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "cover",
+   "ipa": [
+    "/ˈkʌvə(r)/"
+   ],
+   "star": false,
+   "page": 28,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "覆盖；遮盖"
+    },
+    {
+     "pos": "n.",
+     "meaning": "覆盖物；躲避处"
+    }
+   ],
+   "start": 132.12,
+   "end": 132.84,
+   "natural": 1,
+   "end2": 132.99
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "coastline",
+   "ipa": [
+    "/ˈkəʊstlaɪn/"
+   ],
+   "star": false,
+   "page": 28,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "海岸线；沿海地带"
+    }
+   ],
+   "start": 135.04,
+   "end": 136.14,
+   "natural": 1,
+   "end2": 136.29
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "than",
+   "ipa": [
+    "/ðæn/",
+    "/ðən/"
+   ],
+   "star": false,
+   "page": 28,
+   "note": "",
+   "defs": [
+    {
+     "pos": "prep. / conj.",
+     "meaning": "（比较数量、距离等）多于，少于；（用于引出比较的第二部分）比"
+    }
+   ],
+   "start": 137.84,
+   "end": 138.64,
+   "natural": 1,
+   "end2": 138.79
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "thousand",
+   "ipa": [
+    "/ˈθaʊznd/"
+   ],
+   "star": true,
+   "page": 28,
+   "note": "",
+   "defs": [
+    {
+     "pos": "num.",
+     "meaning": "一千"
+    }
+   ],
+   "start": 139.9,
+   "end": 140.96,
+   "natural": 1,
+   "end2": 141.11
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "eighty",
+   "ipa": [
+    "/ˈeɪti/"
+   ],
+   "star": true,
+   "page": 28,
+   "note": "",
+   "defs": [
+    {
+     "pos": "num.",
+     "meaning": "八十"
+    }
+   ],
+   "start": 143.24,
+   "end": 144.0,
+   "natural": 1,
+   "end2": 144.15
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "sixty",
+   "ipa": [
+    "/ˈsɪksti/"
+   ],
+   "star": true,
+   "page": 28,
+   "note": "",
+   "defs": [
+    {
+     "pos": "num.",
+     "meaning": "六十"
+    }
+   ],
+   "start": 145.92,
+   "end": 146.92,
+   "natural": 1,
+   "end2": 147.07
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "billion",
+   "ipa": [
+    "/ˈbɪljən/"
+   ],
+   "star": false,
+   "page": 28,
+   "note": "",
+   "defs": [
+    {
+     "pos": "num.",
+     "meaning": "十亿"
+    }
+   ],
+   "start": 148.82,
+   "end": 149.66,
+   "natural": 1,
+   "end2": 149.81
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "per cent",
+   "ipa": [
+    "/pə ˈsent/"
+   ],
+   "star": false,
+   "page": 28,
+   "note": "美式拼写：percent /pəˈsent/；/pərˈsent/",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "百分之……"
+    }
+   ],
+   "start": 151.12,
+   "end": 152.0,
+   "natural": 2,
+   "end2": 153.4
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "land",
+   "ipa": [
+    "/lænd/"
+   ],
+   "star": false,
+   "page": 28,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "陆地，大地；地带，土地"
+    }
+   ],
+   "start": 154.44,
+   "end": 155.36,
+   "natural": 1,
+   "end2": 155.51
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "knock",
+   "ipa": [
+    "/nɒk/",
+    "/nɑːk/"
+   ],
+   "star": false,
+   "page": 29,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "敲；击"
+    },
+    {
+     "pos": "n.",
+     "meaning": "敲击声；敲门（或窗户）声"
+    }
+   ],
+   "start": 157.28,
+   "end": 157.76,
+   "natural": 1,
+   "end2": 157.91
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "door",
+   "ipa": [
+    "/dɔː(r)/"
+   ],
+   "star": true,
+   "page": 29,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "门"
+    }
+   ],
+   "start": 159.92,
+   "end": 160.6,
+   "natural": 1,
+   "end2": 160.75
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "oh",
+   "ipa": [
+    "/əʊ/"
+   ],
+   "star": false,
+   "page": 29,
+   "note": "",
+   "defs": [
+    {
+     "pos": "excl.",
+     "meaning": "哦；啊；嘿"
+    }
+   ],
+   "start": 162.5,
+   "end": 163.2,
+   "natural": 1,
+   "end2": 163.35
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "step",
+   "ipa": [
+    "/step/"
+   ],
+   "star": false,
+   "page": 29,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "迈步；步骤；阶段"
+    }
+   ],
+   "start": 165.14,
+   "end": 165.74,
+   "natural": 1,
+   "end2": 165.89
+  },
+  {
+   "unit": 8,
+   "section": "Exploring the Topic",
+   "word": "litter",
+   "ipa": [
+    "/ˈlɪtə(r)/"
+   ],
+   "star": false,
+   "page": 29,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "乱扔"
+    },
+    {
+     "pos": "n.",
+     "meaning": "垃圾"
+    }
+   ],
+   "start": 167.92,
+   "end": 168.68,
+   "natural": 1,
+   "end2": 168.83
+  },
+  {
+   "unit": 8,
+   "section": "Developing the Topic",
+   "word": "suggestion",
+   "ipa": [
+    "/səˈdʒestʃən/"
+   ],
+   "star": false,
+   "page": 30,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "建议；提议"
+    }
+   ],
+   "start": 176.22,
+   "end": 177.38,
+   "natural": 1,
+   "end2": 177.53
+  },
+  {
+   "unit": 8,
+   "section": "Developing the Topic",
+   "word": "search",
+   "ipa": [
+    "/sɜːtʃ/",
+    "/sɜːrtʃ/"
+   ],
+   "star": false,
+   "page": 30,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v. / n.",
+     "meaning": "搜索；搜查"
+    }
+   ],
+   "start": 179.2,
+   "end": 180.06,
+   "natural": 1,
+   "end2": 180.21
+  },
+  {
+   "unit": 8,
+   "section": "Developing the Topic",
+   "word": "information",
+   "ipa": [
+    "/ˌɪnfəˈmeɪʃn/",
+    "/ˌɪnfərˈmeɪʃn/"
+   ],
+   "star": false,
+   "page": 30,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "信息"
+    }
+   ],
+   "start": 182.0,
+   "end": 183.2,
+   "natural": 1,
+   "end2": 183.35
+  },
+  {
+   "unit": 8,
+   "section": "Developing the Topic",
+   "word": "introduce",
+   "ipa": [
+    "/ˌɪntrəˈdjuːs/",
+    "/ˌɪntrəˈduːs/"
+   ],
+   "star": false,
+   "page": 30,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "介绍"
+    }
+   ],
+   "start": 184.48,
+   "end": 185.52,
+   "natural": 1,
+   "end2": 185.67
+  },
+  {
+   "unit": 8,
+   "section": "Developing the Topic",
+   "word": "machine",
+   "ipa": [
+    "/məˈʃiːn/"
+   ],
+   "star": false,
+   "page": 31,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "机器，机械装置；计算机，电脑"
+    }
+   ],
+   "start": 187.06,
+   "end": 188.0,
+   "natural": 1,
+   "end2": 188.15
+  },
+  {
+   "unit": 8,
+   "section": "Developing the Topic",
+   "word": "dirty",
+   "ipa": [
+    "/ˈdɜːti/",
+    "/ˈdɜːrti/"
+   ],
+   "star": true,
+   "page": 31,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "肮脏的；污秽的"
+    }
+   ],
+   "start": 189.9,
+   "end": 190.64,
+   "natural": 1,
+   "end2": 190.79
+  },
+  {
+   "unit": 8,
+   "section": "Developing the Topic",
+   "word": "bath",
+   "ipa": [
+    "/bɑːθ/",
+    "/bæθ/"
+   ],
+   "star": false,
+   "page": 31,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "洗澡；浴盆；澡堂"
+    }
+   ],
+   "start": 192.56,
+   "end": 193.1,
+   "natural": 1,
+   "end2": 193.25
+  },
+  {
+   "unit": 8,
+   "section": "Developing the Topic",
+   "word": "throw",
+   "ipa": [
+    "/θrəʊ/"
+   ],
+   "star": false,
+   "page": 31,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "投；扔"
+    }
+   ],
+   "start": 195.06,
+   "end": 195.84,
+   "natural": 1,
+   "end2": 195.99
+  },
+  {
+   "unit": 8,
+   "section": "Developing the Topic",
+   "word": "away",
+   "ipa": [
+    "/əˈweɪ/"
+   ],
+   "star": false,
+   "page": 31,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "在（某距离）处；离开"
+    }
+   ],
+   "start": 197.74,
+   "end": 198.6,
+   "natural": 1,
+   "end2": 198.75
+  },
+  {
+   "unit": 8,
+   "section": "Developing the Topic",
+   "word": "still",
+   "ipa": [
+    "/stɪl/"
+   ],
+   "star": false,
+   "page": 31,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "仍然"
+    },
+    {
+     "pos": "adj.",
+     "meaning": "静止的"
+    }
+   ],
+   "start": 201.18,
+   "end": 202.08,
+   "natural": 1,
+   "end2": 202.23
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "provide",
+   "ipa": [
+    "/prəˈvaɪd/"
+   ],
+   "star": false,
+   "page": 33,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "提供"
+    }
+   ],
+   "start": 204.04,
+   "end": 204.98,
+   "natural": 2,
+   "end2": 208.56
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "protect",
+   "ipa": [
+    "/prəˈtekt/"
+   ],
+   "star": false,
+   "page": 33,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "保护；防护"
+    }
+   ],
+   "start": 210.5,
+   "end": 211.02,
+   "natural": 2,
+   "end2": 211.38
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "soil",
+   "ipa": [
+    "/sɔɪl/"
+   ],
+   "star": false,
+   "page": 33,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "土壤；领土"
+    }
+   ],
+   "start": 213.32,
+   "end": 214.2,
+   "natural": 1,
+   "end2": 214.35
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "human",
+   "ipa": [
+    "/ˈhjuːmən/"
+   ],
+   "star": false,
+   "page": 34,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "人"
+    },
+    {
+     "pos": "adj.",
+     "meaning": "人的"
+    }
+   ],
+   "start": 215.44,
+   "end": 216.36,
+   "natural": 1,
+   "end2": 216.51
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "body",
+   "ipa": [
+    "/ˈbɒdi/",
+    "/ˈbɑːdi/"
+   ],
+   "star": true,
+   "page": 34,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "身体"
+    }
+   ],
+   "start": 218.1,
+   "end": 218.84,
+   "natural": 1,
+   "end2": 218.99
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "plastic",
+   "ipa": [
+    "/ˈplæstɪk/"
+   ],
+   "star": false,
+   "page": 34,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "塑料的"
+    },
+    {
+     "pos": "n.",
+     "meaning": "塑料"
+    }
+   ],
+   "start": 220.76,
+   "end": 221.62,
+   "natural": 1,
+   "end2": 221.77
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "rubbish",
+   "ipa": [
+    "/ˈrʌbɪʃ/"
+   ],
+   "star": false,
+   "page": 34,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "垃圾；废弃物"
+    }
+   ],
+   "start": 223.8,
+   "end": 224.74,
+   "natural": 1,
+   "end2": 224.89
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "bin",
+   "ipa": [
+    "/bɪn/"
+   ],
+   "star": false,
+   "page": 34,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "垃圾箱"
+    }
+   ],
+   "start": 226.34,
+   "end": 227.02,
+   "natural": 1,
+   "end2": 227.17
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "shock",
+   "ipa": [
+    "/ʃɒk/",
+    "/ʃɑːk/"
+   ],
+   "star": false,
+   "page": 34,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "震惊；令人震惊的事"
+    },
+    {
+     "pos": "v.",
+     "meaning": "使震惊；使惊愕"
+    }
+   ],
+   "start": 228.34,
+   "end": 228.94,
+   "natural": 1,
+   "end2": 229.09
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "later",
+   "ipa": [
+    "/ˈleɪtə(r)/"
+   ],
+   "star": false,
+   "page": 35,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "后来的；以后的"
+    },
+    {
+     "pos": "adv.",
+     "meaning": "后来；以后"
+    }
+   ],
+   "start": 230.76,
+   "end": 231.6,
+   "natural": 1,
+   "end2": 231.75
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "develop",
+   "ipa": [
+    "/dɪˈveləp/"
+   ],
+   "star": false,
+   "page": 35,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "（使）成长；发展"
+    }
+   ],
+   "start": 233.42,
+   "end": 234.08,
+   "natural": 1,
+   "end2": 234.23
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "habit",
+   "ipa": [
+    "/ˈhæbɪt/"
+   ],
+   "star": false,
+   "page": 35,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "习惯"
+    }
+   ],
+   "start": 236.06,
+   "end": 236.94,
+   "natural": 1,
+   "end2": 237.09
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "count",
+   "ipa": [
+    "/kaʊnt/"
+   ],
+   "star": false,
+   "page": 35,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "重要；数数"
+    }
+   ],
+   "start": 238.88,
+   "end": 239.56,
+   "natural": 1,
+   "end2": 239.71
+  },
+  {
+   "unit": 8,
+   "section": "Wrapping Up the Topic",
+   "word": "daily",
+   "ipa": [
+    "/ˈdeɪli/"
+   ],
+   "star": false,
+   "page": 35,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "每日的，日常的；按日的"
+    }
+   ],
+   "start": 241.4,
+   "end": 242.22,
+   "natural": 1,
+   "end2": 242.37
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "bank",
+   "ipa": [
+    "/bæŋk/"
+   ],
+   "star": false,
+   "page": 38,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "银行；岸；河畔"
+    }
+   ],
+   "start": 6.02,
+   "end": 6.46,
+   "natural": 1,
+   "end2": 6.61
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "gym",
+   "ipa": [
+    "/dʒɪm/"
+   ],
+   "star": false,
+   "page": 38,
+   "note": "亦作 gymnasium /dʒɪmˈneɪziəm/",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "健身房；体育馆"
+    }
+   ],
+   "start": 8.64,
+   "end": 9.4,
+   "natural": 2,
+   "end2": 11.48
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "hotel",
+   "ipa": [
+    "/həʊˈtel/"
+   ],
+   "star": false,
+   "page": 38,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "旅馆"
+    }
+   ],
+   "start": 13.1,
+   "end": 14.04,
+   "natural": 1,
+   "end2": 14.19
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "theatre",
+   "ipa": [
+    "/ˈθɪətə(r)/",
+    "/ˈθiːətər/"
+   ],
+   "star": false,
+   "page": 38,
+   "note": "美式拼写：theater",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "戏院；剧场"
+    }
+   ],
+   "start": 15.82,
+   "end": 16.6,
+   "natural": 1,
+   "end2": 16.75
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "museum",
+   "ipa": [
+    "/mjuˈziːəm/"
+   ],
+   "star": false,
+   "page": 38,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "博物馆"
+    }
+   ],
+   "start": 18.52,
+   "end": 19.54,
+   "natural": 1,
+   "end2": 19.69
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "road",
+   "ipa": [
+    "/rəʊd/"
+   ],
+   "star": false,
+   "page": 38,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "路；道路"
+    }
+   ],
+   "start": 21.44,
+   "end": 22.14,
+   "natural": 1,
+   "end2": 22.29
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "bridge",
+   "ipa": [
+    "/brɪdʒ/"
+   ],
+   "star": false,
+   "page": 38,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "桥"
+    }
+   ],
+   "start": 24.16,
+   "end": 24.96,
+   "natural": 1,
+   "end2": 25.11
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "across",
+   "ipa": [
+    "/əˈkrɒs/",
+    "/əˈkrɔːs/"
+   ],
+   "star": false,
+   "page": 38,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv. / prep.",
+     "meaning": "从一边到另一边；横过"
+    }
+   ],
+   "start": 27.02,
+   "end": 27.84,
+   "natural": 1,
+   "end2": 27.99
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "corner",
+   "ipa": [
+    "/ˈkɔːnə(r)/",
+    "/ˈkɔːrnər/"
+   ],
+   "star": false,
+   "page": 38,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "街角；拐角"
+    }
+   ],
+   "start": 29.78,
+   "end": 30.54,
+   "natural": 1,
+   "end2": 30.69
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "excuse",
+   "ipa": [
+    "/ɪkˈskjuːz/"
+   ],
+   "star": false,
+   "page": 38,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "原谅 ／Ikˈskjuːs ／"
+    },
+    {
+     "pos": "n.",
+     "meaning": "借口"
+    }
+   ],
+   "start": 32.42,
+   "end": 33.5,
+   "natural": 2,
+   "end2": 35.38
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "cinema",
+   "ipa": [
+    "/ˈsɪnəmə/"
+   ],
+   "star": true,
+   "page": 39,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "电影院"
+    }
+   ],
+   "start": 37.2,
+   "end": 38.0,
+   "natural": 1,
+   "end2": 38.15
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "madam",
+   "ipa": [
+    "/ˈmædəm/"
+   ],
+   "star": false,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "女士；夫人"
+    }
+   ],
+   "start": 40.12,
+   "end": 40.98,
+   "natural": 1,
+   "end2": 41.13
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "could",
+   "ipa": [
+    "/kʊd/"
+   ],
+   "star": false,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "modal v.",
+     "meaning": "能，可以"
+    }
+   ],
+   "start": 42.08,
+   "end": 42.62,
+   "natural": 1,
+   "end2": 42.77
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "policeman",
+   "ipa": [
+    "/pəˈliːsmən/"
+   ],
+   "star": false,
+   "page": 40,
+   "note": "复数 policemen /pəˈliːsmən/",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "（男）警察"
+    }
+   ],
+   "start": 43.92,
+   "end": 45.04,
+   "natural": 2,
+   "end2": 47.08
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "sir",
+   "ipa": [
+    "/sɜː(r)/",
+    "/sə(r)/"
+   ],
+   "star": false,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "先生"
+    }
+   ],
+   "start": 48.98,
+   "end": 49.78,
+   "natural": 2,
+   "end2": 51.14
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "line",
+   "ipa": [
+    "/laɪn/"
+   ],
+   "star": false,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "（铁）路线；线；行，列"
+    },
+    {
+     "pos": "v.",
+     "meaning": "沿……形成行（或列、排）"
+    }
+   ],
+   "start": 53.08,
+   "end": 53.88,
+   "natural": 1,
+   "end2": 54.03
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "station",
+   "ipa": [
+    "/ˈsteɪʃn/"
+   ],
+   "star": false,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "公共汽车站，长途汽车站；火车站"
+    }
+   ],
+   "start": 55.86,
+   "end": 56.9,
+   "natural": 1,
+   "end2": 57.05
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "change",
+   "ipa": [
+    "/tʃeɪndʒ/"
+   ],
+   "star": false,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "换乘；改变"
+    },
+    {
+     "pos": "n.",
+     "meaning": "改变"
+    }
+   ],
+   "start": 57.98,
+   "end": 58.9,
+   "natural": 1,
+   "end2": 59.05
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "minute",
+   "ipa": [
+    "/ˈmɪnɪt/"
+   ],
+   "star": true,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "分钟"
+    }
+   ],
+   "start": 59.82,
+   "end": 60.66,
+   "natural": 1,
+   "end2": 60.81
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "along",
+   "ipa": [
+    "/əˈlɒŋ/",
+    "/əˈlɔːŋ/"
+   ],
+   "star": false,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "prep.",
+     "meaning": "沿着，顺着"
+    }
+   ],
+   "start": 62.58,
+   "end": 63.44,
+   "natural": 1,
+   "end2": 63.59
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "until",
+   "ipa": [
+    "/ənˈtɪl/"
+   ],
+   "star": false,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "conj. / prep.",
+     "meaning": "（till ／tIl ／）直到…… 为止"
+    }
+   ],
+   "start": 65.1,
+   "end": 66.08,
+   "natural": 2,
+   "end2": 67.22
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "crossing",
+   "ipa": [
+    "/ˈkrɒsɪŋ/",
+    "/ˈkrɔːsɪŋ/"
+   ],
+   "star": false,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "安全通行处；人行横道"
+    }
+   ],
+   "start": 69.18,
+   "end": 70.16,
+   "natural": 1,
+   "end2": 70.31
+  },
+  {
+   "unit": 9,
+   "section": "Preparing for the Topic",
+   "word": "left",
+   "ipa": [
+    "/left/"
+   ],
+   "star": true,
+   "page": 40,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "向左"
+    },
+    {
+     "pos": "adj.",
+     "meaning": "左边的"
+    },
+    {
+     "pos": "n.",
+     "meaning": "左；左边"
+    }
+   ],
+   "start": 72.08,
+   "end": 72.54,
+   "natural": 2,
+   "end2": 72.88
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "gift",
+   "ipa": [
+    "/gɪft/"
+   ],
+   "star": true,
+   "page": 42,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "礼物；天赋"
+    },
+    {
+     "pos": "v.",
+     "meaning": "白送"
+    }
+   ],
+   "start": 78.84,
+   "end": 79.24,
+   "natural": 2,
+   "end2": 79.6
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "build",
+   "ipa": [
+    "/bɪld/"
+   ],
+   "star": false,
+   "page": 42,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "建造"
+    }
+   ],
+   "start": 81.26,
+   "end": 81.88,
+   "natural": 1,
+   "end2": 82.03
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "speed",
+   "ipa": [
+    "/spiːd/"
+   ],
+   "star": false,
+   "page": 42,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "速度；迅速"
+    },
+    {
+     "pos": "v.",
+     "meaning": "快速；加速"
+    }
+   ],
+   "start": 84.3,
+   "end": 85.2,
+   "natural": 1,
+   "end2": 85.35
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "sign",
+   "ipa": [
+    "/saɪn/"
+   ],
+   "star": false,
+   "page": 43,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "标志，招牌；迹象，预兆"
+    }
+   ],
+   "start": 87.18,
+   "end": 88.08,
+   "natural": 1,
+   "end2": 88.23
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "stand",
+   "ipa": [
+    "/stænd/"
+   ],
+   "star": true,
+   "page": 43,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "站立，站起来；容忍，忍受"
+    }
+   ],
+   "start": 90.0,
+   "end": 90.96,
+   "natural": 1,
+   "end2": 91.11
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "dark",
+   "ipa": [
+    "/dɑːk/",
+    "/dɑːrk/"
+   ],
+   "star": false,
+   "page": 43,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "黑暗的；昏暗的"
+    }
+   ],
+   "start": 92.94,
+   "end": 93.36,
+   "natural": 1,
+   "end2": 93.51
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "row",
+   "ipa": [
+    "/rəʊ/"
+   ],
+   "star": false,
+   "page": 43,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "划（船）"
+    }
+   ],
+   "start": 95.54,
+   "end": 96.34,
+   "natural": 1,
+   "end2": 96.49
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "island",
+   "ipa": [
+    "/ˈaɪlənd/"
+   ],
+   "star": false,
+   "page": 43,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "岛"
+    }
+   ],
+   "start": 98.22,
+   "end": 99.08,
+   "natural": 1,
+   "end2": 99.23
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "front",
+   "ipa": [
+    "/frʌnt/"
+   ],
+   "star": true,
+   "page": 43,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "前面；前部"
+    }
+   ],
+   "start": 101.1,
+   "end": 101.74,
+   "natural": 1,
+   "end2": 101.89
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "safe",
+   "ipa": [
+    "/seɪf/"
+   ],
+   "star": true,
+   "page": 43,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "处境（或情况）安全；安全的"
+    }
+   ],
+   "start": 103.7,
+   "end": 104.34,
+   "natural": 1,
+   "end2": 104.49
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "myself",
+   "ipa": [
+    "/maɪˈself/"
+   ],
+   "star": false,
+   "page": 43,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "我自己；亲自"
+    }
+   ],
+   "start": 106.52,
+   "end": 107.34,
+   "natural": 1,
+   "end2": 107.49
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "evening",
+   "ipa": [
+    "/ˈiːvnɪŋ/"
+   ],
+   "star": true,
+   "page": 43,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "晚上；傍晚"
+    }
+   ],
+   "start": 109.52,
+   "end": 110.38,
+   "natural": 1,
+   "end2": 110.53
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "sad",
+   "ipa": [
+    "/sæd/"
+   ],
+   "star": true,
+   "page": 43,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "悲哀的，难过的；令人悲哀的，让人难过的"
+    }
+   ],
+   "start": 112.34,
+   "end": 113.14,
+   "natural": 1,
+   "end2": 113.29
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "back",
+   "ipa": [
+    "/bæk/"
+   ],
+   "star": true,
+   "page": 44,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "回原处"
+    },
+    {
+     "pos": "n.",
+     "meaning": "背部；后部"
+    }
+   ],
+   "start": 115.2,
+   "end": 115.54,
+   "natural": 1,
+   "end2": 115.69
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "tent",
+   "ipa": [
+    "/tent/"
+   ],
+   "star": false,
+   "page": 44,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "帐篷"
+    }
+   ],
+   "start": 117.68,
+   "end": 118.4,
+   "natural": 1,
+   "end2": 118.55
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "camp",
+   "ipa": [
+    "/kæmp/"
+   ],
+   "star": false,
+   "page": 44,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "露营；宿营"
+    },
+    {
+     "pos": "n.",
+     "meaning": "营地"
+    }
+   ],
+   "start": 120.36,
+   "end": 120.88,
+   "natural": 1,
+   "end2": 121.03
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "unforgettable",
+   "ipa": [
+    "/ˌʌnfəˈgetəbl/",
+    "/ˌʌnfərˈgetəbl/"
+   ],
+   "star": false,
+   "page": 44,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "令人难忘的"
+    }
+   ],
+   "start": 123.02,
+   "end": 124.22,
+   "natural": 1,
+   "end2": 124.37
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "trip",
+   "ipa": [
+    "/trɪp/"
+   ],
+   "star": false,
+   "page": 44,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "旅行"
+    }
+   ],
+   "start": 126.14,
+   "end": 126.6,
+   "natural": 1,
+   "end2": 126.75
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "hold",
+   "ipa": [
+    "/həʊld/"
+   ],
+   "star": false,
+   "page": 44,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "抓住；拿着；举行"
+    }
+   ],
+   "start": 128.78,
+   "end": 129.46,
+   "natural": 1,
+   "end2": 129.61
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "follow",
+   "ipa": [
+    "/ˈfɒləʊ/",
+    "/ˈfɑːləʊ/"
+   ],
+   "star": false,
+   "page": 44,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "遵循，听从；跟随"
+    }
+   ],
+   "start": 131.7,
+   "end": 132.5,
+   "natural": 1,
+   "end2": 132.65
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "return",
+   "ipa": [
+    "/rɪˈtɜːn/",
+    "/rɪˈtɜːrn/"
+   ],
+   "star": false,
+   "page": 44,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "返回；退还"
+    }
+   ],
+   "start": 134.42,
+   "end": 135.42,
+   "natural": 1,
+   "end2": 135.57
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "hug",
+   "ipa": [
+    "/hʌg/"
+   ],
+   "star": false,
+   "page": 44,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n. / v.",
+     "meaning": "拥抱"
+    }
+   ],
+   "start": 137.34,
+   "end": 137.86,
+   "natural": 1,
+   "end2": 138.01
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "clear",
+   "ipa": [
+    "/klɪə(r)/",
+    "/klɪr/"
+   ],
+   "star": false,
+   "page": 44,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "无云的；晴朗的；清晰易懂的"
+    },
+    {
+     "pos": "v.",
+     "meaning": "移走，搬走；转晴"
+    }
+   ],
+   "start": 139.98,
+   "end": 140.6,
+   "natural": 1,
+   "end2": 140.75
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "safety",
+   "ipa": [
+    "/ˈseɪfti/"
+   ],
+   "star": false,
+   "page": 45,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "安全"
+    }
+   ],
+   "start": 142.54,
+   "end": 143.5,
+   "natural": 1,
+   "end2": 143.65
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "problem",
+   "ipa": [
+    "/ˈprɒbləm/",
+    "/ˈprɑːbləm/"
+   ],
+   "star": false,
+   "page": 45,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "难题；困难"
+    }
+   ],
+   "start": 145.4,
+   "end": 146.32,
+   "natural": 1,
+   "end2": 146.47
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "solve",
+   "ipa": [
+    "/sɒlv/",
+    "/sɑːlv/"
+   ],
+   "star": false,
+   "page": 45,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "解决；处理"
+    }
+   ],
+   "start": 148.24,
+   "end": 149.06,
+   "natural": 1,
+   "end2": 149.21
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "behind",
+   "ipa": [
+    "/bɪˈhaɪnd/"
+   ],
+   "star": true,
+   "page": 46,
+   "note": "",
+   "defs": [
+    {
+     "pos": "prep.",
+     "meaning": "在……后面"
+    }
+   ],
+   "start": 150.72,
+   "end": 151.68,
+   "natural": 1,
+   "end2": 151.83
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "post",
+   "ipa": [
+    "/pəʊst/"
+   ],
+   "star": false,
+   "page": 46,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "邮寄；邮件；帖子"
+    }
+   ],
+   "start": 153.54,
+   "end": 154.24,
+   "natural": 1,
+   "end2": 154.39
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "office",
+   "ipa": [
+    "/ˈɒfɪs/",
+    "/ˈɑːfɪs/"
+   ],
+   "star": false,
+   "page": 46,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "办公室"
+    }
+   ],
+   "start": 156.1,
+   "end": 157.02,
+   "natural": 1,
+   "end2": 157.17
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "post office",
+   "ipa": [],
+   "star": false,
+   "page": 46,
+   "note": "课本未注音标",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "邮局"
+    }
+   ],
+   "start": 159.0,
+   "end": 160.14,
+   "natural": 1,
+   "end2": 160.29
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "village",
+   "ipa": [
+    "/ˈvɪlɪdʒ/"
+   ],
+   "star": false,
+   "page": 46,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "村庄"
+    }
+   ],
+   "start": 162.22,
+   "end": 163.18,
+   "natural": 1,
+   "end2": 163.33
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "beside",
+   "ipa": [
+    "/bɪˈsaɪd/"
+   ],
+   "star": true,
+   "page": 46,
+   "note": "",
+   "defs": [
+    {
+     "pos": "prep.",
+     "meaning": "在旁边"
+    }
+   ],
+   "start": 165.14,
+   "end": 165.94,
+   "natural": 1,
+   "end2": 166.09
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "neighbour",
+   "ipa": [
+    "/ˈneɪbə(r)/"
+   ],
+   "star": false,
+   "page": 46,
+   "note": "美式拼写：neighbor",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "邻居"
+    }
+   ],
+   "start": 167.6,
+   "end": 168.46,
+   "natural": 1,
+   "end2": 168.61
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "happen",
+   "ipa": [
+    "/ˈhæpən/"
+   ],
+   "star": false,
+   "page": 47,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "发生；碰巧"
+    }
+   ],
+   "start": 170.9,
+   "end": 171.74,
+   "natural": 1,
+   "end2": 171.89
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "community",
+   "ipa": [
+    "/kəˈmjuːnəti/"
+   ],
+   "star": false,
+   "page": 47,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "社区"
+    }
+   ],
+   "start": 173.64,
+   "end": 174.72,
+   "natural": 1,
+   "end2": 174.87
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "add",
+   "ipa": [
+    "/æd/"
+   ],
+   "star": false,
+   "page": 47,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "增加；添加"
+    }
+   ],
+   "start": 176.62,
+   "end": 177.14,
+   "natural": 1,
+   "end2": 177.29
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "cry",
+   "ipa": [
+    "/kraɪ/"
+   ],
+   "star": true,
+   "page": 47,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "喊叫；哭"
+    },
+    {
+     "pos": "n.",
+     "meaning": "叫喊，叫声"
+    }
+   ],
+   "start": 179.24,
+   "end": 180.08,
+   "natural": 1,
+   "end2": 180.23
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "care",
+   "ipa": [
+    "/keə(r)/",
+    "/ker/"
+   ],
+   "star": false,
+   "page": 47,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "关注，在意；关心，关怀"
+    },
+    {
+     "pos": "n.",
+     "meaning": "照料，护理；小心，谨慎"
+    }
+   ],
+   "start": 182.0,
+   "end": 182.76,
+   "natural": 1,
+   "end2": 182.91
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "suddenly",
+   "ipa": [
+    "/ˈsʌdənli/"
+   ],
+   "star": false,
+   "page": 47,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "突然；忽然"
+    }
+   ],
+   "start": 184.7,
+   "end": 185.64,
+   "natural": 1,
+   "end2": 185.79
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "shake",
+   "ipa": [
+    "/ʃeɪk/"
+   ],
+   "star": false,
+   "page": 47,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "摇动；抖动"
+    }
+   ],
+   "start": 187.56,
+   "end": 188.12,
+   "natural": 1,
+   "end2": 188.27
+  },
+  {
+   "unit": 9,
+   "section": "Exploring the Topic",
+   "word": "sit",
+   "ipa": [
+    "/sɪt/"
+   ],
+   "star": true,
+   "page": 47,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "坐"
+    }
+   ],
+   "start": 189.94,
+   "end": 190.7,
+   "natural": 1,
+   "end2": 190.85
+  },
+  {
+   "unit": 9,
+   "section": "Developing the Topic",
+   "word": "arrive",
+   "ipa": [
+    "/əˈraɪv/"
+   ],
+   "star": false,
+   "page": 49,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "到达"
+    }
+   ],
+   "start": 197.04,
+   "end": 197.96,
+   "natural": 1,
+   "end2": 198.11
+  },
+  {
+   "unit": 9,
+   "section": "Developing the Topic",
+   "word": "sleep",
+   "ipa": [
+    "/sliːp/"
+   ],
+   "star": true,
+   "page": 49,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "睡眠"
+    },
+    {
+     "pos": "v.",
+     "meaning": "睡觉"
+    }
+   ],
+   "start": 199.96,
+   "end": 200.54,
+   "natural": 1,
+   "end2": 200.69
+  },
+  {
+   "unit": 9,
+   "section": "Developing the Topic",
+   "word": "soon",
+   "ipa": [
+    "/suːn/"
+   ],
+   "star": false,
+   "page": 49,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "很快，马上；快"
+    }
+   ],
+   "start": 202.52,
+   "end": 203.4,
+   "natural": 1,
+   "end2": 203.55
+  },
+  {
+   "unit": 9,
+   "section": "Developing the Topic",
+   "word": "hear",
+   "ipa": [
+    "/hɪə(r)/",
+    "/hɪr/"
+   ],
+   "star": true,
+   "page": 49,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "听见；听说"
+    }
+   ],
+   "start": 205.82,
+   "end": 206.48,
+   "natural": 1,
+   "end2": 206.63
+  },
+  {
+   "unit": 9,
+   "section": "Developing the Topic",
+   "word": "kiss",
+   "ipa": [
+    "/kɪs/"
+   ],
+   "star": false,
+   "page": 49,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "亲吻"
+    },
+    {
+     "pos": "n.",
+     "meaning": "吻"
+    }
+   ],
+   "start": 208.38,
+   "end": 209.08,
+   "natural": 1,
+   "end2": 209.23
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "easy",
+   "ipa": [
+    "/ˈiːzi/"
+   ],
+   "star": true,
+   "page": 51,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "容易的"
+    }
+   ],
+   "start": 214.64,
+   "end": 215.52,
+   "natural": 1,
+   "end2": 215.67
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "centre",
+   "ipa": [
+    "/ˈsentə(r)/"
+   ],
+   "star": false,
+   "page": 51,
+   "note": "美式拼写：center",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "中心"
+    }
+   ],
+   "start": 217.48,
+   "end": 218.42,
+   "natural": 1,
+   "end2": 218.57
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "service",
+   "ipa": [
+    "/ˈsɜːvɪs/",
+    "/ˈsɜːrvɪs/"
+   ],
+   "star": false,
+   "page": 51,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "服务"
+    }
+   ],
+   "start": 220.12,
+   "end": 221.18,
+   "natural": 1,
+   "end2": 221.33
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "pet",
+   "ipa": [
+    "/pet/"
+   ],
+   "star": true,
+   "page": 52,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "宠物"
+    }
+   ],
+   "start": 223.14,
+   "end": 223.82,
+   "natural": 1,
+   "end2": 223.97
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "Italian",
+   "ipa": [
+    "/ɪˈtæliən/"
+   ],
+   "star": true,
+   "page": 52,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "意大利（人）的"
+    },
+    {
+     "pos": "n.",
+     "meaning": "意大利人；意大利语"
+    }
+   ],
+   "start": 225.88,
+   "end": 226.74,
+   "natural": 1,
+   "end2": 226.89
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "police",
+   "ipa": [
+    "/pəˈliːs/"
+   ],
+   "star": true,
+   "page": 52,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "警方"
+    }
+   ],
+   "start": 228.66,
+   "end": 229.48,
+   "natural": 1,
+   "end2": 229.63
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "China",
+   "ipa": [
+    "/ˈtʃaɪnə/"
+   ],
+   "star": true,
+   "page": 53,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "中国"
+    }
+   ],
+   "start": 230.98,
+   "end": 231.78,
+   "natural": 1,
+   "end2": 231.93
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "famous",
+   "ipa": [
+    "/ˈfeɪməs/"
+   ],
+   "star": true,
+   "page": 53,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "著名的；出名的"
+    }
+   ],
+   "start": 233.8,
+   "end": 234.64,
+   "natural": 1,
+   "end2": 234.79
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "exciting",
+   "ipa": [
+    "/ɪkˈsaɪtɪŋ/"
+   ],
+   "star": false,
+   "page": 53,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "令人兴奋的；令人激动的"
+    }
+   ],
+   "start": 236.72,
+   "end": 237.7,
+   "natural": 1,
+   "end2": 237.85
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "tired",
+   "ipa": [
+    "/ˈtaɪəd/",
+    "/ˈtaɪərd/"
+   ],
+   "star": true,
+   "page": 53,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "疲劳的"
+    }
+   ],
+   "start": 239.6,
+   "end": 240.48,
+   "natural": 1,
+   "end2": 240.63
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "yours",
+   "ipa": [
+    "/jɔːz/",
+    "/jɔːrz/"
+   ],
+   "star": false,
+   "page": 53,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "你的（用于书信结尾的签名前）；您的；你们的"
+    }
+   ],
+   "start": 242.62,
+   "end": 243.46,
+   "natural": 1,
+   "end2": 243.61
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "turning",
+   "ipa": [
+    "/ˈtɜːnɪŋ/",
+    "/ˈtɜːrnɪŋ/"
+   ],
+   "star": false,
+   "page": 53,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "岔路口"
+    }
+   ],
+   "start": 245.4,
+   "end": 246.26,
+   "natural": 1,
+   "end2": 246.41
+  },
+  {
+   "unit": 9,
+   "section": "Wrapping Up the Topic",
+   "word": "straight",
+   "ipa": [
+    "/streɪt/"
+   ],
+   "star": false,
+   "page": 53,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "笔直地"
+    }
+   ],
+   "start": 248.16,
+   "end": 249.08,
+   "natural": 1,
+   "end2": 249.23
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "lend",
+   "ipa": [
+    "/lend/"
+   ],
+   "star": false,
+   "page": 55,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "给予，提供（帮助、支持等）；借给；借出"
+    }
+   ],
+   "start": 6.14,
+   "end": 6.98,
+   "natural": 1,
+   "end2": 7.13
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "medical",
+   "ipa": [
+    "/ˈmedɪkl/"
+   ],
+   "star": false,
+   "page": 56,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "医疗的；医学的"
+    }
+   ],
+   "start": 8.86,
+   "end": 9.84,
+   "natural": 1,
+   "end2": 9.99
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "heavily",
+   "ipa": [
+    "/ˈhevɪli/"
+   ],
+   "star": false,
+   "page": 56,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "在很大程度上；大量地"
+    }
+   ],
+   "start": 12.44,
+   "end": 13.34,
+   "natural": 1,
+   "end2": 13.49
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "volunteer",
+   "ipa": [
+    "/ˌvɒlənˈtɪə(r)/",
+    "/ˌvɑːlənˈtɪr/"
+   ],
+   "star": false,
+   "page": 56,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "志愿者"
+    },
+    {
+     "pos": "v.",
+     "meaning": "自愿做"
+    }
+   ],
+   "start": 15.26,
+   "end": 16.34,
+   "natural": 1,
+   "end2": 16.49
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "yesterday",
+   "ipa": [
+    "/ˈjestədeɪ/",
+    "/ˈjestərdeɪ/"
+   ],
+   "star": true,
+   "page": 56,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "在昨天"
+    },
+    {
+     "pos": "n.",
+     "meaning": "昨天"
+    }
+   ],
+   "start": 18.26,
+   "end": 19.3,
+   "natural": 1,
+   "end2": 19.45
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "tennis",
+   "ipa": [
+    "/ˈtenɪs/"
+   ],
+   "star": false,
+   "page": 57,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "网球"
+    }
+   ],
+   "start": 21.06,
+   "end": 21.88,
+   "natural": 1,
+   "end2": 22.03
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "table tennis",
+   "ipa": [],
+   "star": false,
+   "page": 57,
+   "note": "课本未注音标",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "乒乓球运动"
+    }
+   ],
+   "start": 23.32,
+   "end": 24.6,
+   "natural": 1,
+   "end2": 24.75
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "match",
+   "ipa": [
+    "/mætʃ/"
+   ],
+   "star": false,
+   "page": 57,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "比赛；竞赛；火柴"
+    },
+    {
+     "pos": "v.",
+     "meaning": "找相称的人（或物）"
+    }
+   ],
+   "start": 26.22,
+   "end": 27.06,
+   "natural": 1,
+   "end2": 27.21
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "dad",
+   "ipa": [
+    "/dæd/"
+   ],
+   "star": false,
+   "page": 57,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "爸爸"
+    }
+   ],
+   "start": 29.0,
+   "end": 29.74,
+   "natural": 1,
+   "end2": 29.89
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "exam",
+   "ipa": [
+    "/ɪgˈzæm/"
+   ],
+   "star": false,
+   "page": 57,
+   "note": "亦作 examination /ɪgˌzæmɪˈneɪʃən/",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "检查，检验；考试"
+    }
+   ],
+   "start": 31.64,
+   "end": 32.62,
+   "natural": 2,
+   "end2": 34.86
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "repair",
+   "ipa": [
+    "/rɪˈpeə(r)/",
+    "/rɪˈper/"
+   ],
+   "star": false,
+   "page": 57,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "修理"
+    }
+   ],
+   "start": 36.78,
+   "end": 37.78,
+   "natural": 1,
+   "end2": 37.93
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "voluntary",
+   "ipa": [
+    "/ˈvɒləntri/",
+    "/ˈvɑːlənteri/"
+   ],
+   "star": false,
+   "page": 58,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "无偿的，义务性的；自愿的，志愿的，主动的"
+    }
+   ],
+   "start": 39.7,
+   "end": 40.84,
+   "natural": 1,
+   "end2": 40.99
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "experience",
+   "ipa": [
+    "/ɪkˈspɪəriəns/",
+    "/ɪkˈspɪriəns/"
+   ],
+   "star": false,
+   "page": 58,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "经历；经验；体验"
+    },
+    {
+     "pos": "v.",
+     "meaning": "经历；体验"
+    }
+   ],
+   "start": 42.88,
+   "end": 44.08,
+   "natural": 1,
+   "end2": 44.23
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "leave",
+   "ipa": [
+    "/liːv/"
+   ],
+   "star": false,
+   "page": 58,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "忘了带，丢下；离开；遗弃"
+    }
+   ],
+   "start": 45.92,
+   "end": 46.74,
+   "natural": 1,
+   "end2": 46.89
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "key",
+   "ipa": [
+    "/kiː/"
+   ],
+   "star": false,
+   "page": 58,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "钥匙；关键"
+    },
+    {
+     "pos": "adj.",
+     "meaning": "最重要的；关键的"
+    }
+   ],
+   "start": 48.64,
+   "end": 49.34,
+   "natural": 1,
+   "end2": 49.49
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "daughter",
+   "ipa": [
+    "/ˈdɔːtə(r)/"
+   ],
+   "star": false,
+   "page": 58,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "女儿"
+    }
+   ],
+   "start": 51.24,
+   "end": 51.98,
+   "natural": 1,
+   "end2": 52.13
+  },
+  {
+   "unit": 10,
+   "section": "Preparing for the Topic",
+   "word": "lose",
+   "ipa": [
+    "/luːz/"
+   ],
+   "star": false,
+   "page": 58,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "丢失；输掉（比赛等）"
+    }
+   ],
+   "start": 53.92,
+   "end": 54.76,
+   "natural": 1,
+   "end2": 54.91
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "pick",
+   "ipa": [
+    "/pɪk/"
+   ],
+   "star": false,
+   "page": 60,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "采，摘；挑选"
+    }
+   ],
+   "start": 60.54,
+   "end": 60.9,
+   "natural": 1,
+   "end2": 61.05
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "host",
+   "ipa": [
+    "/həʊst/"
+   ],
+   "star": false,
+   "page": 60,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "主人；东道主"
+    }
+   ],
+   "start": 63.1,
+   "end": 63.74,
+   "natural": 1,
+   "end2": 63.89
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "title",
+   "ipa": [
+    "/ˈtaɪtl/"
+   ],
+   "star": false,
+   "page": 61,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "标题，题目"
+    }
+   ],
+   "start": 65.84,
+   "end": 66.7,
+   "natural": 1,
+   "end2": 66.85
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "ago",
+   "ipa": [
+    "/əˈgəʊ/"
+   ],
+   "star": true,
+   "page": 61,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "以前"
+    }
+   ],
+   "start": 68.6,
+   "end": 69.46,
+   "natural": 1,
+   "end2": 69.61
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "crowded",
+   "ipa": [
+    "/ˈkraʊdɪd/"
+   ],
+   "star": false,
+   "page": 61,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "拥挤的"
+    }
+   ],
+   "start": 71.36,
+   "end": 72.24,
+   "natural": 1,
+   "end2": 72.39
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "meaningful",
+   "ipa": [
+    "/ˈmiːnɪŋfl/"
+   ],
+   "star": false,
+   "page": 61,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "重要的"
+    }
+   ],
+   "start": 74.28,
+   "end": 75.4,
+   "natural": 1,
+   "end2": 75.55
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "town",
+   "ipa": [
+    "/taʊn/"
+   ],
+   "star": false,
+   "page": 62,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "镇；集镇"
+    }
+   ],
+   "start": 77.3,
+   "end": 78.12,
+   "natural": 1,
+   "end2": 78.27
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "offer",
+   "ipa": [
+    "/ˈɒfə(r)/",
+    "/ˈɔːfər/"
+   ],
+   "star": false,
+   "page": 62,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "主动提供，主动给予（某事物）"
+    }
+   ],
+   "start": 80.02,
+   "end": 80.76,
+   "natural": 1,
+   "end2": 80.91
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "Dr.",
+   "ipa": [],
+   "star": false,
+   "page": 62,
+   "note": "课本未注音标",
+   "defs": [
+    {
+     "pos": "abbr.",
+     "meaning": "医生；博士"
+    }
+   ],
+   "start": 82.12,
+   "end": 83.0,
+   "natural": 1,
+   "end2": 83.15
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "chat",
+   "ipa": [
+    "/tʃæt/"
+   ],
+   "star": false,
+   "page": 62,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v. / n.",
+     "meaning": "闲聊；聊天"
+    }
+   ],
+   "start": 84.88,
+   "end": 85.6,
+   "natural": 1,
+   "end2": 85.75
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "kid",
+   "ipa": [
+    "/kɪd/"
+   ],
+   "star": true,
+   "page": 63,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "小孩；年轻人"
+    }
+   ],
+   "start": 87.54,
+   "end": 88.26,
+   "natural": 1,
+   "end2": 88.41
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "own",
+   "ipa": [
+    "/əʊn/"
+   ],
+   "star": false,
+   "page": 63,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj. / pron.",
+     "meaning": "自己的，本人的"
+    },
+    {
+     "pos": "v.",
+     "meaning": "拥有，有；承担；负责"
+    }
+   ],
+   "start": 90.18,
+   "end": 90.9,
+   "natural": 1,
+   "end2": 91.05
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "bedroom",
+   "ipa": [
+    "/ˈbedruːm/",
+    "/ˈbedrʊm/"
+   ],
+   "star": false,
+   "page": 64,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "卧室"
+    }
+   ],
+   "start": 92.8,
+   "end": 93.7,
+   "natural": 2,
+   "end2": 95.36
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "mine",
+   "ipa": [
+    "/maɪn/"
+   ],
+   "star": false,
+   "page": 64,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "我的"
+    },
+    {
+     "pos": "n.",
+     "meaning": "矿；矿井"
+    }
+   ],
+   "start": 97.3,
+   "end": 98.12,
+   "natural": 1,
+   "end2": 98.27
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "hers",
+   "ipa": [
+    "/hɜːz/",
+    "/hɜːrz/"
+   ],
+   "star": false,
+   "page": 64,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "她的"
+    }
+   ],
+   "start": 100.04,
+   "end": 100.82,
+   "natural": 1,
+   "end2": 100.97
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "ours",
+   "ipa": [
+    "/ˈaʊəz/",
+    "/ˈaʊərz/"
+   ],
+   "star": false,
+   "page": 64,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "我们的"
+    }
+   ],
+   "start": 102.32,
+   "end": 103.08,
+   "natural": 1,
+   "end2": 103.23
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "yard",
+   "ipa": [
+    "/jɑːd/",
+    "/jɑːrd/"
+   ],
+   "star": false,
+   "page": 64,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "院子"
+    }
+   ],
+   "start": 105.0,
+   "end": 105.74,
+   "natural": 1,
+   "end2": 105.89
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "theirs",
+   "ipa": [
+    "/ðeəz/",
+    "/ðerz/"
+   ],
+   "star": false,
+   "page": 64,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "他们的，她们的，它们的"
+    }
+   ],
+   "start": 107.72,
+   "end": 108.66,
+   "natural": 1,
+   "end2": 108.81
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "both",
+   "ipa": [
+    "/bəʊθ/"
+   ],
+   "star": false,
+   "page": 64,
+   "note": "",
+   "defs": [
+    {
+     "pos": "det. / pron.",
+     "meaning": "两个，两个都"
+    }
+   ],
+   "start": 110.6,
+   "end": 111.08,
+   "natural": 1,
+   "end2": 111.23
+  },
+  {
+   "unit": 10,
+   "section": "Exploring the Topic",
+   "word": "cut",
+   "ipa": [
+    "/kʌt/"
+   ],
+   "star": true,
+   "page": 65,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "切，割；（用刀等将某物）切成，割成；削减，缩减"
+    }
+   ],
+   "start": 113.18,
+   "end": 113.84,
+   "natural": 1,
+   "end2": 113.99
+  },
+  {
+   "unit": 10,
+   "section": "Developing the Topic",
+   "word": "event",
+   "ipa": [
+    "/ɪˈvent/"
+   ],
+   "star": false,
+   "page": 66,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "大事；公开活动"
+    }
+   ],
+   "start": 119.62,
+   "end": 120.44,
+   "natural": 1,
+   "end2": 120.59
+  },
+  {
+   "unit": 10,
+   "section": "Developing the Topic",
+   "word": "website",
+   "ipa": [
+    "/ˈwebsaɪt/"
+   ],
+   "star": false,
+   "page": 66,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "网站"
+    }
+   ],
+   "start": 121.88,
+   "end": 122.66,
+   "natural": 1,
+   "end2": 122.81
+  },
+  {
+   "unit": 10,
+   "section": "Developing the Topic",
+   "word": "nursing",
+   "ipa": [
+    "/ˈnɜːsɪŋ/",
+    "/ˈnɜːrsɪŋ/"
+   ],
+   "star": false,
+   "page": 67,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "护理；看护"
+    }
+   ],
+   "start": 124.2,
+   "end": 125.14,
+   "natural": 1,
+   "end2": 125.29
+  },
+  {
+   "unit": 10,
+   "section": "Developing the Topic",
+   "word": "elder",
+   "ipa": [
+    "/ˈeldə(r)/"
+   ],
+   "star": false,
+   "page": 67,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "长者；长辈"
+    }
+   ],
+   "start": 127.04,
+   "end": 127.82,
+   "natural": 1,
+   "end2": 127.97
+  },
+  {
+   "unit": 10,
+   "section": "Developing the Topic",
+   "word": "lady",
+   "ipa": [
+    "/ˈleɪdi/"
+   ],
+   "star": false,
+   "page": 67,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "女士，女子"
+    }
+   ],
+   "start": 129.74,
+   "end": 130.64,
+   "natural": 1,
+   "end2": 130.79
+  },
+  {
+   "unit": 10,
+   "section": "Developing the Topic",
+   "word": "better",
+   "ipa": [
+    "/ˈbetə(r)/"
+   ],
+   "star": false,
+   "page": 67,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "（good 的比较级）较好的；更好的"
+    }
+   ],
+   "start": 132.56,
+   "end": 133.3,
+   "natural": 1,
+   "end2": 133.45
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "housing",
+   "ipa": [
+    "/ˈhaʊzɪŋ/"
+   ],
+   "star": false,
+   "page": 69,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "（统称）住房，住宅"
+    }
+   ],
+   "start": 134.28,
+   "end": 135.34,
+   "natural": 2,
+   "end2": 139.36
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "transportation",
+   "ipa": [
+    "/ˌtrænspɔːˈteɪʃn/",
+    "/ˌtrænspərˈteɪʃn/"
+   ],
+   "star": false,
+   "page": 69,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "公共交通运输系统"
+    }
+   ],
+   "start": 141.26,
+   "end": 142.7,
+   "natural": 1,
+   "end2": 142.85
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "nearby",
+   "ipa": [
+    "/ˌnɪəˈbaɪ/",
+    "/ˌnɪrˈbaɪ/"
+   ],
+   "star": false,
+   "page": 69,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "在附近"
+    },
+    {
+     "pos": "adj.",
+     "meaning": "附近的"
+    }
+   ],
+   "start": 144.62,
+   "end": 145.56,
+   "natural": 1,
+   "end2": 145.71
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "public",
+   "ipa": [
+    "/ˈpʌblɪk/"
+   ],
+   "star": false,
+   "page": 69,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "公众的，大众的；公共的，公立的"
+    },
+    {
+     "pos": "n.",
+     "meaning": "民众；百姓（the public）"
+    }
+   ],
+   "start": 147.48,
+   "end": 148.14,
+   "natural": 1,
+   "end2": 148.29
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "space",
+   "ipa": [
+    "/speɪs/"
+   ],
+   "star": true,
+   "page": 69,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "大片空地；太空；空隙；空间"
+    }
+   ],
+   "start": 150.34,
+   "end": 151.34,
+   "natural": 1,
+   "end2": 151.49
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "item",
+   "ipa": [
+    "/ˈaɪtəm/"
+   ],
+   "star": false,
+   "page": 69,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "项目；物件"
+    }
+   ],
+   "start": 153.3,
+   "end": 154.16,
+   "natural": 1,
+   "end2": 154.31
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "farmer",
+   "ipa": [
+    "/ˈfɑːmə(r)/",
+    "/ˈfɑːrmər/"
+   ],
+   "star": true,
+   "page": 71,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "农场主；农人"
+    }
+   ],
+   "start": 156.2,
+   "end": 156.94,
+   "natural": 1,
+   "end2": 157.09
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "farm",
+   "ipa": [
+    "/fɑːm/",
+    "/fɑːrm/"
+   ],
+   "star": true,
+   "page": 71,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "农场"
+    },
+    {
+     "pos": "v.",
+     "meaning": "务农，饲养"
+    }
+   ],
+   "start": 159.02,
+   "end": 159.74,
+   "natural": 1,
+   "end2": 159.89
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "drive",
+   "ipa": [
+    "/draɪv/"
+   ],
+   "star": false,
+   "page": 71,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "驾车送（人）；驾驶，开车；迫使；驱使"
+    }
+   ],
+   "start": 161.66,
+   "end": 162.46,
+   "natural": 1,
+   "end2": 162.61
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "goods",
+   "ipa": [
+    "/gʊdz/"
+   ],
+   "star": false,
+   "page": 71,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "商品，货品；运载的货物"
+    }
+   ],
+   "start": 164.48,
+   "end": 165.14,
+   "natural": 1,
+   "end2": 165.29
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "business",
+   "ipa": [
+    "/ˈbɪznəs/"
+   ],
+   "star": false,
+   "page": 71,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "商业；生意"
+    }
+   ],
+   "start": 167.08,
+   "end": 167.9,
+   "natural": 1,
+   "end2": 168.05
+  },
+  {
+   "unit": 10,
+   "section": "Wrapping Up the Topic",
+   "word": "early",
+   "ipa": [
+    "/ˈɜːli/",
+    "/ˈɜːrli/"
+   ],
+   "star": true,
+   "page": 71,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "在早期；提前"
+    },
+    {
+     "pos": "adj.",
+     "meaning": "早期的；早到的"
+    }
+   ],
+   "start": 169.54,
+   "end": 170.28,
+   "natural": 1,
+   "end2": 170.43
+  },
+  {
+   "unit": 11,
+   "section": "Preparing for the Topic",
+   "word": "rule",
+   "ipa": [
+    "/ruːl/"
+   ],
+   "star": false,
+   "page": 73,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "规则；规章；条例"
+    }
+   ],
+   "start": 6.58,
+   "end": 7.36,
+   "natural": 1,
+   "end2": 7.51
+  },
+  {
+   "unit": 11,
+   "section": "Preparing for the Topic",
+   "word": "traffic",
+   "ipa": [
+    "/ˈtræfɪk/"
+   ],
+   "star": false,
+   "page": 74,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "交通"
+    }
+   ],
+   "start": 9.28,
+   "end": 10.04,
+   "natural": 1,
+   "end2": 10.19
+  },
+  {
+   "unit": 11,
+   "section": "Preparing for the Topic",
+   "word": "respect",
+   "ipa": [
+    "/rɪˈspekt/"
+   ],
+   "star": false,
+   "page": 74,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v. / n.",
+     "meaning": "尊敬；尊重"
+    }
+   ],
+   "start": 12.2,
+   "end": 12.9,
+   "natural": 1,
+   "end2": 13.05
+  },
+  {
+   "unit": 11,
+   "section": "Preparing for the Topic",
+   "word": "forget",
+   "ipa": [
+    "/fəˈget/",
+    "/fərˈget/"
+   ],
+   "star": false,
+   "page": 76,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "忘记做；忘记"
+    }
+   ],
+   "start": 14.88,
+   "end": 15.74,
+   "natural": 1,
+   "end2": 15.89
+  },
+  {
+   "unit": 11,
+   "section": "Preparing for the Topic",
+   "word": "board",
+   "ipa": [
+    "/bɔːd/",
+    "/bɔːrd/"
+   ],
+   "star": false,
+   "page": 76,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "板；木板"
+    }
+   ],
+   "start": 17.68,
+   "end": 18.44,
+   "natural": 1,
+   "end2": 18.59
+  },
+  {
+   "unit": 11,
+   "section": "Preparing for the Topic",
+   "word": "polite",
+   "ipa": [
+    "/pəˈlaɪt/"
+   ],
+   "star": false,
+   "page": 76,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "有礼貌的"
+    }
+   ],
+   "start": 20.36,
+   "end": 21.26,
+   "natural": 1,
+   "end2": 21.41
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "cause",
+   "ipa": [
+    "/kɔːz/"
+   ],
+   "star": false,
+   "page": 78,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "原因；起因"
+    },
+    {
+     "pos": "v.",
+     "meaning": "造成；引起；导致"
+    }
+   ],
+   "start": 26.44,
+   "end": 27.3,
+   "natural": 1,
+   "end2": 27.45
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "effect",
+   "ipa": [
+    "/ɪˈfekt/"
+   ],
+   "star": false,
+   "page": 78,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "结果；影响"
+    }
+   ],
+   "start": 29.44,
+   "end": 29.72,
+   "natural": 1,
+   "end2": 29.87
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "wall",
+   "ipa": [
+    "/wɔːl/"
+   ],
+   "star": true,
+   "page": 78,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "墙，墙壁；城墙"
+    }
+   ],
+   "start": 31.76,
+   "end": 32.54,
+   "natural": 1,
+   "end2": 32.69
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "hurt",
+   "ipa": [
+    "/hɜːt/",
+    "/hɜːrt/"
+   ],
+   "star": true,
+   "page": 78,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "（使）疼痛，受伤"
+    }
+   ],
+   "start": 34.46,
+   "end": 35.16,
+   "natural": 1,
+   "end2": 35.31
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "himself",
+   "ipa": [
+    "/hɪmˈself/"
+   ],
+   "star": false,
+   "page": 78,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "他自己"
+    }
+   ],
+   "start": 37.12,
+   "end": 38.16,
+   "natural": 1,
+   "end2": 38.31
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "housework",
+   "ipa": [
+    "/ˈhaʊswɜːk/",
+    "/ˈhaʊswɜːrk/"
+   ],
+   "star": false,
+   "page": 79,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "家务劳动；家务事"
+    }
+   ],
+   "start": 39.86,
+   "end": 40.72,
+   "natural": 1,
+   "end2": 40.87
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "alone",
+   "ipa": [
+    "/əˈləʊn/"
+   ],
+   "star": false,
+   "page": 79,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv. / adj.",
+     "meaning": "独自"
+    }
+   ],
+   "start": 42.86,
+   "end": 43.72,
+   "natural": 1,
+   "end2": 43.87
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "peephole",
+   "ipa": [
+    "/ˈpiːphəul/"
+   ],
+   "star": false,
+   "page": 79,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "（墙或门上等的）窥视孔"
+    }
+   ],
+   "start": 45.62,
+   "end": 46.48,
+   "natural": 1,
+   "end2": 46.63
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "stranger",
+   "ipa": [
+    "/ˈstreɪndʒə(r)/"
+   ],
+   "star": false,
+   "page": 79,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "陌生人"
+    }
+   ],
+   "start": 48.16,
+   "end": 49.16,
+   "natural": 1,
+   "end2": 49.31
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "delivery",
+   "ipa": [
+    "/dɪˈlɪvəri/"
+   ],
+   "star": false,
+   "page": 79,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "递送；传送；交付"
+    }
+   ],
+   "start": 51.08,
+   "end": 52.02,
+   "natural": 1,
+   "end2": 52.17
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "advantage",
+   "ipa": [
+    "/ədˈvɑːntɪdʒ/",
+    "/ədˈvæntɪdʒ/"
+   ],
+   "star": false,
+   "page": 80,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "优点"
+    }
+   ],
+   "start": 53.78,
+   "end": 55.02,
+   "natural": 1,
+   "end2": 55.17
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "cross",
+   "ipa": [
+    "/krɒs/",
+    "/krɔːs/"
+   ],
+   "star": false,
+   "page": 80,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "穿越；横过"
+    }
+   ],
+   "start": 55.94,
+   "end": 56.78,
+   "natural": 1,
+   "end2": 56.93
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "guard",
+   "ipa": [
+    "/gɑːd/",
+    "/gɑːrd/"
+   ],
+   "star": false,
+   "page": 80,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "警卫，看守"
+    }
+   ],
+   "start": 58.74,
+   "end": 59.38,
+   "natural": 1,
+   "end2": 59.53
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "accident",
+   "ipa": [
+    "/ˈæksɪdənt/"
+   ],
+   "star": false,
+   "page": 80,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "（交通）事故；意外"
+    }
+   ],
+   "start": 61.4,
+   "end": 62.46,
+   "natural": 1,
+   "end2": 62.61
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "noise",
+   "ipa": [
+    "/nɔɪz/"
+   ],
+   "star": false,
+   "page": 80,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "噪声"
+    }
+   ],
+   "start": 64.42,
+   "end": 65.28,
+   "natural": 1,
+   "end2": 65.43
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "environment",
+   "ipa": [
+    "/ɪnˈvaɪrənmənt/"
+   ],
+   "star": false,
+   "page": 80,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "自然环境；生态环境"
+    }
+   ],
+   "start": 67.22,
+   "end": 68.46,
+   "natural": 1,
+   "end2": 68.61
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "fair",
+   "ipa": [
+    "/feə(r)/",
+    "/fer/"
+   ],
+   "star": false,
+   "page": 80,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "公正的；公道的"
+    }
+   ],
+   "start": 70.56,
+   "end": 71.22,
+   "natural": 1,
+   "end2": 71.37
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "court",
+   "ipa": [
+    "/kɔːt/",
+    "/kɔːrt/"
+   ],
+   "star": false,
+   "page": 81,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "球场；法院"
+    }
+   ],
+   "start": 73.1,
+   "end": 73.82,
+   "natural": 1,
+   "end2": 73.97
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "dear",
+   "ipa": [
+    "/dɪə(r)/",
+    "/dɪr/"
+   ],
+   "star": true,
+   "page": 81,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "亲爱的"
+    }
+   ],
+   "start": 75.74,
+   "end": 76.38,
+   "natural": 1,
+   "end2": 76.53
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "since",
+   "ipa": [
+    "/sɪns/"
+   ],
+   "star": false,
+   "page": 81,
+   "note": "",
+   "defs": [
+    {
+     "pos": "conj.",
+     "meaning": "因为；既然"
+    }
+   ],
+   "start": 78.36,
+   "end": 79.22,
+   "natural": 1,
+   "end2": 79.37
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "fight",
+   "ipa": [
+    "/faɪt/"
+   ],
+   "star": false,
+   "page": 81,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "打架；打仗；努力争取；为……斗争"
+    },
+    {
+     "pos": "n.",
+     "meaning": "打架；比赛"
+    }
+   ],
+   "start": 81.34,
+   "end": 82.04,
+   "natural": 1,
+   "end2": 82.19
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "mind",
+   "ipa": [
+    "/maɪnd/"
+   ],
+   "star": false,
+   "page": 81,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "头脑；大脑；心思"
+    },
+    {
+     "pos": "v.",
+     "meaning": "介意"
+    }
+   ],
+   "start": 83.96,
+   "end": 84.8,
+   "natural": 1,
+   "end2": 84.95
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "herself",
+   "ipa": [
+    "/hɜːˈself/",
+    "/hɜːrˈself/"
+   ],
+   "star": false,
+   "page": 82,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "她自己"
+    }
+   ],
+   "start": 86.76,
+   "end": 87.52,
+   "natural": 1,
+   "end2": 87.67
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "French",
+   "ipa": [
+    "/frentʃ/"
+   ],
+   "star": true,
+   "page": 82,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "法语；法国人"
+    },
+    {
+     "pos": "adj.",
+     "meaning": "法国的；法国人的；法语的"
+    }
+   ],
+   "start": 89.76,
+   "end": 90.52,
+   "natural": 1,
+   "end2": 90.67
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "itself",
+   "ipa": [
+    "/ɪtˈself/"
+   ],
+   "star": false,
+   "page": 82,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "它自己（指施动并受其影响的动物或事物）"
+    }
+   ],
+   "start": 92.46,
+   "end": 93.26,
+   "natural": 1,
+   "end2": 93.41
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "ourselves",
+   "ipa": [
+    "/ˌaʊəˈsəlvz/",
+    "/ˌaʊərˈselvz/"
+   ],
+   "star": false,
+   "page": 82,
+   "note": "",
+   "defs": [
+    {
+     "pos": "pron.",
+     "meaning": "我们自己"
+    }
+   ],
+   "start": 95.38,
+   "end": 96.46,
+   "natural": 1,
+   "end2": 96.61
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "break",
+   "ipa": [
+    "/breɪk/"
+   ],
+   "star": false,
+   "page": 82,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "违犯，背弃；（使）破；弄坏；弄破；稍停"
+    },
+    {
+     "pos": "n.",
+     "meaning": "休息"
+    }
+   ],
+   "start": 98.42,
+   "end": 98.84,
+   "natural": 1,
+   "end2": 98.99
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "head",
+   "ipa": [
+    "/hed/"
+   ],
+   "star": true,
+   "page": 83,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "头；负责人"
+    },
+    {
+     "pos": "v.",
+     "meaning": "前往"
+    }
+   ],
+   "start": 101.0,
+   "end": 101.52,
+   "natural": 1,
+   "end2": 101.67
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "slowly",
+   "ipa": [
+    "/ˈsləʊli/"
+   ],
+   "star": false,
+   "page": 83,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "慢速地；缓慢地"
+    }
+   ],
+   "start": 103.52,
+   "end": 104.58,
+   "natural": 1,
+   "end2": 104.73
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "speak",
+   "ipa": [
+    "/spiːk/"
+   ],
+   "star": true,
+   "page": 83,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "说话；谈话"
+    }
+   ],
+   "start": 106.54,
+   "end": 107.16,
+   "natural": 1,
+   "end2": 107.31
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "loudly",
+   "ipa": [
+    "/ˈlaʊdli/"
+   ],
+   "star": false,
+   "page": 83,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "吵闹地；嘈杂地"
+    }
+   ],
+   "start": 109.32,
+   "end": 110.28,
+   "natural": 1,
+   "end2": 110.43
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "law",
+   "ipa": [
+    "/lɔː/"
+   ],
+   "star": false,
+   "page": 83,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "法律；法规"
+    }
+   ],
+   "start": 112.2,
+   "end": 112.96,
+   "natural": 1,
+   "end2": 113.11
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "advice",
+   "ipa": [
+    "/ədˈvaɪs/"
+   ],
+   "star": false,
+   "page": 83,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "劝告；建议"
+    }
+   ],
+   "start": 114.98,
+   "end": 115.9,
+   "natural": 1,
+   "end2": 116.05
+  },
+  {
+   "unit": 11,
+   "section": "Exploring the Topic",
+   "word": "attention",
+   "ipa": [
+    "/əˈtenʃn/"
+   ],
+   "star": false,
+   "page": 83,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "注意；专心"
+    }
+   ],
+   "start": 117.98,
+   "end": 118.82,
+   "natural": 1,
+   "end2": 118.97
+  },
+  {
+   "unit": 11,
+   "section": "Developing the Topic",
+   "word": "swimming pool",
+   "ipa": [],
+   "star": false,
+   "page": 84,
+   "note": "课本未注音标",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "游泳池；游泳馆"
+    }
+   ],
+   "start": 124.6,
+   "end": 125.82,
+   "natural": 1,
+   "end2": 125.97
+  },
+  {
+   "unit": 11,
+   "section": "Developing the Topic",
+   "word": "pool",
+   "ipa": [
+    "/puːl/"
+   ],
+   "star": false,
+   "page": 84,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "室内 ／ 室外游泳池；水塘，池塘"
+    }
+   ],
+   "start": 127.24,
+   "end": 127.98,
+   "natural": 1,
+   "end2": 128.13
+  },
+  {
+   "unit": 11,
+   "section": "Developing the Topic",
+   "word": "mess",
+   "ipa": [
+    "/mes/"
+   ],
+   "star": false,
+   "page": 85,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "混乱；杂乱"
+    }
+   ],
+   "start": 129.52,
+   "end": 130.28,
+   "natural": 1,
+   "end2": 130.43
+  },
+  {
+   "unit": 11,
+   "section": "Developing the Topic",
+   "word": "angry",
+   "ipa": [
+    "/ˈæŋgri/"
+   ],
+   "star": true,
+   "page": 85,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "愤怒的；生气的"
+    }
+   ],
+   "start": 131.7,
+   "end": 132.56,
+   "natural": 1,
+   "end2": 132.71
+  },
+  {
+   "unit": 11,
+   "section": "Developing the Topic",
+   "word": "loud",
+   "ipa": [
+    "/laʊd/"
+   ],
+   "star": false,
+   "page": 85,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "大声的；喧闹的"
+    }
+   ],
+   "start": 133.54,
+   "end": 134.34,
+   "natural": 1,
+   "end2": 134.49
+  },
+  {
+   "unit": 11,
+   "section": "Developing the Topic",
+   "word": "promise",
+   "ipa": [
+    "/ˈprɒmɪs/",
+    "/ˈprɑːmɪs/"
+   ],
+   "star": false,
+   "page": 85,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "承诺"
+    },
+    {
+     "pos": "n.",
+     "meaning": "诺言"
+    }
+   ],
+   "start": 136.92,
+   "end": 137.88,
+   "natural": 1,
+   "end2": 138.03
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "mean",
+   "ipa": [
+    "/miːn/"
+   ],
+   "star": false,
+   "page": 87,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "表示……的意思"
+    },
+    {
+     "pos": "adj.",
+     "meaning": "吝啬的；小气的"
+    }
+   ],
+   "start": 139.66,
+   "end": 140.6,
+   "natural": 2,
+   "end2": 144.34
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "behavior",
+   "ipa": [
+    "/bɪˈheɪvjə(r)/"
+   ],
+   "star": false,
+   "page": 87,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "行为；举止；态度"
+    }
+   ],
+   "start": 146.26,
+   "end": 147.24,
+   "natural": 1,
+   "end2": 147.39
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "warning",
+   "ipa": [
+    "/ˈwɔːnɪŋ/",
+    "/ˈwɔːrnɪŋ/"
+   ],
+   "star": false,
+   "page": 87,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "（就可能发生的意外等提出的）警告，警示；先兆"
+    }
+   ],
+   "start": 149.14,
+   "end": 150.12,
+   "natural": 1,
+   "end2": 150.27
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "subway",
+   "ipa": [
+    "/ˈsʌbweɪ/"
+   ],
+   "star": false,
+   "page": 88,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "地铁"
+    }
+   ],
+   "start": 151.58,
+   "end": 152.58,
+   "natural": 1,
+   "end2": 152.73
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "dollar",
+   "ipa": [
+    "/ˈdɒlə(r)/",
+    "/ˈdɑːlər/"
+   ],
+   "star": false,
+   "page": 88,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "元（美国、加拿大、澳大利亚等国的货币单位）"
+    }
+   ],
+   "start": 154.1,
+   "end": 154.88,
+   "natural": 1,
+   "end2": 155.03
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "helmet",
+   "ipa": [
+    "/ˈhelmɪt/"
+   ],
+   "star": false,
+   "page": 88,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "头盔"
+    }
+   ],
+   "start": 156.04,
+   "end": 156.9,
+   "natural": 1,
+   "end2": 157.05
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "rider",
+   "ipa": [
+    "/ˈraɪdə(r)/"
+   ],
+   "star": false,
+   "page": 88,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "骑手；骑马（或自行车、摩托车）的人"
+    }
+   ],
+   "start": 158.84,
+   "end": 159.74,
+   "natural": 1,
+   "end2": 159.89
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "meeting",
+   "ipa": [
+    "/ˈmiːtɪŋ/"
+   ],
+   "star": false,
+   "page": 88,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "会议；集会"
+    }
+   ],
+   "start": 161.64,
+   "end": 162.54,
+   "natural": 1,
+   "end2": 162.69
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "manner",
+   "ipa": [
+    "/ˈmænə(r)/"
+   ],
+   "star": false,
+   "page": 89,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "礼仪；礼貌（复数）"
+    }
+   ],
+   "start": 164.44,
+   "end": 165.26,
+   "natural": 1,
+   "end2": 165.41
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "seat",
+   "ipa": [
+    "/siːt/"
+   ],
+   "star": false,
+   "page": 89,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "座位"
+    }
+   ],
+   "start": 167.18,
+   "end": 167.94,
+   "natural": 1,
+   "end2": 168.09
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "person",
+   "ipa": [
+    "/ˈpɜːsn/",
+    "/ˈpɜːrsn/"
+   ],
+   "star": false,
+   "page": 89,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "人；个人"
+    }
+   ],
+   "start": 169.88,
+   "end": 170.74,
+   "natural": 1,
+   "end2": 170.89
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "wrong",
+   "ipa": [
+    "/rɒŋ/",
+    "/rɔːŋ/"
+   ],
+   "star": true,
+   "page": 89,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "错误的；有毛病"
+    }
+   ],
+   "start": 172.82,
+   "end": 173.66,
+   "natural": 1,
+   "end2": 173.81
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "plate",
+   "ipa": [
+    "/pleɪt/"
+   ],
+   "star": false,
+   "page": 89,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "盘子；碟子"
+    }
+   ],
+   "start": 175.28,
+   "end": 175.92,
+   "natural": 1,
+   "end2": 176.07
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "chopstick",
+   "ipa": [
+    "/ˈtʃɒpstɪk/",
+    "/ˈtʃɑːpstɪk/"
+   ],
+   "star": false,
+   "page": 89,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "筷子"
+    }
+   ],
+   "start": 177.86,
+   "end": 178.64,
+   "natural": 1,
+   "end2": 178.79
+  },
+  {
+   "unit": 11,
+   "section": "Wrapping Up the Topic",
+   "word": "point",
+   "ipa": [
+    "/pɔɪnt/"
+   ],
+   "star": false,
+   "page": 89,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "指，指向"
+    },
+    {
+     "pos": "n.",
+     "meaning": "论点；重点；点"
+    }
+   ],
+   "start": 180.72,
+   "end": 181.48,
+   "natural": 1,
+   "end2": 181.63
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "drama",
+   "ipa": [
+    "/ˈdrɑːmə/"
+   ],
+   "star": false,
+   "page": 92,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "戏；剧"
+    }
+   ],
+   "start": 6.68,
+   "end": 7.52,
+   "natural": 1,
+   "end2": 7.67
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "newspaper",
+   "ipa": [
+    "/ˈnjuːzpeɪpə(r)/",
+    "/ˈnuːzpeɪpər/"
+   ],
+   "star": false,
+   "page": 92,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "报纸"
+    }
+   ],
+   "start": 9.42,
+   "end": 10.52,
+   "natural": 1,
+   "end2": 10.67
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "cheer",
+   "ipa": [
+    "/tʃɪə(r)/",
+    "/tʃɪr/"
+   ],
+   "star": false,
+   "page": 92,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "欢呼，加油；鼓励"
+    }
+   ],
+   "start": 12.42,
+   "end": 13.18,
+   "natural": 1,
+   "end2": 13.33
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "shoot",
+   "ipa": [
+    "/ʃuːt/"
+   ],
+   "star": false,
+   "page": 92,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "射门，投篮；射击，发射"
+    }
+   ],
+   "start": 15.1,
+   "end": 15.88,
+   "natural": 1,
+   "end2": 16.03
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "practice",
+   "ipa": [
+    "/ˈpræktɪs/"
+   ],
+   "star": false,
+   "page": 92,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "练习；训练"
+    }
+   ],
+   "start": 17.82,
+   "end": 18.84,
+   "natural": 1,
+   "end2": 18.99
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "hole",
+   "ipa": [
+    "/həʊl/"
+   ],
+   "star": false,
+   "page": 92,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "洞；孔；坑"
+    }
+   ],
+   "start": 19.94,
+   "end": 20.66,
+   "natural": 1,
+   "end2": 20.81
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "kick",
+   "ipa": [
+    "/kɪk/"
+   ],
+   "star": false,
+   "page": 94,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "踢；射门得分"
+    },
+    {
+     "pos": "n.",
+     "meaning": "踢"
+    }
+   ],
+   "start": 22.52,
+   "end": 22.92,
+   "natural": 1,
+   "end2": 23.07
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "fail",
+   "ipa": [
+    "/feɪl/"
+   ],
+   "star": false,
+   "page": 94,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "失败，未能（做到）；不及格"
+    }
+   ],
+   "start": 25.32,
+   "end": 26.0,
+   "natural": 1,
+   "end2": 26.15
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "true",
+   "ipa": [
+    "/truː/"
+   ],
+   "star": false,
+   "page": 94,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "确实的；真正的"
+    }
+   ],
+   "start": 27.9,
+   "end": 28.68,
+   "natural": 1,
+   "end2": 28.83
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "skill",
+   "ipa": [
+    "/skɪl/"
+   ],
+   "star": false,
+   "page": 94,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "技巧；技能"
+    }
+   ],
+   "start": 30.62,
+   "end": 31.56,
+   "natural": 1,
+   "end2": 31.71
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "teamwork",
+   "ipa": [
+    "/ˈtiːmwɜːk/",
+    "/ˈtiːmwɜːrk/"
+   ],
+   "star": false,
+   "page": 94,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "团队合作"
+    }
+   ],
+   "start": 33.46,
+   "end": 34.22,
+   "natural": 1,
+   "end2": 34.37
+  },
+  {
+   "unit": 12,
+   "section": "Preparing for the Topic",
+   "word": "player",
+   "ipa": [
+    "/ˈpleɪə(r)/"
+   ],
+   "star": false,
+   "page": 94,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "运动员；游戏者；参赛选手"
+    }
+   ],
+   "start": 36.52,
+   "end": 37.26,
+   "natural": 1,
+   "end2": 37.41
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "taxi",
+   "ipa": [
+    "/ˈtæksi/"
+   ],
+   "star": true,
+   "page": 96,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "出租汽车"
+    }
+   ],
+   "start": 43.74,
+   "end": 44.66,
+   "natural": 1,
+   "end2": 44.81
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "paper-cut",
+   "ipa": [],
+   "star": true,
+   "page": 96,
+   "note": "课本未注音标",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "剪纸艺术"
+    }
+   ],
+   "start": 46.28,
+   "end": 47.4,
+   "natural": 1,
+   "end2": 47.55
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "divide",
+   "ipa": [
+    "/dɪˈvaɪd/"
+   ],
+   "star": false,
+   "page": 96,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "（使）分开，分散，分割，分成"
+    }
+   ],
+   "start": 48.46,
+   "end": 49.36,
+   "natural": 1,
+   "end2": 49.51
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "become",
+   "ipa": [
+    "/bɪˈkʌm/"
+   ],
+   "star": false,
+   "page": 96,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "开始变得；成为"
+    }
+   ],
+   "start": 51.42,
+   "end": 52.16,
+   "natural": 1,
+   "end2": 52.31
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "teammate",
+   "ipa": [
+    "/ˈtiːmmeɪt/"
+   ],
+   "star": false,
+   "page": 97,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "队友"
+    }
+   ],
+   "start": 54.04,
+   "end": 55.0,
+   "natural": 1,
+   "end2": 55.15
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "heart",
+   "ipa": [
+    "/hɑːt/",
+    "/hɑːrt/"
+   ],
+   "star": false,
+   "page": 97,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "心；心脏"
+    }
+   ],
+   "start": 56.96,
+   "end": 57.72,
+   "natural": 1,
+   "end2": 57.87
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "close",
+   "ipa": [
+    "/kləʊs/"
+   ],
+   "star": true,
+   "page": 97,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "亲密的；密切的 ／kləʊz ／"
+    },
+    {
+     "pos": "v.",
+     "meaning": "关；关闭"
+    }
+   ],
+   "start": 59.64,
+   "end": 60.44,
+   "natural": 2,
+   "end2": 62.74
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "improve",
+   "ipa": [
+    "/ɪmˈpruːv/"
+   ],
+   "star": false,
+   "page": 97,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "改进"
+    }
+   ],
+   "start": 64.46,
+   "end": 65.4,
+   "natural": 1,
+   "end2": 65.55
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "hero",
+   "ipa": [
+    "/ˈhɪərəʊ/",
+    "/ˈhɪrəʊ/"
+   ],
+   "star": false,
+   "page": 98,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "英雄；（故事、小说、电影等的）男主人公，男主角"
+    }
+   ],
+   "start": 67.18,
+   "end": 68.02,
+   "natural": 1,
+   "end2": 68.17
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "engineer",
+   "ipa": [
+    "/ˌendʒɪˈnɪə(r)/",
+    "/ˌendʒɪˈnɪr/"
+   ],
+   "star": false,
+   "page": 98,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "工程师；设计师"
+    }
+   ],
+   "start": 69.94,
+   "end": 70.88,
+   "natural": 1,
+   "end2": 71.03
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "company",
+   "ipa": [
+    "/ˈkʌmpəni/"
+   ],
+   "star": false,
+   "page": 98,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "公司"
+    }
+   ],
+   "start": 72.78,
+   "end": 73.7,
+   "natural": 1,
+   "end2": 73.85
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "villager",
+   "ipa": [
+    "/ˈvɪlɪdʒə(r)/"
+   ],
+   "star": false,
+   "page": 98,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "村民；乡村居民"
+    }
+   ],
+   "start": 75.58,
+   "end": 76.64,
+   "natural": 1,
+   "end2": 76.79
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "tasty",
+   "ipa": [
+    "/ˈteɪsti/"
+   ],
+   "star": false,
+   "page": 98,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "美味的；可口的"
+    }
+   ],
+   "start": 78.56,
+   "end": 79.46,
+   "natural": 1,
+   "end2": 79.61
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "means",
+   "ipa": [
+    "/miːnz/"
+   ],
+   "star": false,
+   "page": 98,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "方式；方法；途径"
+    }
+   ],
+   "start": 80.52,
+   "end": 81.56,
+   "natural": 1,
+   "end2": 81.71
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "loss",
+   "ipa": [
+    "/lɒs/",
+    "/lɔːs/"
+   ],
+   "star": false,
+   "page": 98,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "丧失；损失"
+    }
+   ],
+   "start": 83.3,
+   "end": 84.16,
+   "natural": 1,
+   "end2": 84.31
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "taste",
+   "ipa": [
+    "/teɪst/"
+   ],
+   "star": false,
+   "page": 98,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "味道；鉴赏力"
+    },
+    {
+     "pos": "v.",
+     "meaning": "有……味道；尝，品；吃，喝"
+    }
+   ],
+   "start": 86.08,
+   "end": 86.8,
+   "natural": 1,
+   "end2": 86.95
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "difficulty",
+   "ipa": [
+    "/ˈdɪfɪkəlti/"
+   ],
+   "star": false,
+   "page": 99,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "困难；困境"
+    }
+   ],
+   "start": 88.9,
+   "end": 89.14,
+   "natural": 2,
+   "end2": 89.98
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "voice",
+   "ipa": [
+    "/vɔɪs/"
+   ],
+   "star": false,
+   "page": 100,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "说话声；嗓音"
+    }
+   ],
+   "start": 91.62,
+   "end": 92.46,
+   "natural": 1,
+   "end2": 92.61
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "proudly",
+   "ipa": [
+    "/ˈpraʊdli/"
+   ],
+   "star": false,
+   "page": 100,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adv.",
+     "meaning": "自豪地；骄傲地"
+    }
+   ],
+   "start": 94.36,
+   "end": 95.4,
+   "natural": 1,
+   "end2": 95.55
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "painting",
+   "ipa": [
+    "/ˈpeɪntɪŋ/"
+   ],
+   "star": false,
+   "page": 100,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "油画；画作"
+    }
+   ],
+   "start": 97.28,
+   "end": 98.22,
+   "natural": 1,
+   "end2": 98.37
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "discuss",
+   "ipa": [
+    "/dɪˈskʌs/"
+   ],
+   "star": false,
+   "page": 100,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "讨论；谈论"
+    }
+   ],
+   "start": 100.1,
+   "end": 101.08,
+   "natural": 1,
+   "end2": 101.23
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "writing",
+   "ipa": [
+    "/ˈraɪtɪŋ/"
+   ],
+   "star": false,
+   "page": 100,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "书写；写作；笔迹"
+    }
+   ],
+   "start": 102.72,
+   "end": 103.7,
+   "natural": 1,
+   "end2": 103.85
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "sound",
+   "ipa": [
+    "/saʊnd/"
+   ],
+   "star": false,
+   "page": 101,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "听起来好像"
+    },
+    {
+     "pos": "n.",
+     "meaning": "声音"
+    },
+    {
+     "pos": "adj.",
+     "meaning": "未受伤的；无损的"
+    }
+   ],
+   "start": 104.7,
+   "end": 105.54,
+   "natural": 1,
+   "end2": 105.69
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "soccer",
+   "ipa": [
+    "/ˈsɒkə(r)/",
+    "/ˈsɑːkər/"
+   ],
+   "star": false,
+   "page": 101,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "足球，足球运动"
+    }
+   ],
+   "start": 107.46,
+   "end": 108.38,
+   "natural": 1,
+   "end2": 108.53
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "channel",
+   "ipa": [
+    "/ˈtʃænl/"
+   ],
+   "star": false,
+   "page": 101,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "水道；航道"
+    }
+   ],
+   "start": 110.28,
+   "end": 111.14,
+   "natural": 1,
+   "end2": 111.29
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "tunnel",
+   "ipa": [
+    "/ˈtʌnl/"
+   ],
+   "star": false,
+   "page": 101,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "地下通道；隧道"
+    }
+   ],
+   "start": 113.04,
+   "end": 113.82,
+   "natural": 1,
+   "end2": 113.97
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "difficult",
+   "ipa": [
+    "/ˈdɪfɪkəlt/"
+   ],
+   "star": true,
+   "page": 101,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "困难的"
+    }
+   ],
+   "start": 115.72,
+   "end": 116.46,
+   "natural": 1,
+   "end2": 116.61
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "project",
+   "ipa": [
+    "/ˈprɒdʒekt/",
+    "/ˈprɑːdʒekt/"
+   ],
+   "star": false,
+   "page": 101,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "项目；方案；专题研究"
+    }
+   ],
+   "start": 118.62,
+   "end": 119.66,
+   "natural": 1,
+   "end2": 119.81
+  },
+  {
+   "unit": 12,
+   "section": "Exploring the Topic",
+   "word": "British",
+   "ipa": [
+    "/ˈbrɪtɪʃ/"
+   ],
+   "star": true,
+   "page": 101,
+   "note": "",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "英国的；英国人的"
+    }
+   ],
+   "start": 121.56,
+   "end": 122.4,
+   "natural": 1,
+   "end2": 122.55
+  },
+  {
+   "unit": 12,
+   "section": "Developing the Topic",
+   "word": "dream",
+   "ipa": [
+    "/driːm/"
+   ],
+   "star": false,
+   "page": 102,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "梦想；梦"
+    },
+    {
+     "pos": "v.",
+     "meaning": "做梦"
+    }
+   ],
+   "start": 127.82,
+   "end": 128.66,
+   "natural": 1,
+   "end2": 128.81
+  },
+  {
+   "unit": 12,
+   "section": "Developing the Topic",
+   "word": "support",
+   "ipa": [
+    "/səˈpɔːt/",
+    "/səˈpɔːrt/"
+   ],
+   "star": false,
+   "page": 102,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n. / v.",
+     "meaning": "支持"
+    }
+   ],
+   "start": 130.24,
+   "end": 131.24,
+   "natural": 1,
+   "end2": 131.39
+  },
+  {
+   "unit": 12,
+   "section": "Developing the Topic",
+   "word": "chalk",
+   "ipa": [
+    "/tʃɔːk/"
+   ],
+   "star": false,
+   "page": 103,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "粉笔"
+    }
+   ],
+   "start": 132.94,
+   "end": 133.48,
+   "natural": 1,
+   "end2": 133.63
+  },
+  {
+   "unit": 12,
+   "section": "Developing the Topic",
+   "word": "copy",
+   "ipa": [
+    "/ˈkɒpi/",
+    "/ˈkɑːpi/"
+   ],
+   "star": false,
+   "page": 103,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "复制；复印"
+    },
+    {
+     "pos": "n.",
+     "meaning": "复印件，副本"
+    }
+   ],
+   "start": 135.64,
+   "end": 136.46,
+   "natural": 1,
+   "end2": 136.61
+  },
+  {
+   "unit": 12,
+   "section": "Developing the Topic",
+   "word": "task",
+   "ipa": [
+    "/tɑːsk/",
+    "/tæsk/"
+   ],
+   "star": false,
+   "page": 103,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "任务，工作；活动"
+    }
+   ],
+   "start": 138.82,
+   "end": 139.54,
+   "natural": 1,
+   "end2": 139.69
+  },
+  {
+   "unit": 12,
+   "section": "Wrapping Up the Topic",
+   "word": "goal",
+   "ipa": [
+    "/gəʊl/"
+   ],
+   "star": false,
+   "page": 105,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "目标，目的；球门"
+    }
+   ],
+   "start": 144.78,
+   "end": 145.54,
+   "natural": 1,
+   "end2": 145.69
+  },
+  {
+   "unit": 12,
+   "section": "Wrapping Up the Topic",
+   "word": "face",
+   "ipa": [
+    "/feɪs/"
+   ],
+   "star": true,
+   "page": 105,
+   "note": "",
+   "defs": [
+    {
+     "pos": "v.",
+     "meaning": "面临，必须对付（某情况）；面对，面向"
+    },
+    {
+     "pos": "n.",
+     "meaning": "脸"
+    }
+   ],
+   "start": 147.64,
+   "end": 148.34,
+   "natural": 1,
+   "end2": 148.49
+  },
+  {
+   "unit": 12,
+   "section": "Wrapping Up the Topic",
+   "word": "trust",
+   "ipa": [
+    "/trʌst/"
+   ],
+   "star": false,
+   "page": 106,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n. / v.",
+     "meaning": "信任；信赖"
+    }
+   ],
+   "start": 150.3,
+   "end": 150.98,
+   "natural": 1,
+   "end2": 151.13
+  },
+  {
+   "unit": 12,
+   "section": "Wrapping Up the Topic",
+   "word": "hard-working",
+   "ipa": [],
+   "star": false,
+   "page": 106,
+   "note": "课本未注音标",
+   "defs": [
+    {
+     "pos": "adj.",
+     "meaning": "工作努力的；辛勤的"
+    }
+   ],
+   "start": 152.52,
+   "end": 153.8,
+   "natural": 1,
+   "end2": 153.95
+  },
+  {
+   "unit": 12,
+   "section": "Wrapping Up the Topic",
+   "word": "lunch",
+   "ipa": [
+    "/lʌntʃ/"
+   ],
+   "star": true,
+   "page": 106,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "午餐；午饭"
+    }
+   ],
+   "start": 156.08,
+   "end": 157.0,
+   "natural": 1,
+   "end2": 157.15
+  },
+  {
+   "unit": 12,
+   "section": "Wrapping Up the Topic",
+   "word": "rainbow",
+   "ipa": [
+    "/ˈreɪnbəʊ/"
+   ],
+   "star": false,
+   "page": 106,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "彩虹"
+    }
+   ],
+   "start": 158.92,
+   "end": 159.98,
+   "natural": 1,
+   "end2": 160.13
+  },
+  {
+   "unit": 12,
+   "section": "Wrapping Up the Topic",
+   "word": "mistake",
+   "ipa": [
+    "/mɪˈsteɪk/"
+   ],
+   "star": false,
+   "page": 107,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "错误，失误"
+    },
+    {
+     "pos": "v.",
+     "meaning": "误解，误会"
+    }
+   ],
+   "start": 161.88,
+   "end": 162.62,
+   "natural": 1,
+   "end2": 162.77
+  },
+  {
+   "unit": 12,
+   "section": "Wrapping Up the Topic",
+   "word": "peace",
+   "ipa": [
+    "/piːs/"
+   ],
+   "star": false,
+   "page": 107,
+   "note": "",
+   "defs": [
+    {
+     "pos": "n.",
+     "meaning": "和平；平静"
+    }
+   ],
+   "start": 165.24,
+   "end": 166.0,
+   "natural": 1,
+   "end2": 166.15
+  }
+ ]
+}

@@ -1,0 +1,666 @@
+{
+ "book": "grade8-vol1",
+ "unit": 6,
+ "file": "Unit_6.mp3",
+ "duration": 219.664,
+ "bursts": [
+  {
+   "start": 0.28,
+   "end": 0.78,
+   "text": "Unit",
+   "texts": [
+    "Unit"
+   ]
+  },
+  {
+   "start": 1.06,
+   "end": 1.84,
+   "text": "6",
+   "texts": [
+    "6"
+   ]
+  },
+  {
+   "start": 3.1,
+   "end": 5.08,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic.",
+    "Preparing for the topic"
+   ]
+  },
+  {
+   "start": 7.3,
+   "end": 8.16,
+   "text": "Beyond.",
+   "texts": [
+    "Beyond.",
+    "Beyond"
+   ]
+  },
+  {
+   "start": 10.62,
+   "end": 11.64,
+   "text": "Universe",
+   "texts": [
+    "Universe"
+   ]
+  },
+  {
+   "start": 13.68,
+   "end": 14.6,
+   "text": "Rocket.",
+   "texts": [
+    "Rocket.",
+    "Rocket"
+   ]
+  },
+  {
+   "start": 16.62,
+   "end": 17.66,
+   "text": "Satellite.",
+   "texts": [
+    "Satellite.",
+    "Satellite"
+   ]
+  },
+  {
+   "start": 20.6,
+   "end": 21.48,
+   "text": "Object",
+   "texts": [
+    "Object"
+   ]
+  },
+  {
+   "start": 23.42,
+   "end": 24.24,
+   "text": "Solar.",
+   "texts": [
+    "Solar.",
+    "Solar"
+   ]
+  },
+  {
+   "start": 25.88,
+   "end": 26.32,
+   "text": "Warmth",
+   "texts": [
+    "Warm.",
+    "Warmth"
+   ]
+  },
+  {
+   "start": 28.62,
+   "end": 29.58,
+   "text": "Man-made.",
+   "texts": [
+    "Man-made.",
+    "man -made"
+   ]
+  },
+  {
+   "start": 31.74,
+   "end": 32.72,
+   "text": "Surface.",
+   "texts": [
+    "Surface.",
+    "surface"
+   ]
+  },
+  {
+   "start": 34.72,
+   "end": 35.54,
+   "text": "Degree.",
+   "texts": [
+    "Degree.",
+    "degree"
+   ]
+  },
+  {
+   "start": 37.56,
+   "end": 38.64,
+   "text": "Celsius",
+   "texts": [
+    "Celsius"
+   ]
+  },
+  {
+   "start": 40.68,
+   "end": 41.82,
+   "text": "Electricity",
+   "texts": [
+    "Electricity"
+   ]
+  },
+  {
+   "start": 43.86,
+   "end": 44.44,
+   "text": "electricity heat",
+   "texts": [
+    "Heat.",
+    "electricity heat"
+   ]
+  },
+  {
+   "start": 46.48,
+   "end": 47.36,
+   "text": "Soon.",
+   "texts": [
+    "Soon.",
+    "spoon"
+   ]
+  },
+  {
+   "start": 49.36,
+   "end": 50.16,
+   "text": "Telescope",
+   "texts": [
+    "Telescope",
+    "telescope"
+   ]
+  },
+  {
+   "start": 52.56,
+   "end": 53.18,
+   "text": "Up here.",
+   "texts": [
+    "Up here.",
+    "appear"
+   ]
+  },
+  {
+   "start": 55.54,
+   "end": 55.98,
+   "text": "Ha!",
+   "texts": [
+    "Ha!",
+    "HA"
+   ]
+  },
+  {
+   "start": 57.8,
+   "end": 58.66,
+   "text": "Daytime",
+   "texts": [
+    "Daytime"
+   ]
+  },
+  {
+   "start": 59.32,
+   "end": 61.06,
+   "text": "Exploring the topic.",
+   "texts": [
+    "Exploring the topic.",
+    "Exploring the topic"
+   ]
+  },
+  {
+   "start": 63.28,
+   "end": 64.26,
+   "text": "Diameter",
+   "texts": [
+    "Diameter"
+   ]
+  },
+  {
+   "start": 66.24,
+   "end": 67.16,
+   "text": "Asteroid",
+   "texts": [
+    "Asteroid"
+   ]
+  },
+  {
+   "start": 69.26,
+   "end": 69.9,
+   "text": "Belt.",
+   "texts": [
+    "Belt.",
+    "Belt"
+   ]
+  },
+  {
+   "start": 71.92,
+   "end": 72.92,
+   "text": "Separate.",
+   "texts": [
+    "Separate."
+   ]
+  },
+  {
+   "start": 74.94,
+   "end": 75.52,
+   "text": "Inner.",
+   "texts": [
+    "Inner.",
+    "Inner"
+   ]
+  },
+  {
+   "start": 77.52,
+   "end": 78.22,
+   "text": "Outer.",
+   "texts": [
+    "Outer.",
+    "outer"
+   ]
+  },
+  {
+   "start": 80.22,
+   "end": 81.14,
+   "text": "Mercury",
+   "texts": [
+    "Mercury",
+    "mercury"
+   ]
+  },
+  {
+   "start": 83.14,
+   "end": 84.06,
+   "text": "venous",
+   "texts": [
+    "Venus",
+    "venous"
+   ]
+  },
+  {
+   "start": 86.1,
+   "end": 86.92,
+   "text": "Mars",
+   "texts": [
+    "Mars",
+    "mars"
+   ]
+  },
+  {
+   "start": 88.32,
+   "end": 89.28,
+   "text": "include",
+   "texts": [
+    "include"
+   ]
+  },
+  {
+   "start": 91.64,
+   "end": 92.42,
+   "text": "Jupiter",
+   "texts": [
+    "Jupiter"
+   ]
+  },
+  {
+   "start": 94.44,
+   "end": 95.34,
+   "text": "Saturn",
+   "texts": [
+    "Saturn"
+   ]
+  },
+  {
+   "start": 97.34,
+   "end": 98.3,
+   "text": "Uranus",
+   "texts": [
+    "Uranus"
+   ]
+  },
+  {
+   "start": 100.32,
+   "end": 101.3,
+   "text": "Neptune",
+   "texts": [
+    "Neptune"
+   ]
+  },
+  {
+   "start": 103.3,
+   "end": 103.66,
+   "text": "Rock.",
+   "texts": [
+    "Rock.",
+    "rock"
+   ]
+  },
+  {
+   "start": 105.56,
+   "end": 106.24,
+   "text": "Gas.",
+   "texts": [
+    "Gas.",
+    "gas"
+   ]
+  },
+  {
+   "start": 108.26,
+   "end": 109.16,
+   "text": "Inside.",
+   "texts": [
+    "Inside.",
+    "inside"
+   ]
+  },
+  {
+   "start": 111.3,
+   "end": 111.84,
+   "text": "least",
+   "texts": [
+    "least"
+   ]
+  },
+  {
+   "start": 114.06,
+   "end": 114.74,
+   "text": "Power.",
+   "texts": [
+    "Power.",
+    "power"
+   ]
+  },
+  {
+   "start": 116.74,
+   "end": 117.6,
+   "text": "Mainly...",
+   "texts": [
+    "Mainly...",
+    "mainly"
+   ]
+  },
+  {
+   "start": 119.16,
+   "end": 119.98,
+   "text": "Neither.",
+   "texts": [
+    "Neither.",
+    "neither"
+   ]
+  },
+  {
+   "start": 121.98,
+   "end": 122.9,
+   "text": "Neither.",
+   "texts": [
+    "Neither.",
+    "neither"
+   ]
+  },
+  {
+   "start": 124.9,
+   "end": 125.7,
+   "text": "Noor.",
+   "texts": [
+    "Noor.",
+    "nor"
+   ]
+  },
+  {
+   "start": 128.06,
+   "end": 129.04,
+   "text": "Distance.",
+   "texts": [
+    "Distance.",
+    "distance"
+   ]
+  },
+  {
+   "start": 131.06,
+   "end": 132.04,
+   "text": "Minus.",
+   "texts": [
+    "Minus."
+   ]
+  },
+  {
+   "start": 134.08,
+   "end": 135.02,
+   "text": "Minus Survive",
+   "texts": [
+    "Survive.",
+    "Minus Survive"
+   ]
+  },
+  {
+   "start": 137.16,
+   "end": 138.02,
+   "text": "Alive.",
+   "texts": [
+    "Alive.",
+    "Alive"
+   ]
+  },
+  {
+   "start": 140.18,
+   "end": 141.66,
+   "text": "Responsibility",
+   "texts": [
+    "Responsibility"
+   ]
+  },
+  {
+   "start": 144.08,
+   "end": 145.14,
+   "text": "related",
+   "texts": [
+    "related",
+    "Related"
+   ]
+  },
+  {
+   "start": 147.72,
+   "end": 149.02,
+   "text": "Exploration",
+   "texts": [
+    "Exploration"
+   ]
+  },
+  {
+   "start": 150.62,
+   "end": 151.68,
+   "text": "Development",
+   "texts": [
+    "Development"
+   ]
+  },
+  {
+   "start": 153.68,
+   "end": 154.56,
+   "text": "Industry",
+   "texts": [
+    "Industry"
+   ]
+  },
+  {
+   "start": 156.34,
+   "end": 156.9,
+   "text": "Still.",
+   "texts": [
+    "Still.",
+    "Fill"
+   ]
+  },
+  {
+   "start": 158.9,
+   "end": 159.52,
+   "text": "Do.",
+   "texts": [
+    "Do.",
+    "Do"
+   ]
+  },
+  {
+   "start": 161.72,
+   "end": 162.1,
+   "text": "Death!",
+   "texts": [
+    "Death!",
+    "Death"
+   ]
+  },
+  {
+   "start": 164.34,
+   "end": 165.14,
+   "text": "Valley.",
+   "texts": [
+    "Valley.",
+    "Valley"
+   ]
+  },
+  {
+   "start": 167.92,
+   "end": 168.92,
+   "text": "Rainfall.",
+   "texts": [
+    "Rainfall.",
+    "Rainfall"
+   ]
+  },
+  {
+   "start": 170.92,
+   "end": 171.6,
+   "text": "Hello.",
+   "texts": [
+    "Hello.",
+    "Low"
+   ]
+  },
+  {
+   "start": 172.92,
+   "end": 174.36,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "Developing the"
+   ]
+  },
+  {
+   "start": 176.52,
+   "end": 177.32,
+   "text": "Rise.",
+   "texts": [
+    "Rise.",
+    "Rise"
+   ]
+  },
+  {
+   "start": 179.98,
+   "end": 181.54,
+   "text": "spacecraft",
+   "texts": [
+    "spacecraft",
+    "Spacecraft"
+   ]
+  },
+  {
+   "start": 182.88,
+   "end": 183.7,
+   "text": "Although...",
+   "texts": [
+    "Although...",
+    "Although"
+   ]
+  },
+  {
+   "start": 185.7,
+   "end": 186.44,
+   "text": "Common.",
+   "texts": [
+    "Common.",
+    "Common"
+   ]
+  },
+  {
+   "start": 188.2,
+   "end": 189.82,
+   "text": "Wrapping up the topic.",
+   "texts": [
+    "Wrapping up the topic.",
+    "Wrapping Up The Topic"
+   ]
+  },
+  {
+   "start": 192.06,
+   "end": 192.7,
+   "text": "File.",
+   "texts": [
+    "File.",
+    "File"
+   ]
+  },
+  {
+   "start": 195.2,
+   "end": 195.9,
+   "text": "Born.",
+   "texts": [
+    "Born.",
+    "Born"
+   ]
+  },
+  {
+   "start": 197.9,
+   "end": 198.8,
+   "text": "Publish.",
+   "texts": [
+    "Publish.",
+    "Publish"
+   ]
+  },
+  {
+   "start": 200.82,
+   "end": 201.62,
+   "text": "Prove",
+   "texts": [
+    "Prove"
+   ]
+  },
+  {
+   "start": 203.66,
+   "end": 204.68,
+   "text": "Prove Strange",
+   "texts": [
+    "Strange.",
+    "Prove Strange"
+   ]
+  },
+  {
+   "start": 206.72,
+   "end": 207.48,
+   "text": "Comment.",
+   "texts": [
+    "Comment.",
+    "Comet"
+   ]
+  },
+  {
+   "start": 209.5,
+   "end": 210.52,
+   "text": "Snowball",
+   "texts": [
+    "Snowball"
+   ]
+  },
+  {
+   "start": 212.52,
+   "end": 213.4,
+   "text": "Pluto",
+   "texts": [
+    "Pluto"
+   ]
+  },
+  {
+   "start": 215.52,
+   "end": 216.24,
+   "text": "Freeze!",
+   "texts": [
+    "Freeze!"
+   ]
+  },
+  {
+   "start": 218.3,
+   "end": 219.04,
+   "text": "Being",
+   "texts": [
+    "Being"
+   ]
+  }
+ ]
+}

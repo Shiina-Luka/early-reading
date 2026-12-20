@@ -20,6 +20,9 @@ const vocab = JSON.parse(
   readFileSync(path.join(repoRoot, 'resources', 'packs', 'grade9-vol1', 'vocab.json'), 'utf8'),
 ) as VocabData;
 const words = vocab.words;
+const g7Vocab = JSON.parse(
+  readFileSync(path.join(repoRoot, 'resources', 'packs', 'grade7-vol1', 'vocab.json'), 'utf8'),
+) as VocabData;
 
 function word(name: string, unit?: number): VocabWord {
   const found = words.find((entry) => entry.word === name && (unit === undefined || entry.unit === unit));
@@ -57,7 +60,7 @@ test('E2E-01 首屏、安装内资源、离线隔离与整段播放按钮', asyn
   await resetApp(harness);
   const p = harness.page;
 
-  assert.equal(await p.title(), 'Unit 1–6 · 早读跟读词汇');
+  assert.equal(await p.title(), '九年级上册 · Unit 1–6 · 早读跟读词汇');
   let s = await snapshot(p);
   assert.deepEqual(s.state, {
     unit: 'all',
@@ -72,12 +75,24 @@ test('E2E-01 首屏、安装内资源、离线隔离与整段播放按钮', asyn
     follow: false,
     wordGap: 0,
   });
+  assert.equal(s.book, 'grade9-vol1');
+  assert.equal(s.sidebarCollapsed, false);
+  assert.deepEqual(s.openBooks, ['grade9-vol1']);
   assert.equal(s.playMode, 1);
   assert.equal(s.playing, false);
   assert.equal(s.audio.currentTime, 0);
   assert.equal(s.audio.isPaused, true);
   assert.equal(s.audio.sourceKey, null);
   assert.equal(s.audio.playbackRate, 1);
+
+  assert.equal(await p.locator('#brandTitle').innerText(), '早读跟读 · 九年级上册英语词汇');
+  assert.equal(
+    await p.locator('#brandSub').innerText(),
+    '新仁爱英语 九年级上册（2026秋） · Unit 1–6 · 共 263 词',
+  );
+  assert.equal(await p.locator('#sidebar .sidebar-title').innerText(), '早读列表');
+  assert.equal(await p.locator('#sidebar').evaluate((el) => el.classList.contains('collapsed')), false);
+  assert.equal(await p.locator('#sidebarToggle').getAttribute('aria-expanded'), 'true');
 
   assert.equal(await p.locator('#advanced').evaluate((el) => (el as HTMLElement).hidden), true);
   assert.equal(await p.locator('#prevBtn').isDisabled(), true);
@@ -90,7 +105,47 @@ test('E2E-01 首屏、安装内资源、离线隔离与整段播放按钮', asyn
   assert.equal(await p.locator('#autoBtn').innerText(), '▶ 播放');
   assert.equal(await p.locator('#followBtn').innerText(), '▶ 跟读');
 
-  const unitButtons = await p.locator('#unitBar .unit-btn').evaluateAll((els) =>
+  const groups = await p.locator('#bookList .book-group').evaluateAll((els) =>
+    els.map((el) => ({
+      id: el.getAttribute('data-book'),
+      active: el.classList.contains('active'),
+      open: el.classList.contains('open'),
+      caret: el.querySelector('.book-caret')?.textContent ?? '',
+      name: el.querySelector('.book-name')?.textContent ?? '',
+      count: el.querySelector('.book-count')?.textContent ?? '',
+      units: Array.from(el.querySelectorAll('.unit-btn')).map((b) => b.getAttribute('data-unit')),
+    })),
+  );
+  assert.deepEqual(
+    groups.map((g) => g.id),
+    ['grade7-vol1', 'grade7-vol2', 'grade8-vol1', 'grade8-vol2', 'grade9-vol1'],
+  );
+  assert.deepEqual(
+    groups.map((g) => [g.name, g.count]),
+    [
+      ['七年级上册', '603 词'],
+      ['七年级下册', '423 词'],
+      ['八年级上册', '525 词'],
+      ['八年级下册', '399 词'],
+      ['九年级上册', '263 词'],
+    ],
+  );
+  assert.deepEqual(
+    groups.map((g) => g.active),
+    [false, false, false, false, true],
+  );
+  assert.deepEqual(
+    groups.map((g) => g.open),
+    [false, false, false, false, true],
+  );
+  assert.deepEqual(
+    groups.map((g) => g.caret),
+    ['▸', '▸', '▸', '▸', '▾'],
+  );
+  assert.deepEqual(groups[4].units, ['all', '1', '2', '3', '4', '5', '6']);
+  assert.ok(groups.slice(0, 4).every((g) => g.units.length === 0), '未展开的册不渲染单元按钮');
+
+  const unitButtons = await p.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn').evaluateAll((els) =>
     els.map((el) => ({
       key: el.getAttribute('data-unit'),
       active: el.classList.contains('active'),
@@ -123,20 +178,36 @@ test('E2E-01 首屏、安装内资源、离线隔离与整段播放按钮', asyn
 
   const bootstrap = await p.evaluate(async () => {
     const b = await window.earlyReading.getBootstrap();
+    const g9 = b.books.find((x) => x.pack.id === 'grade9-vol1')!;
+    const g7 = b.books.find((x) => x.pack.id === 'grade7-vol1')!;
     return {
       e2e: b.e2e,
-      packId: b.pack.id,
-      words: b.vocab.words.length,
-      unitIds: b.pack.units.map((u) => u.id),
-      audio: b.pack.units.map((u) => u.audio),
-      urls: b.audioUrls,
+      ids: b.books.map((x) => x.pack.id),
+      grade9: {
+        packId: g9.pack.id,
+        words: g9.vocab.words.length,
+        unitIds: g9.pack.units.map((u) => u.id),
+        audio: g9.pack.units.map((u) => u.audio),
+        urls: g9.audioUrls,
+        metaBook: g9.vocab.meta.book,
+      },
+      grade7: {
+        words: g7.vocab.words.length,
+        unitIds: g7.pack.units.map((u) => u.id),
+        unitTitles: g7.vocab.meta.units.map((u) => u.title),
+        firstUnitWords: g7.vocab.words.filter((w) => w.unit === 1).length,
+        audio: g7.pack.units.map((u) => u.audio),
+        urls: g7.audioUrls,
+      },
     };
   });
   assert.equal(bootstrap.e2e, true);
-  assert.equal(bootstrap.packId, 'grade9-vol1');
-  assert.equal(bootstrap.words, 263);
-  assert.deepEqual(bootstrap.unitIds, [1, 2, 3, 4, 5, 6]);
-  assert.deepEqual(bootstrap.audio, [
+  assert.deepEqual(bootstrap.ids, ['grade7-vol1', 'grade7-vol2', 'grade8-vol1', 'grade8-vol2', 'grade9-vol1']);
+  assert.equal(bootstrap.grade9.packId, 'grade9-vol1');
+  assert.equal(bootstrap.grade9.words, 263);
+  assert.equal(bootstrap.grade9.metaBook, '新仁爱英语 九年级上册（2026秋）');
+  assert.deepEqual(bootstrap.grade9.unitIds, [1, 2, 3, 4, 5, 6]);
+  assert.deepEqual(bootstrap.grade9.audio, [
     'audio/unit1.mp3',
     'audio/unit2.mp3',
     'audio/unit3.mp3',
@@ -145,13 +216,20 @@ test('E2E-01 首屏、安装内资源、离线隔离与整段播放按钮', asyn
     'audio/unit6.mp3',
   ]);
   for (let unit = 1; unit <= 6; unit++) {
-    assert.ok(bootstrap.urls[String(unit)].endsWith(`/audio/unit${unit}.mp3`));
+    assert.equal(bootstrap.grade9.urls[String(unit)], `early-reading://pack/grade9-vol1/audio/unit${unit}.mp3`);
   }
+  assert.equal(bootstrap.grade7.words, 603);
+  assert.equal(bootstrap.grade7.firstUnitWords, 139);
+  assert.deepEqual(bootstrap.grade7.unitIds, [1, 2, 3, 4, 5, 6]);
+  assert.equal(bootstrap.grade7.unitTitles[0], "Let's Be Friends!");
+  assert.equal(bootstrap.grade7.audio[0], 'audio/unit1.mp3');
+  assert.equal(bootstrap.grade7.urls['1'], 'early-reading://pack/grade7-vol1/audio/unit1.mp3');
 
   const durations = await p.evaluate(async () => {
     const b = await window.earlyReading.getBootstrap();
+    const g9 = b.books.find((x) => x.pack.id === 'grade9-vol1')!;
     const loaded = await Promise.all(
-      Object.entries(b.audioUrls).map(
+      Object.entries(g9.audioUrls).map(
         ([unit, url]) =>
           new Promise<{ unit: number; duration: number; readyState: number }>((resolve, reject) => {
             const a = new Audio();
@@ -194,7 +272,7 @@ test('E2E-01 首屏、安装内资源、离线隔离与整段播放按钮', asyn
       !cur.audio.isPaused &&
       cur.state.follow &&
       cur.state.unit === 1 &&
-      cur.audio.sourceKey === '1' &&
+      cur.audio.sourceKey === 'grade9-vol1:1' &&
       cur.audio.currentTime >= word('leisure', 1).start,
     '自动按钮起播',
   );
@@ -272,7 +350,7 @@ test('E2E-02 快捷键、输入框优先级、非静默停止与 G/g', async () 
       cur.playing &&
       !cur.audio.isPaused &&
       !cur.state.follow &&
-      cur.audio.sourceKey === '1' &&
+      cur.audio.sourceKey === 'grade9-vol1:1' &&
       cur.audio.currentTime >= word('leisure', 1).start,
     'R 从当前词整段播放',
   );
@@ -295,7 +373,7 @@ test('E2E-02 快捷键、输入框优先级、非静默停止与 G/g', async () 
       cur.playing &&
       !cur.audio.isPaused &&
       cur.state.follow &&
-      cur.audio.sourceKey === '1' &&
+      cur.audio.sourceKey === 'grade9-vol1:1' &&
       cur.audio.currentTime >= word('leisure', 1).start &&
       cur.audio.currentTime < pausedAt - 0.01,
     'Space 在非跟读暂停后再次按：按 A-06/F-05 从当前词首开启 follow',
@@ -320,7 +398,7 @@ test('E2E-02 快捷键、输入框优先级、非静默停止与 G/g', async () 
   await p.keyboard.press('g');
   s = await waitForSnapshot(
     p,
-    (cur) => cur.state.follow && cur.playing && cur.audio.sourceKey === '1' && cur.state.mode === 'page',
+    (cur) => cur.state.follow && cur.playing && cur.audio.sourceKey === 'grade9-vol1:1' && cur.state.mode === 'page',
     'g 启动跟读',
   );
   assert.equal(s.state.perPage, 1);
@@ -364,7 +442,7 @@ test('E2E-03 点词按逻辑单元映射、点击重播、屏幕自然跟随与�
       cur.state.unit === 2 &&
       cur.state.page === 1 &&
       cur.state.mode === 'scroll' &&
-      cur.audio.sourceKey === '2' &&
+      cur.audio.sourceKey === 'grade9-vol1:2' &&
       cur.audio.currentTime >= certainly.start &&
       cur.audio.currentTime < certainly.start + 0.5,
     '点 certainly 使用逻辑 Unit 2 音频并从词起点播放',
@@ -372,13 +450,13 @@ test('E2E-03 点词按逻辑单元映射、点击重播、屏幕自然跟随与�
   assert.equal(s.state.follow, false);
   assert.equal(s.audio.playbackRate, 1);
 
-  await p.locator('#unitBar .unit-btn[data-unit="3"]').click();
+  await p.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn[data-unit="3"]').click();
   s = await waitForSnapshot(
     p,
     (cur) => cur.state.unit === 3 && cur.state.page === 1 && cur.state.mode === 'scroll',
     '非跟读切单元只重绘',
   );
-  assert.equal(s.audio.sourceKey, '2', '非跟读切单元不自动切源也不停原音频');
+  assert.equal(s.audio.sourceKey, 'grade9-vol1:2', '非跟读切单元不自动切源也不停原音频');
   assert.equal(s.playing, true);
   assert.equal(await p.locator('#cards .card').count(), 40);
 
@@ -387,7 +465,7 @@ test('E2E-03 点词按逻辑单元映射、点击重播、屏幕自然跟随与�
     p,
     (cur) =>
       cur.playing &&
-      cur.audio.sourceKey === '3' &&
+      cur.audio.sourceKey === 'grade9-vol1:3' &&
       cur.state.unit === 3 &&
       cur.audio.currentTime >= sort.start &&
       cur.audio.currentTime < sort.start + 0.6,
@@ -399,7 +477,7 @@ test('E2E-03 点词按逻辑单元映射、点击重播、屏幕自然跟随与�
     p,
     (cur) =>
       cur.playing &&
-      cur.audio.sourceKey === '3' &&
+      cur.audio.sourceKey === 'grade9-vol1:3' &&
       cur.audio.currentTime >= sort.start &&
       cur.audio.currentTime < sort.start + 0.28,
     '点击朗读按钮从该词重新起播',
@@ -415,7 +493,7 @@ test('E2E-03 点词按逻辑单元映射、点击重播、屏幕自然跟随与�
       cur.state.page === 1 &&
       cur.loop.active === false &&
       cur.playing &&
-      cur.audio.sourceKey === '3' &&
+      cur.audio.sourceKey === 'grade9-vol1:3' &&
       cur.audio.currentTime >= pollution.start &&
       cur.audio.currentTime < pollution.start + 0.5,
     'g 从 U3 当前首词整段跟读并强制分页单栏',
@@ -429,7 +507,7 @@ test('E2E-03 点词按逻辑单元映射、点击重播、屏幕自然跟随与�
       cur.state.follow &&
       cur.state.page === 2 &&
       cur.playing &&
-      cur.audio.sourceKey === '3' &&
+      cur.audio.sourceKey === 'grade9-vol1:3' &&
       cur.audio.currentTime >= union.start - 0.05,
     '整段跟读到下一词自动翻页（约3秒）',
     8000,
@@ -437,14 +515,14 @@ test('E2E-03 点词按逻辑单元映射、点击重播、屏幕自然跟随与�
   assert.equal(await p.locator('#cards .solo-word').getAttribute('data-word'), 'union');
   assert.equal(await p.locator('#cards .solo-card.following').count(), 1);
 
-  await p.locator('#unitBar .unit-btn[data-unit="2"]').click();
+  await p.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn[data-unit="2"]').click();
   s = await waitForSnapshot(
     p,
     (cur) =>
       cur.state.unit === 2 &&
       cur.state.follow &&
       cur.state.page === 1 &&
-      cur.audio.sourceKey === '2' &&
+      cur.audio.sourceKey === 'grade9-vol1:2' &&
       cur.playing &&
       cur.audio.currentTime >= raincoat.start &&
       cur.audio.currentTime < raincoat.start + 0.5,
@@ -458,7 +536,7 @@ test('E2E-03 点词按逻辑单元映射、点击重播、屏幕自然跟随与�
     (cur) =>
       cur.state.follow &&
       cur.state.page === 2 &&
-      cur.audio.sourceKey === '2' &&
+      cur.audio.sourceKey === 'grade9-vol1:2' &&
       cur.audio.currentTime >= wooden.start &&
       cur.audio.currentTime < wooden.start + 0.5,
     '跟读中 soloNext 翻词并立即播下一词',
@@ -471,7 +549,7 @@ test('E2E-03 点词按逻辑单元映射、点击重播、屏幕自然跟随与�
     (cur) =>
       cur.state.follow &&
       cur.state.page === 1 &&
-      cur.audio.sourceKey === '2' &&
+      cur.audio.sourceKey === 'grade9-vol1:2' &&
       cur.audio.currentTime >= raincoat.start &&
       cur.audio.currentTime < raincoat.start + 0.5,
     '跟读中 soloPrev 回到雨衣并从词起点播',
@@ -569,11 +647,11 @@ test('E2E-04 分页数量、边界按钮、滚动步进、单栏与双列布局'
   await waitForSnapshot(p, (cur) => cur.state.mode === 'page', '回到分页');
   assert.equal(await p.locator('#cards .card').count(), 6);
   assert.equal(await p.locator('#perPageSel').isDisabled(), false);
-  await p.locator('#unitBar .unit-btn[data-unit="2"]').click();
+  await p.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn[data-unit="2"]').click();
   await waitForSnapshot(p, (cur) => cur.state.unit === 2, '查看 U2 分页');
   assert.equal(await p.locator('#pageInfo').innerText(), '第 1 / 8 页');
   assert.equal(await p.locator('#cards .card').count(), 6);
-  assert.equal(await p.locator('#unitBar .unit-btn.active').getAttribute('data-unit'), '2');
+  assert.equal(await p.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn.active').getAttribute('data-unit'), '2');
   await p.locator('#modeScroll').click();
   await waitForSnapshot(p, (cur) => cur.state.mode === 'scroll' && cur.state.unit === 2, 'U2 连续滚动');
   assert.equal(await p.locator('#cards .card').count(), 45);
@@ -644,6 +722,8 @@ test('E2E-05 设置项、偏好保存、主题/字号实质生效并重载恢复
     speedIdx: 4,
     playmode: 2,
     wordGap: 3,
+    book: 'grade9-vol1',
+    sidebarCollapsed: false,
   });
 
   await p.reload({ waitUntil: 'load' });
@@ -660,6 +740,8 @@ test('E2E-05 设置项、偏好保存、主题/字号实质生效并重载恢复
   assert.equal(s.state.page, 1, 'page 不持久化');
   assert.equal(s.state.follow, false, 'follow 不持久化');
   assert.equal(s.state.auto, false);
+  assert.equal(s.book, 'grade9-vol1', '上次查看的册已恢复');
+  assert.equal(s.sidebarCollapsed, false);
   assert.equal(await p.locator('#advanced').evaluate((el) => (el as HTMLElement).hidden), true);
   assert.equal(await p.locator('#speedSel').inputValue(), '4');
   assert.equal(await p.locator('#perPageSel').inputValue(), '6');
@@ -703,7 +785,7 @@ test('E2E-06 逐词×2真实跟读：natural=2只读一遍不重复、natural=1�
       cur.loop.index === 0 &&
       cur.loop.length === 31 &&
       cur.loop.played === 1 &&
-      cur.audio.sourceKey === '1' &&
+      cur.audio.sourceKey === 'grade9-vol1:1' &&
       cur.audio.currentTime >= 12.6 &&
       cur.audio.currentTime < 13.1,
     'mode2 从 leisure 开始真实播放',
@@ -811,7 +893,7 @@ test('E2E-07 换词间隔2秒真实暂停/恢复、跟读UI和0/3/4秒控件', a
       cur.loop.active &&
       cur.loop.word === 'leisure' &&
       cur.playing &&
-      cur.audio.sourceKey === '1' &&
+      cur.audio.sourceKey === 'grade9-vol1:1' &&
       cur.audio.currentTime >= 12.6 &&
       cur.audio.currentTime < 13.1,
     '2秒间隔逐词跟读起播',
@@ -850,7 +932,7 @@ test('E2E-07 换词间隔2秒真实暂停/恢复、跟读UI和0/3/4秒控件', a
       !cur.hasGapTimer &&
       cur.playing &&
       !cur.audio.isPaused &&
-      cur.audio.sourceKey === '1' &&
+      cur.audio.sourceKey === 'grade9-vol1:1' &&
       cur.audio.currentTime >= 17.24 &&
       cur.audio.currentTime < 18.0,
     '约2秒后从treatment起点自动恢复播放',
@@ -890,4 +972,136 @@ test('E2E-08 F/f与全屏按钮调用真实原生全屏并可恢复', async () =
   await p.locator('#fsBtn').click();
   await waitForFullScreen(harness, false);
   assert.equal(await isFullScreen(harness), false);
+});
+
+test('E2E-09 折叠侧边栏、每册一个隔断、多册切换与偏好持久化', async () => {
+  await resetApp(harness);
+  const p = harness.page;
+  const first = g7Vocab.words[0];
+  assert.equal(first.word, 'let');
+  assert.equal(first.unit, 1);
+  const grade7 = '#bookList .book-group[data-book="grade7-vol1"]';
+  const grade9 = '#bookList .book-group[data-book="grade9-vol1"]';
+
+  // 侧边栏折叠 / 展开
+  assert.ok((await p.locator('#sidebar').evaluate((el) => el.getBoundingClientRect().width)) > 200);
+  await p.locator('#sidebarToggle').click();
+  let s = await waitForSnapshot(p, (cur) => cur.sidebarCollapsed === true, '侧边栏折叠');
+  assert.equal(await p.locator('#sidebar').evaluate((el) => el.classList.contains('collapsed')), true);
+  assert.equal(await p.locator('#sidebarToggle').getAttribute('aria-expanded'), 'false');
+  assert.equal(await p.locator('#sidebarToggle').innerText(), '☰');
+  await p.waitForFunction(() => (document.querySelector('#sidebar') as HTMLElement).getBoundingClientRect().width <= 60);
+  assert.equal(
+    await p.evaluate(() => JSON.parse(localStorage.getItem('morningVocab') ?? '{}').sidebarCollapsed),
+    true,
+  );
+  await p.locator('#sidebarToggle').click();
+  await waitForSnapshot(p, (cur) => cur.sidebarCollapsed === false, '侧边栏展开');
+  await p.waitForFunction(() => (document.querySelector('#sidebar') as HTMLElement).getBoundingClientRect().width > 200);
+  assert.equal(await p.locator('#sidebarToggle').innerText(), '«');
+  assert.equal(
+    await p.evaluate(() => JSON.parse(localStorage.getItem('morningVocab') ?? '{}').sidebarCollapsed),
+    false,
+  );
+  assert.equal(s.book, 'grade9-vol1');
+
+  // 每册一个隔断：点击册头展开 / 收起
+  await p.locator(`${grade7} .book-head`).click();
+  s = await waitForSnapshot(p, (cur) => cur.openBooks.includes('grade7-vol1'), '展开七年级上册');
+  assert.deepEqual(s.openBooks.sort(), ['grade7-vol1', 'grade9-vol1']);
+  assert.equal(await p.locator(`${grade7}.open`).count(), 1);
+  const g7Units = await p.locator(`${grade7} .unit-btn`).evaluateAll((els) =>
+    els.map((el) => ({
+      key: el.getAttribute('data-unit'),
+      text: (el.textContent ?? '').replace(/\s+/g, ' ').trim(),
+      active: el.classList.contains('active'),
+    })),
+  );
+  assert.deepEqual(g7Units.map((u) => u.key), ['all', '1', '2', '3', '4', '5', '6']);
+  assert.ok(g7Units.every((u) => !u.active));
+  assert.match(g7Units[0].text, /全部单元/);
+  assert.match(g7Units[0].text, /603 词/);
+  for (const [i, count] of [139, 110, 110, 77, 82, 85].entries()) {
+    assert.ok(g7Units[i + 1].text.includes(`Unit ${i + 1}`), g7Units[i + 1].text);
+    assert.ok(g7Units[i + 1].text.includes(`${count} 词`), g7Units[i + 1].text);
+  }
+  await p.locator(`${grade7} .book-head`).click();
+  s = await waitForSnapshot(p, (cur) => !cur.openBooks.includes('grade7-vol1'), '收起七年级上册');
+  assert.equal(await p.locator(`${grade7} .unit-btn`).count(), 0);
+  assert.equal(await p.locator(`${grade9} .unit-btn`).count(), 7);
+
+  // 切换册：七年级上册全部单元
+  await p.locator(`${grade7} .book-head`).click();
+  await waitForSnapshot(p, (cur) => cur.openBooks.includes('grade7-vol1'), '再次展开七年级上册');
+  await p.locator(`${grade7} .unit-btn[data-unit="all"]`).click();
+  s = await waitForSnapshot(p, (cur) => cur.book === 'grade7-vol1' && cur.state.unit === 'all', '切到七年级上册');
+  assert.equal(s.state.page, 1);
+  assert.equal(await p.title(), '七年级上册 · Unit 1–6 · 早读跟读词汇');
+  assert.equal(await p.locator('#brandTitle').innerText(), '早读跟读 · 七年级上册英语词汇');
+  assert.equal(
+    await p.locator('#brandSub').innerText(),
+    '新仁爱英语 七年级上册（2024课标） · Unit 1–6 · 共 603 词',
+  );
+  assert.equal(await p.locator('#pageInfo').innerText(), '第 1 / 603 词');
+  assert.equal(await p.locator('#resultCount').innerText(), '共 603 词 · 当前 603 词');
+  assert.equal(await p.locator('#cards .solo-word').getAttribute('data-word'), 'let');
+  assert.equal(await p.locator(`${grade7}.active`).count(), 1);
+  assert.equal(await p.locator(`${grade9}.active`).count(), 0);
+  assert.equal(await p.locator(`${grade7} .unit-btn.active`).getAttribute('data-unit'), 'all');
+  assert.equal(
+    await p.evaluate(() => JSON.parse(localStorage.getItem('morningVocab') ?? '{}').book),
+    'grade7-vol1',
+  );
+
+  // 点词播放：使用新册自己的音频与时间戳
+  await p.locator('#cards .solo-word[data-word="let"]').click();
+  s = await waitForSnapshot(
+    p,
+    (cur) =>
+      cur.playing &&
+      !cur.audio.isPaused &&
+      cur.audio.sourceKey === 'grade7-vol1:1' &&
+      cur.state.unit === 1 &&
+      cur.audio.currentTime >= first.start &&
+      cur.audio.currentTime < first.start + 0.6,
+    '点 let 播放七年级上册 Unit 1 音频',
+  );
+  assert.equal(s.book, 'grade7-vol1');
+  assert.equal(await p.locator('#cards .solo-word').getAttribute('data-word'), 'let');
+  await p.keyboard.press('Space');
+  await waitForSnapshot(p, (cur) => !cur.playing && cur.audio.isPaused, '暂停七年级音频');
+
+  // 同册切单元：词数/页码按新册统计
+  await p.locator(`${grade7} .unit-btn[data-unit="2"]`).click();
+  s = await waitForSnapshot(p, (cur) => cur.book === 'grade7-vol1' && cur.state.unit === 2, '切到七上 Unit 2');
+  assert.equal(s.state.page, 1);
+  assert.equal(await p.locator('#pageInfo').innerText(), '第 1 / 110 词');
+  assert.equal(await p.locator('#resultCount').innerText(), '共 603 词 · 当前 110 词');
+  assert.equal(await p.title(), '七年级上册 · Unit 2 · 早读跟读词汇');
+
+  // 切回九年级上册 Unit 2
+  await p.locator(`${grade9} .unit-btn[data-unit="2"]`).click();
+  s = await waitForSnapshot(p, (cur) => cur.book === 'grade9-vol1' && cur.state.unit === 2, '切回九上 Unit 2');
+  assert.equal(s.state.page, 1);
+  assert.equal(await p.locator('#pageInfo').innerText(), '第 1 / 45 词');
+  assert.equal(await p.locator('#resultCount').innerText(), '共 263 词 · 当前 45 词');
+  assert.equal(await p.locator('#cards .solo-word').getAttribute('data-word'), words.find((w) => w.unit === 2)!.word);
+  assert.equal(await p.title(), '九年级上册 · Unit 2 · 早读跟读词汇');
+
+  // 重载：恢复上次查看的册，单元/页码回到全部/第 1 页
+  await p.reload({ waitUntil: 'load' });
+  await p.waitForFunction(() => window.__earlyReadingTest !== undefined, undefined, { timeout: 30000 });
+  s = await snapshot(p);
+  assert.equal(s.book, 'grade9-vol1');
+  assert.equal(s.state.unit, 'all');
+  assert.equal(s.state.page, 1);
+  assert.deepEqual(s.openBooks, ['grade9-vol1']);
+
+  // 旧偏好 / 非法册 id 回落默认册
+  await p.evaluate(() => localStorage.setItem('morningVocab', JSON.stringify({ theme: 'light', book: 'no-such-book' })));
+  await p.reload({ waitUntil: 'load' });
+  await p.waitForFunction(() => window.__earlyReadingTest !== undefined, undefined, { timeout: 30000 });
+  s = await snapshot(p);
+  assert.equal(s.book, 'grade9-vol1');
+  assert.equal(await p.title(), '九年级上册 · Unit 1–6 · 早读跟读词汇');
 });

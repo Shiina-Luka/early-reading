@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' early-reading:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>九年级上册 · 早读跟读词汇（Unit 1–6）</title>
+<title>英语早读跟读词汇</title>
 <link rel="stylesheet" href="./style.css">
 </head>
 <body data-theme="light">
 
 <div class="topbar">
   <div class="brand">
-    <div class="title">早读跟读 · 九年级上册英语词汇</div>
-    <div class="sub">新仁爱英语（2026秋） · 课本 P142–150 · Unit 1–6</div>
+    <div class="title" id="brandTitle">英语早读跟读词汇</div>
+    <div class="sub" id="brandSub">新仁爱英语 · 多册词汇</div>
   </div>
   <div class="controls">
     <button id="modePage" type="button" class="on" title="翻页模式">翻页</button>
@@ -31,39 +31,48 @@
   </div>
 </div>
 
-<nav class="unitbar" id="unitBar"></nav>
+<div class="workspace">
+  <aside class="sidebar" id="sidebar" aria-label="早读列表">
+    <div class="sidebar-head">
+      <span class="sidebar-title">早读列表</span>
+      <button id="sidebarToggle" type="button" title="折叠侧边栏" aria-expanded="true">«</button>
+    </div>
+    <nav class="book-list" id="bookList"></nav>
+  </aside>
+  <div class="content">
+    <div class="toolbar">
+      <div class="controls advanced" id="advanced" hidden>
+        <select id="speedSel" title="播放/滚动速度">
+          <option value="0">很慢</option><option value="1">较慢</option><option value="2" selected>适中</option><option value="3">较快</option><option value="4">很快</option>
+        </select>
+        <select id="perPageSel" title="每页词条数">
+          <option value="1" selected>每页 1 词</option><option value="4">每页 4 词</option><option value="6">每页 6 词</option><option value="8">每页 8 词</option><option value="10">每页 10 词</option>
+        </select>
+        <button id="fontMinus" type="button" title="缩小字号">A−</button>
+        <button id="fontPlus" type="button" title="放大字号">A+</button>
+        <span class="gap-label">换词间隔</span>
+        <button class="gap-btn" type="button" data-gap="0" title="读完一个词立刻换下一个">0 秒</button>
+        <button class="gap-btn" type="button" data-gap="2" title="读完一个词后停 2 秒再换">2 秒</button>
+        <button class="gap-btn" type="button" data-gap="3" title="读完一个词后停 3 秒再换">3 秒</button>
+        <button class="gap-btn" type="button" data-gap="4" title="读完一个词后停 4 秒再换">4 秒</button>
+        <span id="resultCount"></span>
+      </div>
+    </div>
 
-<div class="toolbar">
-  <div class="controls advanced" id="advanced" hidden>
-    <select id="speedSel" title="播放/滚动速度">
-      <option value="0">很慢</option><option value="1">较慢</option><option value="2" selected>适中</option><option value="3">较快</option><option value="4">很快</option>
-    </select>
-    <select id="perPageSel" title="每页词条数">
-      <option value="1" selected>每页 1 词</option><option value="4">每页 4 词</option><option value="6">每页 6 词</option><option value="8">每页 8 词</option><option value="10">每页 10 词</option>
-    </select>
-    <button id="fontMinus" type="button" title="缩小字号">A−</button>
-    <button id="fontPlus" type="button" title="放大字号">A+</button>
-    <span class="gap-label">换词间隔</span>
-    <button class="gap-btn" type="button" data-gap="0" title="读完一个词立刻换下一个">0 秒</button>
-    <button class="gap-btn" type="button" data-gap="2" title="读完一个词后停 2 秒再换">2 秒</button>
-    <button class="gap-btn" type="button" data-gap="3" title="读完一个词后停 3 秒再换">3 秒</button>
-    <button class="gap-btn" type="button" data-gap="4" title="读完一个词后停 4 秒再换">4 秒</button>
-    <span id="resultCount"></span>
+    <main id="stage">
+      <div id="cards"></div>
+      <div id="empty">没有找到匹配的词汇，换个关键词试试～</div>
+    </main>
+
+    <footer>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="foot-row">
+        <span>← → 翻词 · 空格 播放/停止 · G 跟读 · R 重读 · F 全屏 ｜ 点单词从该词开始播放</span>
+        <span>整段念 / 逐词×2 切换播放方式 ｜ 逐词模式自动补足两遍：原音频读两遍的不再重复 ｜ 屏幕跟随当前单词</span>
+      </div>
+    </footer>
   </div>
 </div>
-
-<main id="stage">
-  <div id="cards"></div>
-  <div id="empty">没有找到匹配的词汇，换个关键词试试～</div>
-</main>
-
-<footer>
-  <div class="progress"><div id="progressBar"></div></div>
-  <div class="foot-row">
-    <span>← → 翻词 · 空格 播放/停止 · G 跟读 · R 重读 · F 全屏 ｜ 点单词从该词开始播放</span>
-    <span>整段念 / 逐词×2 切换播放方式 ｜ 逐词模式自动补足两遍：原音频读两遍的不再重复 ｜ 屏幕跟随当前单词</span>
-  </div>
-</footer>
 
 <div id="toast"></div>
 

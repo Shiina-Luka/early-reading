@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "grade7-vol1",
+  "grade": 7,
+  "volume": "上册",
+  "scope": "7年级上册 Unit 1–6",
+  "vocab": "vocab.json",
+  "units": [
+    {
+      "id": 1,
+      "title": "Let's Be Friends!",
+      "audio": "audio/unit1.mp3",
+      "bytes": 6715977,
+      "sha256": "06c3618e2f2d3e0df28650dac3b08cc87f953207c084eadc3e0e34872bb083d6",
+      "wordCount": 139
+    },
+    {
+      "id": 2,
+      "title": "Meet My Family!",
+      "audio": "audio/unit2.mp3",
+      "bytes": 8328067,
+      "sha256": "e1d96e5d3ca47b1b648e40acdf4a61bf1b5f00153f3999db8a3fc4fcdaf90659",
+      "wordCount": 110
+    },
+    {
+      "id": 3,
+      "title": "Our Colorful School Life",
+      "audio": "audio/unit3.mp3",
+      "bytes": 8132129,
+      "sha256": "1e0359c32546a43943e443aa2b20f478650ec2a75cf8cd415ed5735713708d11",
+      "wordCount": 110
+    },
+    {
+      "id": 4,
+      "title": "Fun in the Sun!",
+      "audio": "audio/unit4.mp3",
+      "bytes": 5469123,
+      "sha256": "13939be1ae55e969d3aea005dc90db8c55268fe63a72c95e633b16902da4b975",
+      "wordCount": 77
+    },
+    {
+      "id": 5,
+      "title": "Love Mother Nature!",
+      "audio": "audio/unit5.mp3",
+      "bytes": 5611851,
+      "sha256": "d680d51ef1b89d74f54201633d20a4347a8edb4fe7b8884122053fdfd75b4e44",
+      "wordCount": 82
+    },
+    {
+      "id": 6,
+      "title": "Celebrating the Big Days",
+      "audio": "audio/unit6.mp3",
+      "bytes": 3881909,
+      "sha256": "f8a968ec1c5b2dde6688b4c167ec5e554a0eaf0a4c1bd6bce6075c348f92fa09",
+      "wordCount": 85
+    }
+  ]
+}

@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-19T05:52:42.141Z",
+  "generatedAt": "2026-12-20T03:51:22.987Z",
   "allPassed": true,
-  "summary": "16/16 checks passed",
+  "summary": "21/21 checks passed",
   "checks": [
+    {
+      "name": "资源目录包含五册（七上/七下/八上/八下/九上）",
+      "ok": true,
+      "evidence": [
+        "grade7-vol1",
+        "grade7-vol2",
+        "grade8-vol1",
+        "grade8-vol2",
+        "grade9-vol1"
+      ]
+    },
     {
       "name": "vocab.json 与阶段1冻结版逐字节相同",
       "ok": true,
@@ -108,7 +119,7 @@
       }
     },
     {
-      "name": "资源目录只带六个规范命名的 MP3",
+      "name": "九上资源目录只带六个规范命名的 MP3",
       "ok": true,
       "evidence": [
         "unit1.mp3",
@@ -120,24 +131,211 @@
       ]
     },
     {
-      "name": "内联 CSS 与原 HTML 逐字符相同（仅拆成独立本地文件）",
+      "name": "grade7-vol1 清单/词表/音频自洽（603 词，6 单元，无原始路径泄漏）",
       "ok": true,
       "evidence": {
-        "chars": 8649
+        "words": 603,
+        "units": [
+          {
+            "id": 1,
+            "title": "Let's Be Friends!",
+            "words": 139,
+            "bytes": 6715977
+          },
+          {
+            "id": 2,
+            "title": "Meet My Family!",
+            "words": 110,
+            "bytes": 8328067
+          },
+          {
+            "id": 3,
+            "title": "Our Colorful School Life",
+            "words": 110,
+            "bytes": 8132129
+          },
+          {
+            "id": 4,
+            "title": "Fun in the Sun!",
+            "words": 77,
+            "bytes": 5469123
+          },
+          {
+            "id": 5,
+            "title": "Love Mother Nature!",
+            "words": 82,
+            "bytes": 5611851
+          },
+          {
+            "id": 6,
+            "title": "Celebrating the Big Days",
+            "words": 85,
+            "bytes": 3881909
+          }
+        ]
       }
     },
     {
-      "name": "静态表单 DOM 与原 HTML 逐字符相同（仅拆出脚本并增加 CSP）",
+      "name": "grade7-vol2 清单/词表/音频自洽（423 词，6 单元，无原始路径泄漏）",
       "ok": true,
       "evidence": {
-        "chars": 2469
+        "words": 423,
+        "units": [
+          {
+            "id": 7,
+            "title": "Being a Smart Shopper",
+            "words": 90,
+            "bytes": 4458795
+          },
+          {
+            "id": 8,
+            "title": "Our Blue Planet",
+            "words": 81,
+            "bytes": 3891258
+          },
+          {
+            "id": 9,
+            "title": "From Here to There",
+            "words": 82,
+            "bytes": 3997593
+          },
+          {
+            "id": 10,
+            "title": "Lending a Helping Hand",
+            "words": 55,
+            "bytes": 2743257
+          },
+          {
+            "id": 11,
+            "title": "Rules Matter!",
+            "words": 61,
+            "bytes": 2916729
+          },
+          {
+            "id": 12,
+            "title": "Better Together",
+            "words": 54,
+            "bytes": 2673201
+          }
+        ]
+      }
+    },
+    {
+      "name": "grade8-vol1 清单/词表/音频自洽（525 词，6 单元，无原始路径泄漏）",
+      "ok": true,
+      "evidence": {
+        "words": 525,
+        "units": [
+          {
+            "id": 1,
+            "title": "My Dream Job",
+            "words": 102,
+            "bytes": 5114550
+          },
+          {
+            "id": 2,
+            "title": "The World of Art",
+            "words": 104,
+            "bytes": 5058147
+          },
+          {
+            "id": 3,
+            "title": "Sound Body, Sound Mind",
+            "words": 84,
+            "bytes": 4156176
+          },
+          {
+            "id": 4,
+            "title": "Changing and Growing",
+            "words": 83,
+            "bytes": 3992295
+          },
+          {
+            "id": 5,
+            "title": "Amazing Places",
+            "words": 83,
+            "bytes": 4015230
+          },
+          {
+            "id": 6,
+            "title": "Earth and Beyond",
+            "words": 69,
+            "bytes": 3512745
+          }
+        ]
+      }
+    },
+    {
+      "name": "grade8-vol2 清单/词表/音频自洽（399 词，6 单元，无原始路径泄漏）",
+      "ok": true,
+      "evidence": {
+        "words": 399,
+        "units": [
+          {
+            "id": 7,
+            "title": "Be a Better Learner!",
+            "words": 69,
+            "bytes": 6487307
+          },
+          {
+            "id": 8,
+            "title": "Every Coin Counts!",
+            "words": 87,
+            "bytes": 8105517
+          },
+          {
+            "id": 9,
+            "title": "Forces of Nature",
+            "words": 84,
+            "bytes": 7669821
+          },
+          {
+            "id": 10,
+            "title": "World in the Cloud",
+            "words": 45,
+            "bytes": 4584872
+          },
+          {
+            "id": 11,
+            "title": "Fantastic Chinese Culture",
+            "words": 57,
+            "bytes": 5260347
+          },
+          {
+            "id": 12,
+            "title": "The Wonderland of Literature",
+            "words": 57,
+            "bytes": 5390489
+          }
+        ]
+      }
+    },
+    {
+      "name": "原桌面 CSS 除“移除横向单元栏 + 新增侧边栏/分组”外逐行保留，且仅在末尾追加窄屏覆盖",
+      "ok": true,
+      "evidence": {
+        "originalDesktopChars": 8649,
+        "retainedDesktopChars": 10642,
+        "narrowOverrideChars": 1110,
+        "removed": 4,
+        "added": 26
+      }
+    },
+    {
+      "name": "多册 DOM：新增可折叠侧边栏（每册一个隔断）与内容区，移除横向 unitBar，其余控件标记不变",
+      "ok": true,
+      "evidence": {
+        "chars": 2901,
+        "toolbarToFooterIdentical": true,
+        "hasSidebar": true,
+        "hasUnitBar": false
       }
     },
     {
       "name": "运行代码/配置/构建产物无 Windows 绝对路径",
       "ok": true,
       "evidence": {
-        "scanned": 25,
+        "scanned": 33,
         "hits": []
       }
     },
@@ -210,6 +408,232 @@
       "sourceForVerificationOnly": "Unit_6.mp3",
       "bytes": 5472312,
       "sha256": "e4e3b6d0e6836c51e36e290674d658512eef102d11b2421f79c7c1da9afcb4bb"
+    }
+  ],
+  "newPacks": [
+    {
+      "id": "grade7-vol1",
+      "grade": 7,
+      "volume": "上册",
+      "words": 603,
+      "units": [
+        {
+          "id": 1,
+          "title": "Let's Be Friends!",
+          "words": 139,
+          "audio": "audio/unit1.mp3",
+          "bytes": 6715977,
+          "sha256": "06c3618e2f2d3e0df28650dac3b08cc87f953207c084eadc3e0e34872bb083d6"
+        },
+        {
+          "id": 2,
+          "title": "Meet My Family!",
+          "words": 110,
+          "audio": "audio/unit2.mp3",
+          "bytes": 8328067,
+          "sha256": "e1d96e5d3ca47b1b648e40acdf4a61bf1b5f00153f3999db8a3fc4fcdaf90659"
+        },
+        {
+          "id": 3,
+          "title": "Our Colorful School Life",
+          "words": 110,
+          "audio": "audio/unit3.mp3",
+          "bytes": 8132129,
+          "sha256": "1e0359c32546a43943e443aa2b20f478650ec2a75cf8cd415ed5735713708d11"
+        },
+        {
+          "id": 4,
+          "title": "Fun in the Sun!",
+          "words": 77,
+          "audio": "audio/unit4.mp3",
+          "bytes": 5469123,
+          "sha256": "13939be1ae55e969d3aea005dc90db8c55268fe63a72c95e633b16902da4b975"
+        },
+        {
+          "id": 5,
+          "title": "Love Mother Nature!",
+          "words": 82,
+          "audio": "audio/unit5.mp3",
+          "bytes": 5611851,
+          "sha256": "d680d51ef1b89d74f54201633d20a4347a8edb4fe7b8884122053fdfd75b4e44"
+        },
+        {
+          "id": 6,
+          "title": "Celebrating the Big Days",
+          "words": 85,
+          "audio": "audio/unit6.mp3",
+          "bytes": 3881909,
+          "sha256": "f8a968ec1c5b2dde6688b4c167ec5e554a0eaf0a4c1bd6bce6075c348f92fa09"
+        }
+      ]
+    },
+    {
+      "id": "grade7-vol2",
+      "grade": 7,
+      "volume": "下册",
+      "words": 423,
+      "units": [
+        {
+          "id": 7,
+          "title": "Being a Smart Shopper",
+          "words": 90,
+          "audio": "audio/unit7.mp3",
+          "bytes": 4458795,
+          "sha256": "e0617a837a97cdc235a51aa5cd57cda6686012fa81cead6d87f96cbc447fc49d"
+        },
+        {
+          "id": 8,
+          "title": "Our Blue Planet",
+          "words": 81,
+          "audio": "audio/unit8.mp3",
+          "bytes": 3891258,
+          "sha256": "8d2cf4084e69dbd6a6f1a8768c7db63e755e3b4b76e0b51e9ae6fd399095cc95"
+        },
+        {
+          "id": 9,
+          "title": "From Here to There",
+          "words": 82,
+          "audio": "audio/unit9.mp3",
+          "bytes": 3997593,
+          "sha256": "9aa0c38baaf42601eeca946b57f268e58243e8ad43b0833fea994ae7d7e82c9a"
+        },
+        {
+          "id": 10,
+          "title": "Lending a Helping Hand",
+          "words": 55,
+          "audio": "audio/unit10.mp3",
+          "bytes": 2743257,
+          "sha256": "0b17c35596575e1b956d8d2f529e03ecce54165af259b7dffddb56f9b8fa4a65"
+        },
+        {
+          "id": 11,
+          "title": "Rules Matter!",
+          "words": 61,
+          "audio": "audio/unit11.mp3",
+          "bytes": 2916729,
+          "sha256": "ea07294feca2cde06749d54ab160c56ea38be53831b9a9914086f0178b3a55fb"
+        },
+        {
+          "id": 12,
+          "title": "Better Together",
+          "words": 54,
+          "audio": "audio/unit12.mp3",
+          "bytes": 2673201,
+          "sha256": "4ad7f6cd724806f8213d6750efa925209ab13bd4f99e2ad44895f207eac6ba8e"
+        }
+      ]
+    },
+    {
+      "id": "grade8-vol1",
+      "grade": 8,
+      "volume": "上册",
+      "words": 525,
+      "units": [
+        {
+          "id": 1,
+          "title": "My Dream Job",
+          "words": 102,
+          "audio": "audio/unit1.mp3",
+          "bytes": 5114550,
+          "sha256": "82d1a3e51cbc06b8af0fc6c561224c515ab60ae32846bf65e8921c47301c1bb0"
+        },
+        {
+          "id": 2,
+          "title": "The World of Art",
+          "words": 104,
+          "audio": "audio/unit2.mp3",
+          "bytes": 5058147,
+          "sha256": "44d80495ac3db79a125350a720c7116260f837eff2af6114eb53da8e9536990d"
+        },
+        {
+          "id": 3,
+          "title": "Sound Body, Sound Mind",
+          "words": 84,
+          "audio": "audio/unit3.mp3",
+          "bytes": 4156176,
+          "sha256": "41429f78e1ed589c8e31380fcc53ec8c4a82f04b3744914653286888eae77334"
+        },
+        {
+          "id": 4,
+          "title": "Changing and Growing",
+          "words": 83,
+          "audio": "audio/unit4.mp3",
+          "bytes": 3992295,
+          "sha256": "8fcd735662f6204b9431dae508006b5ec3c341bfb96203a0017c6a6e7c7c51dc"
+        },
+        {
+          "id": 5,
+          "title": "Amazing Places",
+          "words": 83,
+          "audio": "audio/unit5.mp3",
+          "bytes": 4015230,
+          "sha256": "c912340f2bbb2719e92f34018b4582ddcdfc83b1a294b0e6669ac78e691e21ef"
+        },
+        {
+          "id": 6,
+          "title": "Earth and Beyond",
+          "words": 69,
+          "audio": "audio/unit6.mp3",
+          "bytes": 3512745,
+          "sha256": "755b4da6e6a719adc75f8b97f94bff1035372dae7c772572d327875c5e6591af"
+        }
+      ]
+    },
+    {
+      "id": "grade8-vol2",
+      "grade": 8,
+      "volume": "下册",
+      "words": 399,
+      "units": [
+        {
+          "id": 7,
+          "title": "Be a Better Learner!",
+          "words": 69,
+          "audio": "audio/unit7.mp3",
+          "bytes": 6487307,
+          "sha256": "0a8e63c6f822b76921431cc7f751ef28b20549bd64c5bb777148eeed04a61555"
+        },
+        {
+          "id": 8,
+          "title": "Every Coin Counts!",
+          "words": 87,
+          "audio": "audio/unit8.mp3",
+          "bytes": 8105517,
+          "sha256": "7187404c3057af44f0886bf6037fa9fb959871108e98ff5bc4f259fba5d69f98"
+        },
+        {
+          "id": 9,
+          "title": "Forces of Nature",
+          "words": 84,
+          "audio": "audio/unit9.mp3",
+          "bytes": 7669821,
+          "sha256": "438f8e7e1cf0c497c957fc7a1b4b1af144b68754a95ef0a86c0399bf2327f773"
+        },
+        {
+          "id": 10,
+          "title": "World in the Cloud",
+          "words": 45,
+          "audio": "audio/unit10.mp3",
+          "bytes": 4584872,
+          "sha256": "fced9a562539a85b71bc700a146a1138ce13b3d657b28f639ecafaaf5e883282"
+        },
+        {
+          "id": 11,
+          "title": "Fantastic Chinese Culture",
+          "words": 57,
+          "audio": "audio/unit11.mp3",
+          "bytes": 5260347,
+          "sha256": "66d3ea781676c0239ee0ad1ecbb6ea7b2bc49e763aae00e1027c7394a3c18d2c"
+        },
+        {
+          "id": 12,
+          "title": "The Wonderland of Literature",
+          "words": 57,
+          "audio": "audio/unit12.mp3",
+          "bytes": 5390489,
+          "sha256": "b11587f406214d62c6c89d45fb232e9aa69ec4ac0e0ba530ced37fd48e58f871"
+        }
+      ]
     }
   ]
 }

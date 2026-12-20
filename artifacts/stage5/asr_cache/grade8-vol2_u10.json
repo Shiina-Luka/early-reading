@@ -1,0 +1,634 @@
+{
+ "book": "grade8-vol2",
+ "unit": 10,
+ "file": "Unit_10.mp3",
+ "duration": 191.034,
+ "bursts": [
+  {
+   "start": 2.14,
+   "end": 2.66,
+   "text": "Unit 10",
+   "texts": [
+    "Unit 10",
+    "Unit"
+   ]
+  },
+  {
+   "start": 2.94,
+   "end": 3.58,
+   "text": "10",
+   "texts": [
+    "10"
+   ]
+  },
+  {
+   "start": 4.58,
+   "end": 6.56,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic.",
+    "Preparing for the topic"
+   ]
+  },
+  {
+   "start": 8.82,
+   "end": 9.88,
+   "text": "Download.",
+   "texts": [
+    "Download.",
+    "Download"
+   ]
+  },
+  {
+   "start": 11.88,
+   "end": 12.74,
+   "text": "Banking!",
+   "texts": [
+    "Banking!",
+    "Banking"
+   ]
+  },
+  {
+   "start": 14.74,
+   "end": 15.68,
+   "text": "Video",
+   "texts": [
+    "Video"
+   ]
+  },
+  {
+   "start": 17.7,
+   "end": 18.66,
+   "text": "So show",
+   "texts": [
+    "So show",
+    "Social"
+   ]
+  },
+  {
+   "start": 20.68,
+   "end": 21.42,
+   "text": "Whatever.",
+   "texts": [
+    "Whatever.",
+    "Whatever"
+   ]
+  },
+  {
+   "start": 22.46,
+   "end": 23.26,
+   "text": "Whatever.",
+   "texts": [
+    "Whatever.",
+    "Whatever"
+   ]
+  },
+  {
+   "start": 25.42,
+   "end": 26.12,
+   "text": "Account",
+   "texts": [
+    "Account"
+   ]
+  },
+  {
+   "start": 28.14,
+   "end": 28.86,
+   "text": "Hate!",
+   "texts": [
+    "Hate!",
+    "Hate"
+   ]
+  },
+  {
+   "start": 30.88,
+   "end": 31.84,
+   "text": "Connection",
+   "texts": [
+    "Connection"
+   ]
+  },
+  {
+   "start": 33.84,
+   "end": 34.6,
+   "text": "Chess.",
+   "texts": [
+    "Chess.",
+    "Chess"
+   ]
+  },
+  {
+   "start": 36.62,
+   "end": 37.48,
+   "text": "Steel",
+   "texts": [
+    "Steel"
+   ]
+  },
+  {
+   "start": 41.48,
+   "end": 43.52,
+   "text": "Exploring the topic.",
+   "texts": [
+    "Exploring the topic.",
+    "Exploring the topic"
+   ]
+  },
+  {
+   "start": 45.56,
+   "end": 46.88,
+   "text": "Disadvantage",
+   "texts": [
+    "Disadvantage"
+   ]
+  },
+  {
+   "start": 47.9,
+   "end": 49.24,
+   "text": "Disadvantage",
+   "texts": [
+    "Disadvantage"
+   ]
+  },
+  {
+   "start": 51.26,
+   "end": 52.24,
+   "text": "Virus",
+   "texts": [
+    "Virus",
+    "virus"
+   ]
+  },
+  {
+   "start": 54.24,
+   "end": 54.9,
+   "text": "Way!",
+   "texts": [
+    "Way!",
+    "way"
+   ]
+  },
+  {
+   "start": 56.94,
+   "end": 57.56,
+   "text": "TON!",
+   "texts": [
+    "TON!",
+    "ton"
+   ]
+  },
+  {
+   "start": 59.6,
+   "end": 60.52,
+   "text": "Powerful.",
+   "texts": [
+    "Powerful.",
+    "powerful"
+   ]
+  },
+  {
+   "start": 61.52,
+   "end": 62.46,
+   "text": "Powerful.",
+   "texts": [
+    "Powerful.",
+    "powerful"
+   ]
+  },
+  {
+   "start": 64.48,
+   "end": 64.74,
+   "text": "Desktop",
+   "texts": [
+    "Desktop"
+   ]
+  },
+  {
+   "start": 64.92,
+   "end": 65.2,
+   "text": "desktop.",
+   "texts": [
+    "desktop.",
+    "desktop"
+   ]
+  },
+  {
+   "start": 66.42,
+   "end": 66.72,
+   "text": "Desk top",
+   "texts": [
+    "Desk top"
+   ]
+  },
+  {
+   "start": 66.9,
+   "end": 67.26,
+   "text": "desktop",
+   "texts": [
+    "desktop"
+   ]
+  },
+  {
+   "start": 69.46,
+   "end": 69.84,
+   "text": "LAP!",
+   "texts": [
+    "LAP!",
+    "lap"
+   ]
+  },
+  {
+   "start": 72.16,
+   "end": 73.28,
+   "text": "smartphone",
+   "texts": [
+    "smartphone"
+   ]
+  },
+  {
+   "start": 74.3,
+   "end": 75.4,
+   "text": "Smart phone.",
+   "texts": [
+    "Smart phone.",
+    "smartphone"
+   ]
+  },
+  {
+   "start": 77.38,
+   "end": 78.32,
+   "text": "Tablet.",
+   "texts": [
+    "Tablet.",
+    "tablet"
+   ]
+  },
+  {
+   "start": 80.34,
+   "end": 81.12,
+   "text": "Risk.",
+   "texts": [
+    "Risk."
+   ]
+  },
+  {
+   "start": 83.18,
+   "end": 84.14,
+   "text": "Password.",
+   "texts": [
+    "Password",
+    "Password."
+   ]
+  },
+  {
+   "start": 85.26,
+   "end": 86.16,
+   "text": "Password.",
+   "texts": [
+    "Password."
+   ]
+  },
+  {
+   "start": 88.26,
+   "end": 89.1,
+   "text": "Address.",
+   "texts": [
+    "Address."
+   ]
+  },
+  {
+   "start": 90.12,
+   "end": 91.04,
+   "text": "Address.",
+   "texts": [
+    "Address."
+   ]
+  },
+  {
+   "start": 93.06,
+   "end": 93.72,
+   "text": "Link.",
+   "texts": [
+    "Link."
+   ]
+  },
+  {
+   "start": 94.74,
+   "end": 95.1,
+   "text": "Click!",
+   "texts": [
+    "Click!"
+   ]
+  },
+  {
+   "start": 95.3,
+   "end": 95.46,
+   "text": "click.",
+   "texts": [
+    "click."
+   ]
+  },
+  {
+   "start": 97.48,
+   "end": 98.46,
+   "text": "Reply.",
+   "texts": [
+    "Reply."
+   ]
+  },
+  {
+   "start": 100.48,
+   "end": 100.74,
+   "text": "App.",
+   "texts": [
+    "app",
+    "App."
+   ]
+  },
+  {
+   "start": 102.06,
+   "end": 103.24,
+   "text": "Application.",
+   "texts": [
+    "Application",
+    "Application."
+   ]
+  },
+  {
+   "start": 105.26,
+   "end": 106.06,
+   "text": "partner",
+   "texts": [
+    "partner"
+   ]
+  },
+  {
+   "start": 107.08,
+   "end": 107.84,
+   "text": "Partner.",
+   "texts": [
+    "Partner.",
+    "partner"
+   ]
+  },
+  {
+   "start": 110.74,
+   "end": 111.54,
+   "text": "Male.",
+   "texts": [
+    "Male.",
+    "mail"
+   ]
+  },
+  {
+   "start": 113.48,
+   "end": 114.52,
+   "text": "Collection",
+   "texts": [
+    "Collection",
+    "collection"
+   ]
+  },
+  {
+   "start": 117.74,
+   "end": 119.62,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "developing the topic"
+   ]
+  },
+  {
+   "start": 121.66,
+   "end": 122.42,
+   "text": "Proper",
+   "texts": [
+    "Proper",
+    "proper"
+   ]
+  },
+  {
+   "start": 123.44,
+   "end": 124.18,
+   "text": "Proper.",
+   "texts": [
+    "Proper.",
+    "proper"
+   ]
+  },
+  {
+   "start": 126.2,
+   "end": 126.98,
+   "text": "Amazing!",
+   "texts": [
+    "Amazing!",
+    "amaze"
+   ]
+  },
+  {
+   "start": 129.16,
+   "end": 130.02,
+   "text": "latest",
+   "texts": [
+    "latest"
+   ]
+  },
+  {
+   "start": 134.22,
+   "end": 135.16,
+   "text": "Wrapping up the...",
+   "texts": [
+    "Wrapping up the...",
+    "Wrapping up"
+   ]
+  },
+  {
+   "start": 135.38,
+   "end": 136.08,
+   "text": "up for topic.",
+   "texts": [
+    "up for topic.",
+    "the topic"
+   ]
+  },
+  {
+   "start": 138.48,
+   "end": 139.3,
+   "text": "expert",
+   "texts": [
+    "expert",
+    "Expert"
+   ]
+  },
+  {
+   "start": 140.48,
+   "end": 141.28,
+   "text": "Expert",
+   "texts": [
+    "Expert"
+   ]
+  },
+  {
+   "start": 145.3,
+   "end": 145.86,
+   "text": "Product",
+   "texts": [
+    "Product"
+   ]
+  },
+  {
+   "start": 146.06,
+   "end": 146.24,
+   "text": "Duct.",
+   "texts": [
+    "Duct."
+   ]
+  },
+  {
+   "start": 147.24,
+   "end": 147.88,
+   "text": "Product Product",
+   "texts": [
+    "Product",
+    "Product Product"
+   ]
+  },
+  {
+   "start": 148.06,
+   "end": 148.24,
+   "text": "Good act.",
+   "texts": [
+    "Good act."
+   ]
+  },
+  {
+   "start": 150.26,
+   "end": 151.38,
+   "text": "Possibility",
+   "texts": [
+    "Possibility"
+   ]
+  },
+  {
+   "start": 152.38,
+   "end": 153.56,
+   "text": "Possibility",
+   "texts": [
+    "Possibility"
+   ]
+  },
+  {
+   "start": 155.58,
+   "end": 156.48,
+   "text": "Disappear.",
+   "texts": [
+    "Disappear.",
+    "disappear"
+   ]
+  },
+  {
+   "start": 157.52,
+   "end": 158.44,
+   "text": "Disappear.",
+   "texts": [
+    "Disappear.",
+    "disappear"
+   ]
+  },
+  {
+   "start": 160.52,
+   "end": 161.44,
+   "text": "Citizen",
+   "texts": [
+    "Citizen",
+    "citizen"
+   ]
+  },
+  {
+   "start": 163.46,
+   "end": 164.22,
+   "text": "Judge!",
+   "texts": [
+    "Judge!"
+   ]
+  },
+  {
+   "start": 166.28,
+   "end": 167.24,
+   "text": "safely",
+   "texts": [
+    "safely"
+   ]
+  },
+  {
+   "start": 169.24,
+   "end": 170.54,
+   "text": "Communication",
+   "texts": [
+    "Communication",
+    "communication"
+   ]
+  },
+  {
+   "start": 172.56,
+   "end": 173.46,
+   "text": "Airport",
+   "texts": [
+    "Airport"
+   ]
+  },
+  {
+   "start": 174.46,
+   "end": 175.32,
+   "text": "airport airport",
+   "texts": [
+    "Airport",
+    "airport airport"
+   ]
+  },
+  {
+   "start": 177.34,
+   "end": 178.22,
+   "text": "Cancel",
+   "texts": [
+    "Cancel",
+    "cancel"
+   ]
+  },
+  {
+   "start": 180.26,
+   "end": 181.2,
+   "text": "Mention.",
+   "texts": [
+    "Mention.",
+    "mention"
+   ]
+  },
+  {
+   "start": 183.22,
+   "end": 184.22,
+   "text": "What's full?",
+   "texts": [
+    "What's full?",
+    "watchful"
+   ]
+  },
+  {
+   "start": 185.24,
+   "end": 186.24,
+   "text": "Watchful!",
+   "texts": [
+    "Watchful!"
+   ]
+  },
+  {
+   "start": 188.3,
+   "end": 189.18,
+   "text": "watchful shoulder",
+   "texts": [
+    "Shoulder",
+    "watchful shoulder"
+   ]
+  }
+ ]
+}

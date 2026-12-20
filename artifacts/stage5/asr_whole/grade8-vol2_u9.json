@@ -1,0 +1,616 @@
+{
+ "book": "grade8-vol2",
+ "unit": 9,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 2.72,
+   "text": "Unit"
+  },
+  {
+   "start": 2.72,
+   "end": 4.4,
+   "text": "9"
+  },
+  {
+   "start": 4.4,
+   "end": 5.44,
+   "text": "Preparing"
+  },
+  {
+   "start": 5.44,
+   "end": 5.92,
+   "text": "for"
+  },
+  {
+   "start": 5.92,
+   "end": 6.18,
+   "text": "the"
+  },
+  {
+   "start": 6.18,
+   "end": 7.0,
+   "text": "topic"
+  },
+  {
+   "start": 8.1,
+   "end": 9.6,
+   "text": "Force"
+  },
+  {
+   "start": 9.6,
+   "end": 12.0,
+   "text": "Force"
+  },
+  {
+   "start": 15.22,
+   "end": 16.62,
+   "text": "Earthquake"
+  },
+  {
+   "start": 16.62,
+   "end": 17.32,
+   "text": "Earthquake"
+  },
+  {
+   "start": 19.48,
+   "end": 20.18,
+   "text": "Wildfire"
+  },
+  {
+   "start": 20.88,
+   "end": 22.46,
+   "text": "Typhoon"
+  },
+  {
+   "start": 22.46,
+   "end": 25.76,
+   "text": "Flood"
+  },
+  {
+   "start": 29.32,
+   "end": 30.72,
+   "text": "Snowstorm"
+  },
+  {
+   "start": 30.72,
+   "end": 32.12,
+   "text": "Snowstorm"
+  },
+  {
+   "start": 32.12,
+   "end": 33.18,
+   "text": "Heat"
+  },
+  {
+   "start": 33.18,
+   "end": 34.1,
+   "text": "wave"
+  },
+  {
+   "start": 38.04,
+   "end": 39.44,
+   "text": "Usual"
+  },
+  {
+   "start": 39.44,
+   "end": 40.84,
+   "text": "Usual"
+  },
+  {
+   "start": 40.84,
+   "end": 41.82,
+   "text": "Sudden"
+  },
+  {
+   "start": 41.82,
+   "end": 44.72,
+   "text": "Mix"
+  },
+  {
+   "start": 44.72,
+   "end": 47.06,
+   "text": "Hit"
+  },
+  {
+   "start": 50.04,
+   "end": 51.44,
+   "text": "Elsewhere"
+  },
+  {
+   "start": 51.44,
+   "end": 52.14,
+   "text": "Elsewhere"
+  },
+  {
+   "start": 52.14,
+   "end": 54.62,
+   "text": "Hello."
+  },
+  {
+   "start": 56.5,
+   "end": 57.18,
+   "text": "Burn."
+  },
+  {
+   "start": 60.84,
+   "end": 61.54,
+   "text": "Prevent."
+  },
+  {
+   "start": 74.1,
+   "end": 75.5,
+   "text": "Stuck."
+  },
+  {
+   "start": 79.56,
+   "end": 80.34,
+   "text": "Those."
+  },
+  {
+   "start": 83.56,
+   "end": 84.96,
+   "text": "Hurricane"
+  },
+  {
+   "start": 84.96,
+   "end": 86.36,
+   "text": "Hurricane"
+  },
+  {
+   "start": 86.36,
+   "end": 89.22,
+   "text": "Southern"
+  },
+  {
+   "start": 89.22,
+   "end": 91.12,
+   "text": "Southern"
+  },
+  {
+   "start": 91.12,
+   "end": 92.58,
+   "text": "God"
+  },
+  {
+   "start": 92.58,
+   "end": 95.78,
+   "text": "God"
+  },
+  {
+   "start": 95.78,
+   "end": 97.58,
+   "text": "Coastal"
+  },
+  {
+   "start": 97.58,
+   "end": 100.26,
+   "text": "Western"
+  },
+  {
+   "start": 100.26,
+   "end": 103.28,
+   "text": "Western"
+  },
+  {
+   "start": 103.28,
+   "end": 105.08,
+   "text": "Coast"
+  },
+  {
+   "start": 105.08,
+   "end": 108.78,
+   "text": "Bleed"
+  },
+  {
+   "start": 108.78,
+   "end": 112.2,
+   "text": "Badly"
+  },
+  {
+   "start": 112.2,
+   "end": 113.44,
+   "text": "Fear"
+  },
+  {
+   "start": 113.44,
+   "end": 116.3,
+   "text": "Fear"
+  },
+  {
+   "start": 116.3,
+   "end": 118.72,
+   "text": "Terrible"
+  },
+  {
+   "start": 119.68,
+   "end": 120.76,
+   "text": "Homeless"
+  },
+  {
+   "start": 120.76,
+   "end": 125.44,
+   "text": "Reasonable"
+  },
+  {
+   "start": 125.44,
+   "end": 128.66,
+   "text": "Exploring"
+  },
+  {
+   "start": 128.66,
+   "end": 131.38,
+   "text": "the"
+  },
+  {
+   "start": 131.38,
+   "end": 131.38,
+   "text": "topic"
+  },
+  {
+   "start": 131.38,
+   "end": 133.1,
+   "text": "umbrella"
+  },
+  {
+   "start": 133.1,
+   "end": 135.82,
+   "text": "harmful"
+  },
+  {
+   "start": 135.82,
+   "end": 139.06,
+   "text": "harmful"
+  },
+  {
+   "start": 139.06,
+   "end": 140.92,
+   "text": "insect"
+  },
+  {
+   "start": 140.92,
+   "end": 143.22,
+   "text": "deadly"
+  },
+  {
+   "start": 143.22,
+   "end": 146.82,
+   "text": "disease"
+  },
+  {
+   "start": 146.82,
+   "end": 150.04,
+   "text": "waterway"
+  },
+  {
+   "start": 150.04,
+   "end": 153.02,
+   "text": "waterway"
+  },
+  {
+   "start": 153.02,
+   "end": 154.08,
+   "text": "preparation"
+  },
+  {
+   "start": 154.08,
+   "end": 156.42,
+   "text": "glue"
+  },
+  {
+   "start": 160.3,
+   "end": 161.7,
+   "text": "tape"
+  },
+  {
+   "start": 161.7,
+   "end": 163.1,
+   "text": "flashlight"
+  },
+  {
+   "start": 163.1,
+   "end": 166.38,
+   "text": "within"
+  },
+  {
+   "start": 166.38,
+   "end": 169.04,
+   "text": "hide"
+  },
+  {
+   "start": 169.04,
+   "end": 171.88,
+   "text": "danger"
+  },
+  {
+   "start": 171.88,
+   "end": 174.48,
+   "text": "emergency"
+  },
+  {
+   "start": 174.48,
+   "end": 177.34,
+   "text": "emergency"
+  },
+  {
+   "start": 177.34,
+   "end": 179.88,
+   "text": "kit"
+  },
+  {
+   "start": 179.88,
+   "end": 181.58,
+   "text": "after"
+  },
+  {
+   "start": 181.58,
+   "end": 182.98,
+   "text": "shock"
+  },
+  {
+   "start": 182.98,
+   "end": 183.72,
+   "text": "after"
+  },
+  {
+   "start": 183.72,
+   "end": 184.78,
+   "text": "shock"
+  },
+  {
+   "start": 184.78,
+   "end": 187.46,
+   "text": "weather"
+  },
+  {
+   "start": 187.46,
+   "end": 190.62,
+   "text": "storm"
+  },
+  {
+   "start": 190.62,
+   "end": 193.92,
+   "text": "storm"
+  },
+  {
+   "start": 193.92,
+   "end": 195.24,
+   "text": "thunder"
+  },
+  {
+   "start": 195.24,
+   "end": 198.16,
+   "text": "lightning"
+  },
+  {
+   "start": 198.16,
+   "end": 201.46,
+   "text": "quake"
+  },
+  {
+   "start": 201.46,
+   "end": 203.7,
+   "text": "prevention"
+  },
+  {
+   "start": 203.7,
+   "end": 207.1,
+   "text": "perform"
+  },
+  {
+   "start": 207.1,
+   "end": 209.98,
+   "text": "perform"
+  },
+  {
+   "start": 209.98,
+   "end": 211.74,
+   "text": "November"
+  },
+  {
+   "start": 211.74,
+   "end": 215.86,
+   "text": "Superstorm"
+  },
+  {
+   "start": 215.86,
+   "end": 216.98,
+   "text": "Superstorm"
+  },
+  {
+   "start": 219.4,
+   "end": 220.1,
+   "text": "Hillside"
+  },
+  {
+   "start": 221.94,
+   "end": 223.34,
+   "text": "Roof"
+  },
+  {
+   "start": 226.4,
+   "end": 227.8,
+   "text": "Painful"
+  },
+  {
+   "start": 228.98,
+   "end": 230.56,
+   "text": "Developing"
+  },
+  {
+   "start": 230.56,
+   "end": 233.38,
+   "text": "the"
+  },
+  {
+   "start": 233.38,
+   "end": 233.38,
+   "text": "topic"
+  },
+  {
+   "start": 233.38,
+   "end": 234.76,
+   "text": "Clothing"
+  },
+  {
+   "start": 235.98,
+   "end": 237.3,
+   "text": "Limit"
+  },
+  {
+   "start": 240.9,
+   "end": 242.3,
+   "text": "outdoor"
+  },
+  {
+   "start": 242.3,
+   "end": 243.7,
+   "text": "fog"
+  },
+  {
+   "start": 243.7,
+   "end": 245.22,
+   "text": "fog"
+  },
+  {
+   "start": 245.22,
+   "end": 248.82,
+   "text": "rainstorm"
+  },
+  {
+   "start": 248.82,
+   "end": 250.86,
+   "text": "rainstorm"
+  },
+  {
+   "start": 250.86,
+   "end": 253.4,
+   "text": "ahead"
+  },
+  {
+   "start": 253.4,
+   "end": 255.96,
+   "text": "passage"
+  },
+  {
+   "start": 255.96,
+   "end": 259.44,
+   "text": "poor"
+  },
+  {
+   "start": 259.44,
+   "end": 260.9,
+   "text": "pale"
+  },
+  {
+   "start": 264.28,
+   "end": 265.68,
+   "text": "Rapping"
+  },
+  {
+   "start": 265.68,
+   "end": 266.16,
+   "text": "up"
+  },
+  {
+   "start": 266.16,
+   "end": 266.52,
+   "text": "the"
+  },
+  {
+   "start": 266.52,
+   "end": 268.24,
+   "text": "topic"
+  },
+  {
+   "start": 268.24,
+   "end": 269.86,
+   "text": "Tower"
+  },
+  {
+   "start": 271.58,
+   "end": 272.98,
+   "text": "Call"
+  },
+  {
+   "start": 273.9,
+   "end": 275.56,
+   "text": "Global"
+  },
+  {
+   "start": 277.24,
+   "end": 278.64,
+   "text": "Nose"
+  },
+  {
+   "start": 280.42,
+   "end": 281.82,
+   "text": "Mouth"
+  },
+  {
+   "start": 283.56,
+   "end": 284.96,
+   "text": "Terribly"
+  },
+  {
+   "start": 285.9,
+   "end": 286.98,
+   "text": "Several"
+  },
+  {
+   "start": 290.86,
+   "end": 292.26,
+   "text": "Recent"
+  },
+  {
+   "start": 292.26,
+   "end": 293.66,
+   "text": "Seriously"
+  },
+  {
+   "start": 293.66,
+   "end": 296.5,
+   "text": "Seriously"
+  },
+  {
+   "start": 297.3,
+   "end": 299.2,
+   "text": "Injured"
+  },
+  {
+   "start": 299.2,
+   "end": 301.94,
+   "text": "Injured"
+  },
+  {
+   "start": 301.94,
+   "end": 304.82,
+   "text": "Physically"
+  },
+  {
+   "start": 306.74,
+   "end": 308.14,
+   "text": "Scared"
+  },
+  {
+   "start": 311.96,
+   "end": 313.36,
+   "text": "helpless"
+  },
+  {
+   "start": 313.36,
+   "end": 314.76,
+   "text": "normal"
+  },
+  {
+   "start": 314.76,
+   "end": 316.7,
+   "text": "normal"
+  },
+  {
+   "start": 317.62,
+   "end": 318.8,
+   "text": "none"
+  }
+ ]
+}

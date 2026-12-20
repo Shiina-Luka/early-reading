@@ -1,0 +1,298 @@
+{
+  "apk": {
+    "bytes": 154148695,
+    "sha256": "e87bdd2e4c0d52b8af3397cc40d64d8b7d122ac03fcda2c66b8d56e91db5b6db"
+  },
+  "checks": [
+    {
+      "id": "A1",
+      "ok": true,
+      "evidence": "Performing Streamed Install\r\nSuccess"
+    },
+    {
+      "id": "A2",
+      "ok": true,
+      "evidence": [
+        "grade7-vol1",
+        "grade7-vol2",
+        "grade8-vol1",
+        "grade8-vol2",
+        "grade9-vol1"
+      ]
+    },
+    {
+      "id": "A3",
+      "ok": true,
+      "evidence": [
+        "grade7-vol1:603/6",
+        "grade7-vol2:423/6",
+        "grade8-vol1:525/6",
+        "grade8-vol2:399/6",
+        "grade9-vol1:263/6"
+      ]
+    },
+    {
+      "id": "A4",
+      "ok": true,
+      "evidence": {
+        "1": "https://localhost/packs/grade7-vol1/audio/unit1.mp3",
+        "2": "https://localhost/packs/grade7-vol1/audio/unit2.mp3",
+        "3": "https://localhost/packs/grade7-vol1/audio/unit3.mp3",
+        "4": "https://localhost/packs/grade7-vol1/audio/unit4.mp3",
+        "5": "https://localhost/packs/grade7-vol1/audio/unit5.mp3",
+        "6": "https://localhost/packs/grade7-vol1/audio/unit6.mp3"
+      }
+    },
+    {
+      "id": "A5",
+      "ok": true,
+      "evidence": {
+        "e2e": false,
+        "testHook": "undefined"
+      }
+    },
+    {
+      "id": "A6",
+      "ok": true,
+      "evidence": [
+        "grade7-vol1:--",
+        "grade7-vol2:--",
+        "grade8-vol1:--",
+        "grade8-vol2:--",
+        "grade9-vol1:AO"
+      ]
+    },
+    {
+      "id": "A7",
+      "ok": true,
+      "evidence": {
+        "firstWord": "leisure",
+        "pageInfo": "第 1 / 263 词",
+        "title": "九年级上册 · Unit 1–6 · 早读跟读词汇",
+        "sub": "新仁爱英语 九年级上册（2026秋） · Unit 1–6 · 共 263 词"
+      }
+    },
+    {
+      "id": "A8",
+      "ok": true,
+      "evidence": [
+        "all:全部单元603 词 · 顺序跟读",
+        "1:Unit 1Let's Be Friends! · 139 词",
+        "2:Unit 2Meet My Family! · 110 词",
+        "3:Unit 3Our Colorful School Life · 110 词",
+        "4:Unit 4Fun in the Sun! · 77 词",
+        "5:Unit 5Love Mother Nature! · 82 词",
+        "6:Unit 6Celebrating the Big Days · 85 词"
+      ]
+    },
+    {
+      "id": "A9",
+      "ok": true,
+      "evidence": {
+        "title": "七年级上册 · Unit 1–6 · 早读跟读词汇",
+        "brand": "早读跟读 · 七年级上册英语词汇",
+        "sub": "新仁爱英语 七年级上册（2024课标） · Unit 1–6 · 共 603 词",
+        "pageInfo": "第 1 / 603 词",
+        "result": "共 603 词 · 当前 603 词",
+        "firstWord": "let",
+        "stored": "{\"theme\":\"light\",\"scale\":1,\"perPage\":1,\"mode\":\"page\",\"speedIdx\":2,\"playmode\":1,\"wordGap\":0,\"book\":\"grade7-vol1\",\"sidebarCollapsed\":true}"
+      }
+    },
+    {
+      "id": "A10",
+      "ok": true,
+      "evidence": {
+        "url": "https://localhost/packs/grade7-vol1/audio/unit1.mp3",
+        "responses": [
+          {
+            "url": "https://localhost/packs/grade7-vol1/audio/unit1.mp3",
+            "status": 206
+          }
+        ]
+      }
+    }
+  ],
+  "passed": true,
+  "device": {
+    "model": "Android SDK built for x86_64",
+    "android": "11",
+    "webview": "Current WebView package (name, version): (com.android.webview, 83.0.4103.120)"
+  },
+  "install": "Performing Streamed Install\r\nSuccess",
+  "bootstrap": {
+    "e2e": false,
+    "testHook": "undefined",
+    "books": [
+      {
+        "id": "grade7-vol1",
+        "grade": 7,
+        "volume": "上册",
+        "words": 603,
+        "units": 6,
+        "urls": {
+          "1": "https://localhost/packs/grade7-vol1/audio/unit1.mp3",
+          "2": "https://localhost/packs/grade7-vol1/audio/unit2.mp3",
+          "3": "https://localhost/packs/grade7-vol1/audio/unit3.mp3",
+          "4": "https://localhost/packs/grade7-vol1/audio/unit4.mp3",
+          "5": "https://localhost/packs/grade7-vol1/audio/unit5.mp3",
+          "6": "https://localhost/packs/grade7-vol1/audio/unit6.mp3"
+        },
+        "firstWord": "let"
+      },
+      {
+        "id": "grade7-vol2",
+        "grade": 7,
+        "volume": "下册",
+        "words": 423,
+        "units": 6,
+        "urls": {
+          "7": "https://localhost/packs/grade7-vol2/audio/unit7.mp3",
+          "8": "https://localhost/packs/grade7-vol2/audio/unit8.mp3",
+          "9": "https://localhost/packs/grade7-vol2/audio/unit9.mp3",
+          "10": "https://localhost/packs/grade7-vol2/audio/unit10.mp3",
+          "11": "https://localhost/packs/grade7-vol2/audio/unit11.mp3",
+          "12": "https://localhost/packs/grade7-vol2/audio/unit12.mp3"
+        },
+        "firstWord": "smart"
+      },
+      {
+        "id": "grade8-vol1",
+        "grade": 8,
+        "volume": "上册",
+        "words": 525,
+        "units": 6,
+        "urls": {
+          "1": "https://localhost/packs/grade8-vol1/audio/unit1.mp3",
+          "2": "https://localhost/packs/grade8-vol1/audio/unit2.mp3",
+          "3": "https://localhost/packs/grade8-vol1/audio/unit3.mp3",
+          "4": "https://localhost/packs/grade8-vol1/audio/unit4.mp3",
+          "5": "https://localhost/packs/grade8-vol1/audio/unit5.mp3",
+          "6": "https://localhost/packs/grade8-vol1/audio/unit6.mp3"
+        },
+        "firstWord": "director"
+      },
+      {
+        "id": "grade8-vol2",
+        "grade": 8,
+        "volume": "下册",
+        "words": 399,
+        "units": 6,
+        "urls": {
+          "7": "https://localhost/packs/grade8-vol2/audio/unit7.mp3",
+          "8": "https://localhost/packs/grade8-vol2/audio/unit8.mp3",
+          "9": "https://localhost/packs/grade8-vol2/audio/unit9.mp3",
+          "10": "https://localhost/packs/grade8-vol2/audio/unit10.mp3",
+          "11": "https://localhost/packs/grade8-vol2/audio/unit11.mp3",
+          "12": "https://localhost/packs/grade8-vol2/audio/unit12.mp3"
+        },
+        "firstWord": "learner"
+      },
+      {
+        "id": "grade9-vol1",
+        "grade": 9,
+        "volume": "上册",
+        "words": 263,
+        "units": 6,
+        "urls": {
+          "1": "https://localhost/packs/grade9-vol1/audio/unit1.mp3",
+          "2": "https://localhost/packs/grade9-vol1/audio/unit2.mp3",
+          "3": "https://localhost/packs/grade9-vol1/audio/unit3.mp3",
+          "4": "https://localhost/packs/grade9-vol1/audio/unit4.mp3",
+          "5": "https://localhost/packs/grade9-vol1/audio/unit5.mp3",
+          "6": "https://localhost/packs/grade9-vol1/audio/unit6.mp3"
+        },
+        "firstWord": "leisure"
+      }
+    ]
+  },
+  "initialDom": {
+    "title": "九年级上册 · Unit 1–6 · 早读跟读词汇",
+    "brand": "早读跟读 · 九年级上册英语词汇",
+    "sub": "新仁爱英语 九年级上册（2026秋） · Unit 1–6 · 共 263 词",
+    "groups": [
+      {
+        "id": "grade7-vol1",
+        "active": false,
+        "open": false,
+        "name": "七年级上册",
+        "count": "603 词",
+        "caret": "▸",
+        "units": []
+      },
+      {
+        "id": "grade7-vol2",
+        "active": false,
+        "open": false,
+        "name": "七年级下册",
+        "count": "423 词",
+        "caret": "▸",
+        "units": []
+      },
+      {
+        "id": "grade8-vol1",
+        "active": false,
+        "open": false,
+        "name": "八年级上册",
+        "count": "525 词",
+        "caret": "▸",
+        "units": []
+      },
+      {
+        "id": "grade8-vol2",
+        "active": false,
+        "open": false,
+        "name": "八年级下册",
+        "count": "399 词",
+        "caret": "▸",
+        "units": []
+      },
+      {
+        "id": "grade9-vol1",
+        "active": true,
+        "open": true,
+        "name": "九年级上册",
+        "count": "263 词",
+        "caret": "▾",
+        "units": [
+          "all",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ],
+    "firstWord": "leisure",
+    "pageInfo": "第 1 / 263 词"
+  },
+  "grade7Units": [
+    "all:全部单元603 词 · 顺序跟读",
+    "1:Unit 1Let's Be Friends! · 139 词",
+    "2:Unit 2Meet My Family! · 110 词",
+    "3:Unit 3Our Colorful School Life · 110 词",
+    "4:Unit 4Fun in the Sun! · 77 词",
+    "5:Unit 5Love Mother Nature! · 82 词",
+    "6:Unit 6Celebrating the Big Days · 85 词"
+  ],
+  "grade7Dom": {
+    "title": "七年级上册 · Unit 1–6 · 早读跟读词汇",
+    "brand": "早读跟读 · 七年级上册英语词汇",
+    "sub": "新仁爱英语 七年级上册（2024课标） · Unit 1–6 · 共 603 词",
+    "pageInfo": "第 1 / 603 词",
+    "result": "共 603 词 · 当前 603 词",
+    "firstWord": "let",
+    "stored": "{\"theme\":\"light\",\"scale\":1,\"perPage\":1,\"mode\":\"page\",\"speedIdx\":2,\"playmode\":1,\"wordGap\":0,\"book\":\"grade7-vol1\",\"sidebarCollapsed\":true}"
+  },
+  "played": {
+    "url": "https://localhost/packs/grade7-vol1/audio/unit1.mp3",
+    "responses": [
+      {
+        "url": "https://localhost/packs/grade7-vol1/audio/unit1.mp3",
+        "status": 206
+      }
+    ]
+  },
+  "logcatErrors": "--------- beginning of system\r\n--------- beginning of main\r\n--------- beginning of kernel\r\n12-20 12:39:43.673  2418  2418 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/com.classroom.earlyreading/cache/WebView/Crashpad: No such file or directory (2)\r\n12-20 12:39:43.822  2418  2488 E chromium: [ERROR:gl_surface_egl.cc(549)] eglChooseConfig failed with error EGL_SUCCESS\r\n12-20 12:39:43.841  2418  2488 E chromium: [ERROR:gl_surface_egl.cc(549)] eglChooseConfig failed with error EGL_SUCCESS"
+}

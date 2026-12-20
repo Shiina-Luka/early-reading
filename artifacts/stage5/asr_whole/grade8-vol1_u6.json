@@ -1,0 +1,431 @@
+{
+ "book": "grade8-vol1",
+ "unit": 6,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.88,
+   "text": "Unit"
+  },
+  {
+   "start": 0.88,
+   "end": 2.08,
+   "text": "6"
+  },
+  {
+   "start": 2.08,
+   "end": 3.92,
+   "text": "Preparing"
+  },
+  {
+   "start": 3.92,
+   "end": 4.42,
+   "text": "for"
+  },
+  {
+   "start": 4.42,
+   "end": 4.7,
+   "text": "the"
+  },
+  {
+   "start": 4.7,
+   "end": 6.8,
+   "text": "topic"
+  },
+  {
+   "start": 6.8,
+   "end": 8.52,
+   "text": "Beyond"
+  },
+  {
+   "start": 12.14,
+   "end": 13.54,
+   "text": "Universe"
+  },
+  {
+   "start": 13.54,
+   "end": 14.94,
+   "text": "Rocket"
+  },
+  {
+   "start": 14.94,
+   "end": 17.9,
+   "text": "Satellite"
+  },
+  {
+   "start": 21.64,
+   "end": 23.04,
+   "text": "Object"
+  },
+  {
+   "start": 23.04,
+   "end": 24.44,
+   "text": "Solar"
+  },
+  {
+   "start": 24.44,
+   "end": 27.88,
+   "text": "Warmth"
+  },
+  {
+   "start": 27.88,
+   "end": 29.08,
+   "text": "man"
+  },
+  {
+   "start": 29.08,
+   "end": 31.44,
+   "text": "-made"
+  },
+  {
+   "start": 31.44,
+   "end": 33.38,
+   "text": "surface"
+  },
+  {
+   "start": 33.38,
+   "end": 36.6,
+   "text": "degree"
+  },
+  {
+   "start": 36.6,
+   "end": 38.7,
+   "text": "Celsius"
+  },
+  {
+   "start": 42.7,
+   "end": 44.1,
+   "text": "electricity"
+  },
+  {
+   "start": 44.1,
+   "end": 45.5,
+   "text": "heat"
+  },
+  {
+   "start": 45.5,
+   "end": 48.0,
+   "text": "spoon"
+  },
+  {
+   "start": 48.0,
+   "end": 50.34,
+   "text": "telescope"
+  },
+  {
+   "start": 50.34,
+   "end": 53.48,
+   "text": "appear"
+  },
+  {
+   "start": 53.48,
+   "end": 56.02,
+   "text": "HA"
+  },
+  {
+   "start": 56.02,
+   "end": 58.96,
+   "text": "Daytime"
+  },
+  {
+   "start": 58.96,
+   "end": 60.38,
+   "text": "Exploring"
+  },
+  {
+   "start": 60.38,
+   "end": 60.7,
+   "text": "the"
+  },
+  {
+   "start": 60.7,
+   "end": 62.82,
+   "text": "topic"
+  },
+  {
+   "start": 62.82,
+   "end": 65.56,
+   "text": "Diameter"
+  },
+  {
+   "start": 65.56,
+   "end": 69.08,
+   "text": "Asteroid"
+  },
+  {
+   "start": 69.08,
+   "end": 69.78,
+   "text": "Belt"
+  },
+  {
+   "start": 73.06,
+   "end": 74.46,
+   "text": "Separate"
+  },
+  {
+   "start": 74.46,
+   "end": 75.86,
+   "text": "Inner"
+  },
+  {
+   "start": 75.86,
+   "end": 78.26,
+   "text": "outer"
+  },
+  {
+   "start": 78.26,
+   "end": 81.7,
+   "text": "mercury"
+  },
+  {
+   "start": 81.7,
+   "end": 85.88,
+   "text": "venous"
+  },
+  {
+   "start": 85.88,
+   "end": 87.34,
+   "text": "mars"
+  },
+  {
+   "start": 87.34,
+   "end": 90.32,
+   "text": "include"
+  },
+  {
+   "start": 91.62,
+   "end": 92.72,
+   "text": "Jupiter"
+  },
+  {
+   "start": 92.72,
+   "end": 95.62,
+   "text": "Saturn"
+  },
+  {
+   "start": 95.62,
+   "end": 100.14,
+   "text": "Uranus"
+  },
+  {
+   "start": 100.14,
+   "end": 101.52,
+   "text": "Neptune"
+  },
+  {
+   "start": 101.52,
+   "end": 103.98,
+   "text": "rock"
+  },
+  {
+   "start": 103.98,
+   "end": 106.48,
+   "text": "gas"
+  },
+  {
+   "start": 106.48,
+   "end": 109.62,
+   "text": "inside"
+  },
+  {
+   "start": 109.62,
+   "end": 112.52,
+   "text": "least"
+  },
+  {
+   "start": 112.52,
+   "end": 116.04,
+   "text": "power"
+  },
+  {
+   "start": 116.04,
+   "end": 117.92,
+   "text": "mainly"
+  },
+  {
+   "start": 117.92,
+   "end": 121.24,
+   "text": "neither"
+  },
+  {
+   "start": 121.98,
+   "end": 123.14,
+   "text": "neither"
+  },
+  {
+   "start": 123.14,
+   "end": 126.14,
+   "text": "nor"
+  },
+  {
+   "start": 126.14,
+   "end": 129.16,
+   "text": "distance"
+  },
+  {
+   "start": 133.52,
+   "end": 134.92,
+   "text": "Minus"
+  },
+  {
+   "start": 134.92,
+   "end": 136.32,
+   "text": "Survive"
+  },
+  {
+   "start": 137.92,
+   "end": 139.32,
+   "text": "Alive"
+  },
+  {
+   "start": 141.78,
+   "end": 143.18,
+   "text": "Responsibility"
+  },
+  {
+   "start": 144.16,
+   "end": 145.86,
+   "text": "Related"
+  },
+  {
+   "start": 147.96,
+   "end": 149.36,
+   "text": "Exploration"
+  },
+  {
+   "start": 151.16,
+   "end": 152.56,
+   "text": "Development"
+  },
+  {
+   "start": 153.16,
+   "end": 154.8,
+   "text": "Industry"
+  },
+  {
+   "start": 154.8,
+   "end": 157.0,
+   "text": "Fill"
+  },
+  {
+   "start": 158.46,
+   "end": 159.86,
+   "text": "Do"
+  },
+  {
+   "start": 161.5,
+   "end": 162.9,
+   "text": "Death"
+  },
+  {
+   "start": 162.9,
+   "end": 165.2,
+   "text": "Valley"
+  },
+  {
+   "start": 168.7,
+   "end": 169.4,
+   "text": "Rainfall"
+  },
+  {
+   "start": 170.22,
+   "end": 171.62,
+   "text": "Low"
+  },
+  {
+   "start": 171.62,
+   "end": 173.72,
+   "text": "Developing"
+  },
+  {
+   "start": 173.72,
+   "end": 176.1,
+   "text": "the"
+  },
+  {
+   "start": 176.1,
+   "end": 176.1,
+   "text": "topic"
+  },
+  {
+   "start": 176.1,
+   "end": 177.38,
+   "text": "Rise"
+  },
+  {
+   "start": 180.2,
+   "end": 181.6,
+   "text": "Spacecraft"
+  },
+  {
+   "start": 181.6,
+   "end": 184.06,
+   "text": "Although"
+  },
+  {
+   "start": 184.06,
+   "end": 186.66,
+   "text": "Common"
+  },
+  {
+   "start": 186.66,
+   "end": 188.82,
+   "text": "Wrapping"
+  },
+  {
+   "start": 188.82,
+   "end": 189.2,
+   "text": "Up"
+  },
+  {
+   "start": 189.2,
+   "end": 189.48,
+   "text": "The"
+  },
+  {
+   "start": 189.48,
+   "end": 191.14,
+   "text": "Topic"
+  },
+  {
+   "start": 191.14,
+   "end": 193.08,
+   "text": "File"
+  },
+  {
+   "start": 193.08,
+   "end": 196.16,
+   "text": "Born"
+  },
+  {
+   "start": 198.68,
+   "end": 200.08,
+   "text": "Publish"
+  },
+  {
+   "start": 202.4,
+   "end": 203.8,
+   "text": "Prove"
+  },
+  {
+   "start": 203.8,
+   "end": 205.2,
+   "text": "Strange"
+  },
+  {
+   "start": 205.2,
+   "end": 207.68,
+   "text": "Comet"
+  },
+  {
+   "start": 207.68,
+   "end": 212.16,
+   "text": "Snowball"
+  },
+  {
+   "start": 212.16,
+   "end": 213.92,
+   "text": "Pluto"
+  }
+ ]
+}

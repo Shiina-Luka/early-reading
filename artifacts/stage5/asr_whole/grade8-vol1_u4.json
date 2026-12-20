@@ -1,0 +1,526 @@
+{
+ "book": "grade8-vol1",
+ "unit": 4,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.9,
+   "text": "Unit"
+  },
+  {
+   "start": 0.9,
+   "end": 2.3,
+   "text": "4"
+  },
+  {
+   "start": 2.3,
+   "end": 3.54,
+   "text": "Preparing"
+  },
+  {
+   "start": 3.54,
+   "end": 4.06,
+   "text": "for"
+  },
+  {
+   "start": 4.06,
+   "end": 4.36,
+   "text": "the"
+  },
+  {
+   "start": 4.36,
+   "end": 5.1,
+   "text": "topic"
+  },
+  {
+   "start": 6.72,
+   "end": 8.12,
+   "text": "Vision"
+  },
+  {
+   "start": 10.04,
+   "end": 11.44,
+   "text": "Hearing"
+  },
+  {
+   "start": 13.06,
+   "end": 13.76,
+   "text": "Touch"
+  },
+  {
+   "start": 15.46,
+   "end": 16.86,
+   "text": "Soft"
+  },
+  {
+   "start": 18.74,
+   "end": 19.44,
+   "text": "Calm"
+  },
+  {
+   "start": 21.36,
+   "end": 22.06,
+   "text": "Full"
+  },
+  {
+   "start": 24.2,
+   "end": 24.9,
+   "text": "Regret"
+  },
+  {
+   "start": 26.4,
+   "end": 27.46,
+   "text": "Breath"
+  },
+  {
+   "start": 30.8,
+   "end": 32.2,
+   "text": "upset"
+  },
+  {
+   "start": 32.2,
+   "end": 33.6,
+   "text": "nervous"
+  },
+  {
+   "start": 33.6,
+   "end": 37.08,
+   "text": "sense"
+  },
+  {
+   "start": 37.08,
+   "end": 40.0,
+   "text": "flu"
+  },
+  {
+   "start": 41.02,
+   "end": 42.06,
+   "text": "Chinatown"
+  },
+  {
+   "start": 42.06,
+   "end": 46.42,
+   "text": "firework"
+  },
+  {
+   "start": 46.42,
+   "end": 49.18,
+   "text": "keeper"
+  },
+  {
+   "start": 49.18,
+   "end": 51.36,
+   "text": "Lonely"
+  },
+  {
+   "start": 51.36,
+   "end": 54.82,
+   "text": "Push"
+  },
+  {
+   "start": 54.82,
+   "end": 57.08,
+   "text": "Snake"
+  },
+  {
+   "start": 58.66,
+   "end": 59.36,
+   "text": "Miss"
+  },
+  {
+   "start": 59.36,
+   "end": 61.86,
+   "text": "Recommend"
+  },
+  {
+   "start": 61.86,
+   "end": 63.86,
+   "text": "Exploring"
+  },
+  {
+   "start": 63.86,
+   "end": 64.2,
+   "text": "the"
+  },
+  {
+   "start": 64.2,
+   "end": 66.58,
+   "text": "topic"
+  },
+  {
+   "start": 66.58,
+   "end": 67.66,
+   "text": "Laugh"
+  },
+  {
+   "start": 67.66,
+   "end": 71.36,
+   "text": "Happily"
+  },
+  {
+   "start": 71.36,
+   "end": 73.18,
+   "text": "Period"
+  },
+  {
+   "start": 77.78,
+   "end": 79.18,
+   "text": "Stage"
+  },
+  {
+   "start": 79.18,
+   "end": 80.58,
+   "text": "Teenage"
+  },
+  {
+   "start": 80.58,
+   "end": 81.9,
+   "text": "Purpose"
+  },
+  {
+   "start": 81.9,
+   "end": 83.96,
+   "text": "Teenager"
+  },
+  {
+   "start": 86.38,
+   "end": 87.78,
+   "text": "Reach"
+  },
+  {
+   "start": 87.78,
+   "end": 89.18,
+   "text": "Adult"
+  },
+  {
+   "start": 89.18,
+   "end": 91.24,
+   "text": "Adult"
+  },
+  {
+   "start": 91.24,
+   "end": 94.1,
+   "text": "Height"
+  },
+  {
+   "start": 96.4,
+   "end": 97.8,
+   "text": "Hair"
+  },
+  {
+   "start": 97.8,
+   "end": 99.2,
+   "text": "Certain"
+  },
+  {
+   "start": 99.2,
+   "end": 101.42,
+   "text": "Area"
+  },
+  {
+   "start": 107.16,
+   "end": 108.56,
+   "text": "Pain"
+  },
+  {
+   "start": 108.56,
+   "end": 109.96,
+   "text": "Schoolwork"
+  },
+  {
+   "start": 109.96,
+   "end": 111.42,
+   "text": "Stress"
+  },
+  {
+   "start": 114.84,
+   "end": 116.24,
+   "text": "Pressure"
+  },
+  {
+   "start": 116.24,
+   "end": 117.64,
+   "text": "Deal"
+  },
+  {
+   "start": 117.64,
+   "end": 119.18,
+   "text": "Firstly"
+  },
+  {
+   "start": 126.56,
+   "end": 127.96,
+   "text": "Compar…"
+  },
+  {
+   "start": 127.96,
+   "end": 129.36,
+   "text": "shine…"
+  },
+  {
+   "start": 129.36,
+   "end": 132.98,
+   "text": "discover…"
+  },
+  {
+   "start": 132.98,
+   "end": 134.26,
+   "text": "memory…"
+  },
+  {
+   "start": 134.26,
+   "end": 137.08,
+   "text": "junior…"
+  },
+  {
+   "start": 137.08,
+   "end": 137.54,
+   "text": "junior"
+  },
+  {
+   "start": 137.54,
+   "end": 138.08,
+   "text": "high"
+  },
+  {
+   "start": 138.08,
+   "end": 140.32,
+   "text": "school"
+  },
+  {
+   "start": 140.32,
+   "end": 143.04,
+   "text": "Trouble"
+  },
+  {
+   "start": 144.76,
+   "end": 146.16,
+   "text": "Email"
+  },
+  {
+   "start": 147.64,
+   "end": 149.04,
+   "text": "Detail"
+  },
+  {
+   "start": 151.0,
+   "end": 152.4,
+   "text": "Advise"
+  },
+  {
+   "start": 153.32,
+   "end": 155.2,
+   "text": "Congratulations"
+  },
+  {
+   "start": 157.02,
+   "end": 158.42,
+   "text": "Disappointed"
+  },
+  {
+   "start": 159.82,
+   "end": 161.22,
+   "text": "Honest"
+  },
+  {
+   "start": 162.62,
+   "end": 164.02,
+   "text": "Gather"
+  },
+  {
+   "start": 164.02,
+   "end": 165.98,
+   "text": "Courage"
+  },
+  {
+   "start": 165.98,
+   "end": 168.66,
+   "text": "spare"
+  },
+  {
+   "start": 168.66,
+   "end": 172.0,
+   "text": "boss"
+  },
+  {
+   "start": 172.0,
+   "end": 174.1,
+   "text": "careless"
+  },
+  {
+   "start": 174.1,
+   "end": 177.48,
+   "text": "joy"
+  },
+  {
+   "start": 177.48,
+   "end": 180.44,
+   "text": "comfortable"
+  },
+  {
+   "start": 182.16,
+   "end": 183.56,
+   "text": "Smoke"
+  },
+  {
+   "start": 185.74,
+   "end": 187.14,
+   "text": "Youth"
+  },
+  {
+   "start": 188.7,
+   "end": 190.1,
+   "text": "Might"
+  },
+  {
+   "start": 192.06,
+   "end": 193.46,
+   "text": "Bathroom"
+  },
+  {
+   "start": 194.14,
+   "end": 195.96,
+   "text": "Jog"
+  },
+  {
+   "start": 195.96,
+   "end": 197.7,
+   "text": "Postcard"
+  },
+  {
+   "start": 198.24,
+   "end": 199.1,
+   "text": "Developing"
+  },
+  {
+   "start": 199.1,
+   "end": 201.74,
+   "text": "the"
+  },
+  {
+   "start": 201.74,
+   "end": 201.74,
+   "text": "topic"
+  },
+  {
+   "start": 201.74,
+   "end": 202.9,
+   "text": "Band"
+  },
+  {
+   "start": 204.7,
+   "end": 205.4,
+   "text": "Ticket"
+  },
+  {
+   "start": 207.36,
+   "end": 208.06,
+   "text": "Crazy"
+  },
+  {
+   "start": 211.96,
+   "end": 213.36,
+   "text": "surprised"
+  },
+  {
+   "start": 213.36,
+   "end": 214.76,
+   "text": "gain"
+  },
+  {
+   "start": 214.76,
+   "end": 217.6,
+   "text": "argue"
+  },
+  {
+   "start": 217.6,
+   "end": 219.92,
+   "text": "luckily"
+  },
+  {
+   "start": 219.92,
+   "end": 222.42,
+   "text": "notice"
+  },
+  {
+   "start": 222.42,
+   "end": 224.68,
+   "text": "relationship"
+  },
+  {
+   "start": 224.68,
+   "end": 226.84,
+   "text": "except"
+  },
+  {
+   "start": 226.84,
+   "end": 228.64,
+   "text": "any"
+  },
+  {
+   "start": 228.64,
+   "end": 230.44,
+   "text": "more"
+  },
+  {
+   "start": 230.44,
+   "end": 231.58,
+   "text": "instead"
+  },
+  {
+   "start": 231.58,
+   "end": 232.36,
+   "text": "Red."
+  },
+  {
+   "start": 233.6,
+   "end": 234.1,
+   "text": "Wrapping"
+  },
+  {
+   "start": 234.1,
+   "end": 234.48,
+   "text": "up"
+  },
+  {
+   "start": 234.48,
+   "end": 237.42,
+   "text": "the"
+  },
+  {
+   "start": 237.42,
+   "end": 237.42,
+   "text": "topic."
+  },
+  {
+   "start": 238.08,
+   "end": 239.18,
+   "text": "Review."
+  },
+  {
+   "start": 240.94,
+   "end": 241.6,
+   "text": "Robot."
+  },
+  {
+   "start": 243.26,
+   "end": 243.86,
+   "text": "Similar."
+  },
+  {
+   "start": 244.98,
+   "end": 245.92,
+   "text": "Manage."
+  },
+  {
+   "start": 246.96,
+   "end": 247.6,
+   "text": "Avoid."
+  },
+  {
+   "start": 248.64,
+   "end": 248.92,
+   "text": "Balance."
+  }
+ ]
+}

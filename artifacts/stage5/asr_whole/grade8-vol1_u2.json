@@ -1,0 +1,621 @@
+{
+ "book": "grade8-vol1",
+ "unit": 2,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.62,
+   "text": "Unit"
+  },
+  {
+   "start": 0.62,
+   "end": 1.44,
+   "text": "2."
+  },
+  {
+   "start": 2.4,
+   "end": 2.86,
+   "text": "Preparing"
+  },
+  {
+   "start": 2.86,
+   "end": 3.42,
+   "text": "for"
+  },
+  {
+   "start": 3.42,
+   "end": 3.7,
+   "text": "the"
+  },
+  {
+   "start": 3.7,
+   "end": 4.4,
+   "text": "topic"
+  },
+  {
+   "start": 5.76,
+   "end": 7.16,
+   "text": "Literature"
+  },
+  {
+   "start": 10.64,
+   "end": 12.04,
+   "text": "Caligraphy"
+  },
+  {
+   "start": 12.04,
+   "end": 12.8,
+   "text": "Swan"
+  },
+  {
+   "start": 15.28,
+   "end": 16.0,
+   "text": "West"
+  },
+  {
+   "start": 19.74,
+   "end": 21.14,
+   "text": "Teahouse"
+  },
+  {
+   "start": 21.14,
+   "end": 21.84,
+   "text": "Ballet"
+  },
+  {
+   "start": 23.8,
+   "end": 24.64,
+   "text": "Century"
+  },
+  {
+   "start": 26.48,
+   "end": 27.88,
+   "text": "Express"
+  },
+  {
+   "start": 31.06,
+   "end": 32.46,
+   "text": "spirit"
+  },
+  {
+   "start": 32.46,
+   "end": 33.86,
+   "text": "classic"
+  },
+  {
+   "start": 33.86,
+   "end": 37.38,
+   "text": "novel"
+  },
+  {
+   "start": 37.38,
+   "end": 39.72,
+   "text": "oil"
+  },
+  {
+   "start": 42.64,
+   "end": 44.04,
+   "text": "calligrapher"
+  },
+  {
+   "start": 44.04,
+   "end": 45.44,
+   "text": "ancient"
+  },
+  {
+   "start": 45.44,
+   "end": 48.48,
+   "text": "photography"
+  },
+  {
+   "start": 48.48,
+   "end": 50.82,
+   "text": "wood"
+  },
+  {
+   "start": 50.82,
+   "end": 53.96,
+   "text": "sand"
+  },
+  {
+   "start": 53.96,
+   "end": 55.48,
+   "text": "correct"
+  },
+  {
+   "start": 58.68,
+   "end": 60.08,
+   "text": "wow"
+  },
+  {
+   "start": 60.08,
+   "end": 61.78,
+   "text": "pity"
+  },
+  {
+   "start": 61.78,
+   "end": 63.42,
+   "text": "exploring"
+  },
+  {
+   "start": 63.42,
+   "end": 63.92,
+   "text": "the"
+  },
+  {
+   "start": 63.92,
+   "end": 65.48,
+   "text": "topic"
+  },
+  {
+   "start": 66.22,
+   "end": 67.44,
+   "text": "type"
+  },
+  {
+   "start": 69.22,
+   "end": 70.62,
+   "text": "musical"
+  },
+  {
+   "start": 72.28,
+   "end": 73.68,
+   "text": "instrument"
+  },
+  {
+   "start": 74.48,
+   "end": 76.06,
+   "text": "string"
+  },
+  {
+   "start": 79.1,
+   "end": 80.5,
+   "text": "Beets"
+  },
+  {
+   "start": 80.5,
+   "end": 81.9,
+   "text": "Keyboard"
+  },
+  {
+   "start": 81.9,
+   "end": 86.12,
+   "text": "Violin"
+  },
+  {
+   "start": 86.12,
+   "end": 88.88,
+   "text": "Belong"
+  },
+  {
+   "start": 88.88,
+   "end": 90.54,
+   "text": "Drum"
+  },
+  {
+   "start": 90.54,
+   "end": 94.34,
+   "text": "Trumpet"
+  },
+  {
+   "start": 94.34,
+   "end": 95.62,
+   "text": "Language"
+  },
+  {
+   "start": 95.62,
+   "end": 99.5,
+   "text": "Allow"
+  },
+  {
+   "start": 99.5,
+   "end": 101.6,
+   "text": "communicate"
+  },
+  {
+   "start": 103.34,
+   "end": 104.74,
+   "text": "feeling"
+  },
+  {
+   "start": 106.18,
+   "end": 107.58,
+   "text": "relax"
+  },
+  {
+   "start": 109.56,
+   "end": 110.96,
+   "text": "afraid"
+  },
+  {
+   "start": 112.58,
+   "end": 113.98,
+   "text": "medium"
+  },
+  {
+   "start": 114.5,
+   "end": 116.2,
+   "text": "media"
+  },
+  {
+   "start": 117.86,
+   "end": 118.56,
+   "text": "I"
+  },
+  {
+   "start": 120.44,
+   "end": 121.84,
+   "text": "pigeon"
+  },
+  {
+   "start": 122.5,
+   "end": 124.36,
+   "text": "opera"
+  },
+  {
+   "start": 125.5,
+   "end": 126.52,
+   "text": "strict"
+  },
+  {
+   "start": 130.86,
+   "end": 132.26,
+   "text": "Perfect"
+  },
+  {
+   "start": 132.26,
+   "end": 133.66,
+   "text": "Painter"
+  },
+  {
+   "start": 133.66,
+   "end": 137.36,
+   "text": "Popular"
+  },
+  {
+   "start": 137.88,
+   "end": 140.1,
+   "text": "Sentence"
+  },
+  {
+   "start": 140.1,
+   "end": 141.46,
+   "text": "Huge"
+  },
+  {
+   "start": 141.46,
+   "end": 144.0,
+   "text": "Gate"
+  },
+  {
+   "start": 144.88,
+   "end": 146.28,
+   "text": "Tower"
+  },
+  {
+   "start": 146.28,
+   "end": 149.28,
+   "text": "Value"
+  },
+  {
+   "start": 149.28,
+   "end": 151.38,
+   "text": "Northern"
+  },
+  {
+   "start": 155.28,
+   "end": 156.68,
+   "text": "Dynasty"
+  },
+  {
+   "start": 156.68,
+   "end": 158.08,
+   "text": "Amazing"
+  },
+  {
+   "start": 161.12,
+   "end": 162.52,
+   "text": "Centimeter"
+  },
+  {
+   "start": 162.52,
+   "end": 163.38,
+   "text": "Pull"
+  },
+  {
+   "start": 167.06,
+   "end": 168.46,
+   "text": "Shout"
+  },
+  {
+   "start": 168.46,
+   "end": 169.86,
+   "text": "Riverside"
+  },
+  {
+   "start": 169.86,
+   "end": 172.68,
+   "text": "Riverbank"
+  },
+  {
+   "start": 172.68,
+   "end": 174.72,
+   "text": "Mark."
+  },
+  {
+   "start": 178.02,
+   "end": 179.42,
+   "text": "Businessman."
+  },
+  {
+   "start": 183.34,
+   "end": 184.12,
+   "text": "Crowd."
+  },
+  {
+   "start": 186.46,
+   "end": 187.14,
+   "text": "Besides."
+  },
+  {
+   "start": 189.78,
+   "end": 190.46,
+   "text": "Nothing."
+  },
+  {
+   "start": 192.58,
+   "end": 193.5,
+   "text": "Anybody."
+  },
+  {
+   "start": 197.5,
+   "end": 198.1,
+   "text": "Nobody."
+  },
+  {
+   "start": 200.3,
+   "end": 201.08,
+   "text": "Anything."
+  },
+  {
+   "start": 201.08,
+   "end": 202.86,
+   "text": "harm"
+  },
+  {
+   "start": 202.86,
+   "end": 205.94,
+   "text": "somewhere"
+  },
+  {
+   "start": 205.94,
+   "end": 208.52,
+   "text": "someone"
+  },
+  {
+   "start": 208.52,
+   "end": 209.8,
+   "text": "somebody"
+  },
+  {
+   "start": 209.8,
+   "end": 211.72,
+   "text": "anywhere"
+  },
+  {
+   "start": 211.72,
+   "end": 213.86,
+   "text": "create"
+  },
+  {
+   "start": 213.86,
+   "end": 216.22,
+   "text": "magical"
+  },
+  {
+   "start": 216.22,
+   "end": 218.6,
+   "text": "real"
+  },
+  {
+   "start": 222.74,
+   "end": 224.14,
+   "text": "unknown"
+  },
+  {
+   "start": 224.14,
+   "end": 225.54,
+   "text": "anytime"
+  },
+  {
+   "start": 225.54,
+   "end": 227.92,
+   "text": "magic"
+  },
+  {
+   "start": 231.82,
+   "end": 233.22,
+   "text": "Impossible"
+  },
+  {
+   "start": 233.22,
+   "end": 234.62,
+   "text": "Concert"
+  },
+  {
+   "start": 234.62,
+   "end": 236.72,
+   "text": "Sweet"
+  },
+  {
+   "start": 236.72,
+   "end": 239.52,
+   "text": "Fat"
+  },
+  {
+   "start": 241.02,
+   "end": 242.42,
+   "text": "Awful"
+  },
+  {
+   "start": 242.42,
+   "end": 243.58,
+   "text": "Developing"
+  },
+  {
+   "start": 243.58,
+   "end": 246.38,
+   "text": "The"
+  },
+  {
+   "start": 246.38,
+   "end": 246.38,
+   "text": "Topic"
+  },
+  {
+   "start": 246.38,
+   "end": 247.68,
+   "text": "Folk"
+  },
+  {
+   "start": 250.72,
+   "end": 252.12,
+   "text": "shape"
+  },
+  {
+   "start": 252.12,
+   "end": 253.52,
+   "text": "character"
+  },
+  {
+   "start": 255.8,
+   "end": 257.2,
+   "text": "upside"
+  },
+  {
+   "start": 258.82,
+   "end": 260.22,
+   "text": "symbol"
+  },
+  {
+   "start": 261.68,
+   "end": 262.82,
+   "text": "clay"
+  },
+  {
+   "start": 263.68,
+   "end": 265.46,
+   "text": "immediately"
+  },
+  {
+   "start": 266.68,
+   "end": 267.92,
+   "text": "mask"
+  },
+  {
+   "start": 270.12,
+   "end": 271.52,
+   "text": "roll"
+  },
+  {
+   "start": 272.68,
+   "end": 273.64,
+   "text": "style"
+  },
+  {
+   "start": 277.54,
+   "end": 278.94,
+   "text": "Among"
+  },
+  {
+   "start": 278.94,
+   "end": 280.34,
+   "text": "Fan"
+  },
+  {
+   "start": 280.34,
+   "end": 282.8,
+   "text": "Pleasant"
+  },
+  {
+   "start": 282.8,
+   "end": 284.68,
+   "text": "Wrapping"
+  },
+  {
+   "start": 284.68,
+   "end": 285.1,
+   "text": "Up"
+  },
+  {
+   "start": 285.1,
+   "end": 285.34,
+   "text": "The"
+  },
+  {
+   "start": 285.34,
+   "end": 286.04,
+   "text": "Topic"
+  },
+  {
+   "start": 289.32,
+   "end": 290.72,
+   "text": "Stadium"
+  },
+  {
+   "start": 290.72,
+   "end": 292.12,
+   "text": "Creative"
+  },
+  {
+   "start": 292.12,
+   "end": 296.68,
+   "text": "Musician"
+  },
+  {
+   "start": 296.68,
+   "end": 299.96,
+   "text": "Relaxed"
+  },
+  {
+   "start": 299.96,
+   "end": 302.14,
+   "text": "Operate"
+  },
+  {
+   "start": 302.14,
+   "end": 303.18,
+   "text": "Control"
+  },
+  {
+   "start": 303.18,
+   "end": 305.44,
+   "text": "Electronic"
+  },
+  {
+   "start": 308.76,
+   "end": 310.16,
+   "text": "Photographer"
+  },
+  {
+   "start": 310.16,
+   "end": 311.56,
+   "text": "Sportswoman"
+  },
+  {
+   "start": 312.12,
+   "end": 312.82,
+   "text": "Sports"
+  },
+  {
+   "start": 312.82,
+   "end": 313.74,
+   "text": "Women"
+  },
+  {
+   "start": 314.56,
+   "end": 315.26,
+   "text": "Singer"
+  }
+ ]
+}

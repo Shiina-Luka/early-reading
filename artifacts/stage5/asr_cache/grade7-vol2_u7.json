@@ -1,0 +1,900 @@
+{
+ "book": "grade7-vol2",
+ "unit": 7,
+ "file": "Unit_7.mp3",
+ "duration": 278.935,
+ "bursts": [
+  {
+   "start": 1.22,
+   "end": 2.5,
+   "text": "Unit 7",
+   "texts": [
+    "Unit 7"
+   ]
+  },
+  {
+   "start": 4.28,
+   "end": 5.96,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic.",
+    "Preparing for the topic"
+   ]
+  },
+  {
+   "start": 8.12,
+   "end": 8.64,
+   "text": "Smart.",
+   "texts": [
+    "Smart.",
+    "Smart"
+   ]
+  },
+  {
+   "start": 10.94,
+   "end": 11.72,
+   "text": "Shopper",
+   "texts": [
+    "Shopper"
+   ]
+  },
+  {
+   "start": 13.72,
+   "end": 14.44,
+   "text": "Mall",
+   "texts": [
+    "Mall"
+   ]
+  },
+  {
+   "start": 16.46,
+   "end": 17.36,
+   "text": "Market.",
+   "texts": [
+    "Market.",
+    "Market"
+   ]
+  },
+  {
+   "start": 19.38,
+   "end": 20.24,
+   "text": "Bookstore.",
+   "texts": [
+    "Bookstore.",
+    "Bookstore"
+   ]
+  },
+  {
+   "start": 22.3,
+   "end": 23.42,
+   "text": "Supermarket.",
+   "texts": [
+    "Supermarket.",
+    "Supermarket"
+   ]
+  },
+  {
+   "start": 25.0,
+   "end": 25.86,
+   "text": "Spend.",
+   "texts": [
+    "Spend.",
+    "spend"
+   ]
+  },
+  {
+   "start": 27.28,
+   "end": 27.96,
+   "text": "You and",
+   "texts": [
+    "You and",
+    "yuan"
+   ]
+  },
+  {
+   "start": 29.98,
+   "end": 30.68,
+   "text": "So...",
+   "texts": [
+    "So...",
+    "sell"
+   ]
+  },
+  {
+   "start": 32.78,
+   "end": 33.32,
+   "text": "Fruit.",
+   "texts": [
+    "Fruit.",
+    "fruit"
+   ]
+  },
+  {
+   "start": 35.36,
+   "end": 36.02,
+   "text": "scarf",
+   "texts": [
+    "scarf"
+   ]
+  },
+  {
+   "start": 38.2,
+   "end": 38.66,
+   "text": "Wood.",
+   "texts": [
+    "Wood.",
+    "wood"
+   ]
+  },
+  {
+   "start": 39.7,
+   "end": 40.06,
+   "text": "Would.",
+   "texts": [
+    "Would."
+   ]
+  },
+  {
+   "start": 42.14,
+   "end": 42.88,
+   "text": "Sure.",
+   "texts": [
+    "Sure.",
+    "sure"
+   ]
+  },
+  {
+   "start": 44.88,
+   "end": 45.36,
+   "text": "List.",
+   "texts": [
+    "List."
+   ]
+  },
+  {
+   "start": 47.6,
+   "end": 48.12,
+   "text": "Salt",
+   "texts": [
+    "Salt",
+    "salt"
+   ]
+  },
+  {
+   "start": 49.2,
+   "end": 49.64,
+   "text": "Salt",
+   "texts": [
+    "Salt",
+    "salt"
+   ]
+  },
+  {
+   "start": 51.9,
+   "end": 52.4,
+   "text": "bag",
+   "texts": [
+    "bag",
+    "Bag"
+   ]
+  },
+  {
+   "start": 54.72,
+   "end": 55.5,
+   "text": "Strawberry",
+   "texts": [
+    "Strawberry"
+   ]
+  },
+  {
+   "start": 57.52,
+   "end": 58.3,
+   "text": "Hello",
+   "texts": [
+    "Hello",
+    "Kilo"
+   ]
+  },
+  {
+   "start": 59.32,
+   "end": 60.18,
+   "text": "Kilogram.",
+   "texts": [
+    "Kilogram.",
+    "Kilogram"
+   ]
+  },
+  {
+   "start": 62.18,
+   "end": 62.9,
+   "text": "Coffee.",
+   "texts": [
+    "Coffee.",
+    "Coffee"
+   ]
+  },
+  {
+   "start": 64.92,
+   "end": 65.76,
+   "text": "Cabbage.",
+   "texts": [
+    "Cabbage."
+   ]
+  },
+  {
+   "start": 67.78,
+   "end": 68.48,
+   "text": "Chicken.",
+   "texts": [
+    "Chicken.",
+    "Chicken"
+   ]
+  },
+  {
+   "start": 70.48,
+   "end": 71.26,
+   "text": "Toe-fu.",
+   "texts": [
+    "Toe-fu."
+   ]
+  },
+  {
+   "start": 73.26,
+   "end": 74.2,
+   "text": "Watermelon",
+   "texts": [
+    "Watermelon"
+   ]
+  },
+  {
+   "start": 76.2,
+   "end": 76.64,
+   "text": "Carrot.",
+   "texts": [
+    "Carrot."
+   ]
+  },
+  {
+   "start": 78.9,
+   "end": 79.56,
+   "text": "Camera",
+   "texts": [
+    "Camera"
+   ]
+  },
+  {
+   "start": 81.58,
+   "end": 82.48,
+   "text": "Trowzers.",
+   "texts": [
+    "Trowzers."
+   ]
+  },
+  {
+   "start": 84.52,
+   "end": 85.2,
+   "text": "Party",
+   "texts": [
+    "Party"
+   ]
+  },
+  {
+   "start": 87.2,
+   "end": 88.16,
+   "text": "Everything.",
+   "texts": [
+    "Everything."
+   ]
+  },
+  {
+   "start": 90.18,
+   "end": 90.92,
+   "text": "SAIL!",
+   "texts": [
+    "SAIL!"
+   ]
+  },
+  {
+   "start": 92.82,
+   "end": 93.66,
+   "text": "Online.",
+   "texts": [
+    "Online."
+   ]
+  },
+  {
+   "start": 95.54,
+   "end": 96.22,
+   "text": "Mom.",
+   "texts": [
+    "Mom."
+   ]
+  },
+  {
+   "start": 97.18,
+   "end": 97.98,
+   "text": "Mom.",
+   "texts": [
+    "Mom."
+   ]
+  },
+  {
+   "start": 99.54,
+   "end": 100.36,
+   "text": "Okay.",
+   "texts": [
+    "Okay."
+   ]
+  },
+  {
+   "start": 102.4,
+   "end": 103.1,
+   "text": "plan",
+   "texts": [
+    "plan"
+   ]
+  },
+  {
+   "start": 106.54,
+   "end": 108.06,
+   "text": "Exploring the topic.",
+   "texts": [
+    "Exploring the topic.",
+    "Exploring the topic"
+   ]
+  },
+  {
+   "start": 110.24,
+   "end": 110.88,
+   "text": "Carrie",
+   "texts": [
+    "Carrie",
+    "Carry"
+   ]
+  },
+  {
+   "start": 112.92,
+   "end": 113.56,
+   "text": "Heavy.",
+   "texts": [
+    "Heavy.",
+    "Heavy"
+   ]
+  },
+  {
+   "start": 115.58,
+   "end": 116.34,
+   "text": "Price.",
+   "texts": [
+    "Price.",
+    "Price"
+   ]
+  },
+  {
+   "start": 118.44,
+   "end": 119.24,
+   "text": "skirt",
+   "texts": [
+    "skirt"
+   ]
+  },
+  {
+   "start": 121.28,
+   "end": 122.04,
+   "text": "Decide.",
+   "texts": [
+    "Decide."
+   ]
+  },
+  {
+   "start": 124.14,
+   "end": 124.86,
+   "text": "Pocket.",
+   "texts": [
+    "Pocket.",
+    "Pocket"
+   ]
+  },
+  {
+   "start": 126.46,
+   "end": 127.44,
+   "text": "Pocket money.",
+   "texts": [
+    "Pocket money.",
+    "Pocket money"
+   ]
+  },
+  {
+   "start": 128.84,
+   "end": 129.62,
+   "text": "Save.",
+   "texts": [
+    "Save.",
+    "Save"
+   ]
+  },
+  {
+   "start": 131.76,
+   "end": 132.46,
+   "text": "Notebook.",
+   "texts": [
+    "Notebook."
+   ]
+  },
+  {
+   "start": 134.9,
+   "end": 135.5,
+   "text": "between.",
+   "texts": [
+    "between.",
+    "Between"
+   ]
+  },
+  {
+   "start": 137.52,
+   "end": 138.48,
+   "text": "wisely",
+   "texts": [
+    "wisely"
+   ]
+  },
+  {
+   "start": 140.48,
+   "end": 141.14,
+   "text": "Wisely Waste",
+   "texts": [
+    "Waste.",
+    "Wisely Waste"
+   ]
+  },
+  {
+   "start": 143.36,
+   "end": 144.02,
+   "text": "Try.",
+   "texts": [
+    "Try.",
+    "Try"
+   ]
+  },
+  {
+   "start": 145.96,
+   "end": 146.78,
+   "text": "possible",
+   "texts": [
+    "possible",
+    "Possible"
+   ]
+  },
+  {
+   "start": 148.82,
+   "end": 149.54,
+   "text": "Store.",
+   "texts": [
+    "Store.",
+    "Store"
+   ]
+  },
+  {
+   "start": 151.18,
+   "end": 151.94,
+   "text": "Careful.",
+   "texts": [
+    "Careful.",
+    "Careful"
+   ]
+  },
+  {
+   "start": 154.6,
+   "end": 155.22,
+   "text": "expensive",
+   "texts": [
+    "expensive"
+   ]
+  },
+  {
+   "start": 157.02,
+   "end": 157.68,
+   "text": "choice",
+   "texts": [
+    "choice"
+   ]
+  },
+  {
+   "start": 159.96,
+   "end": 160.26,
+   "text": "Check.",
+   "texts": [
+    "Check.",
+    "check"
+   ]
+  },
+  {
+   "start": 162.82,
+   "end": 163.62,
+   "text": "Payment.",
+   "texts": [
+    "Payment.",
+    "payment"
+   ]
+  },
+  {
+   "start": 165.78,
+   "end": 166.62,
+   "text": "Again.",
+   "texts": [
+    "Again."
+   ]
+  },
+  {
+   "start": 168.44,
+   "end": 169.38,
+   "text": "Example.",
+   "texts": [
+    "Example.",
+    "example"
+   ]
+  },
+  {
+   "start": 171.7,
+   "end": 171.98,
+   "text": "If...",
+   "texts": [
+    "If...",
+    "if"
+   ]
+  },
+  {
+   "start": 173.98,
+   "end": 174.72,
+   "text": "Share.",
+   "texts": [
+    "Share.",
+    "share"
+   ]
+  },
+  {
+   "start": 176.76,
+   "end": 177.5,
+   "text": "Same.",
+   "texts": [
+    "Same.",
+    "same"
+   ]
+  },
+  {
+   "start": 179.14,
+   "end": 179.7,
+   "text": "Pay.",
+   "texts": [
+    "Pay.",
+    "pay"
+   ]
+  },
+  {
+   "start": 181.34,
+   "end": 181.98,
+   "text": "Peace.",
+   "texts": [
+    "Peace.",
+    "Peace"
+   ]
+  },
+  {
+   "start": 183.98,
+   "end": 184.46,
+   "text": "Bread.",
+   "texts": [
+    "Bread.",
+    "Bread"
+   ]
+  },
+  {
+   "start": 186.64,
+   "end": 187.6,
+   "text": "Sandwich",
+   "texts": [
+    "Sandwich"
+   ]
+  },
+  {
+   "start": 189.06,
+   "end": 189.98,
+   "text": "Sandwich",
+   "texts": [
+    "Sandwich"
+   ]
+  },
+  {
+   "start": 191.42,
+   "end": 192.16,
+   "text": "Sandwich Thursday",
+   "texts": [
+    "thirsty",
+    "Sandwich Thursday"
+   ]
+  },
+  {
+   "start": 194.18,
+   "end": 194.96,
+   "text": "Packets.",
+   "texts": [
+    "Packets.",
+    "Pack it"
+   ]
+  },
+  {
+   "start": 197.0,
+   "end": 197.66,
+   "text": "meet",
+   "texts": [
+    "meet",
+    "Meat"
+   ]
+  },
+  {
+   "start": 199.68,
+   "end": 200.26,
+   "text": "Cost.",
+   "texts": [
+    "Cost.",
+    "Cost"
+   ]
+  },
+  {
+   "start": 202.42,
+   "end": 202.84,
+   "text": "Bed.",
+   "texts": [
+    "Bed.",
+    "Bed"
+   ]
+  },
+  {
+   "start": 205.0,
+   "end": 205.18,
+   "text": "Breakfast.",
+   "texts": [
+    "Breakfast."
+   ]
+  },
+  {
+   "start": 205.36,
+   "end": 205.76,
+   "text": "Breakfast.",
+   "texts": [
+    "Breakfast.",
+    "Breakfast"
+   ]
+  },
+  {
+   "start": 207.52,
+   "end": 208.12,
+   "text": "Bough",
+   "texts": [
+    "Bo!",
+    "Bough"
+   ]
+  },
+  {
+   "start": 210.1,
+   "end": 210.94,
+   "text": "Breakfast scissors",
+   "texts": [
+    "Scissors.",
+    "Breakfast scissors"
+   ]
+  },
+  {
+   "start": 213.0,
+   "end": 213.76,
+   "text": "Colored.",
+   "texts": [
+    "Colored.",
+    "colored"
+   ]
+  },
+  {
+   "start": 215.96,
+   "end": 216.22,
+   "text": "Cup.",
+   "texts": [
+    "Cup.",
+    "cup"
+   ]
+  },
+  {
+   "start": 218.46,
+   "end": 219.16,
+   "text": "Cotton",
+   "texts": [
+    "Cotton",
+    "cotton"
+   ]
+  },
+  {
+   "start": 221.2,
+   "end": 221.66,
+   "text": "Sock.",
+   "texts": [
+    "Sock.",
+    "sock"
+   ]
+  },
+  {
+   "start": 223.88,
+   "end": 224.5,
+   "text": "May.",
+   "texts": [
+    "May."
+   ]
+  },
+  {
+   "start": 226.54,
+   "end": 227.1,
+   "text": "Honey",
+   "texts": [
+    "Honey",
+    "honey"
+   ]
+  },
+  {
+   "start": 229.16,
+   "end": 230.76,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "developing the topic"
+   ]
+  },
+  {
+   "start": 232.68,
+   "end": 233.52,
+   "text": "sweater",
+   "texts": [
+    "sweater"
+   ]
+  },
+  {
+   "start": 235.34,
+   "end": 235.72,
+   "text": "Keep.",
+   "texts": [
+    "Keep.",
+    "cheap"
+   ]
+  },
+  {
+   "start": 237.66,
+   "end": 238.16,
+   "text": "Bad.",
+   "texts": [
+    "Bad.",
+    "bad"
+   ]
+  },
+  {
+   "start": 240.24,
+   "end": 240.64,
+   "text": "Group.",
+   "texts": [
+    "Group.",
+    "group"
+   ]
+  },
+  {
+   "start": 242.88,
+   "end": 243.68,
+   "text": "Carefully.",
+   "texts": [
+    "Carefully.",
+    "carefully"
+   ]
+  },
+  {
+   "start": 245.68,
+   "end": 246.14,
+   "text": "Add.",
+   "texts": [
+    "Add.",
+    "add"
+   ]
+  },
+  {
+   "start": 247.22,
+   "end": 248.46,
+   "text": "advertisement",
+   "texts": [
+    "advertisement"
+   ]
+  },
+  {
+   "start": 250.48,
+   "end": 251.26,
+   "text": "beginning",
+   "texts": [
+    "beginning"
+   ]
+  },
+  {
+   "start": 253.42,
+   "end": 255.08,
+   "text": "Wrapping up the topic.",
+   "texts": [
+    "Wrapping up the topic.",
+    "wrapping up the"
+   ]
+  },
+  {
+   "start": 257.28,
+   "end": 258.02,
+   "text": "Banana.",
+   "texts": [
+    "Banana.",
+    "banana"
+   ]
+  },
+  {
+   "start": 260.02,
+   "end": 260.54,
+   "text": "Just",
+   "texts": [
+    "Just",
+    "just"
+   ]
+  },
+  {
+   "start": 262.72,
+   "end": 263.5,
+   "text": "Stay.",
+   "texts": [
+    "Stay.",
+    "Stay"
+   ]
+  },
+  {
+   "start": 266.08,
+   "end": 266.84,
+   "text": "Size.",
+   "texts": [
+    "Size.",
+    "Size"
+   ]
+  },
+  {
+   "start": 268.92,
+   "end": 269.76,
+   "text": "Special.",
+   "texts": [
+    "Special.",
+    "Special"
+   ]
+  },
+  {
+   "start": 272.26,
+   "end": 272.88,
+   "text": "Weight",
+   "texts": [
+    "Wait.",
+    "Weight"
+   ]
+  },
+  {
+   "start": 275.12,
+   "end": 275.64,
+   "text": "Free.",
+   "texts": [
+    "Free.",
+    "Free"
+   ]
+  },
+  {
+   "start": 277.66,
+   "end": 278.28,
+   "text": "Order.",
+   "texts": [
+    "Order.",
+    "Order"
+   ]
+  }
+ ]
+}

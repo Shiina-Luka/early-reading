@@ -1,0 +1,783 @@
+{
+ "book": "grade7-vol1",
+ "unit": 5,
+ "file": "Unit_5.mp3",
+ "duration": 233.874,
+ "bursts": [
+  {
+   "start": 0.48,
+   "end": 1.68,
+   "text": "Unit 5",
+   "texts": [
+    "Unit 5"
+   ]
+  },
+  {
+   "start": 2.96,
+   "end": 4.82,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic.",
+    "Preparing for the topic"
+   ]
+  },
+  {
+   "start": 6.74,
+   "end": 7.56,
+   "text": "Nature",
+   "texts": [
+    "Nature"
+   ]
+  },
+  {
+   "start": 10.08,
+   "end": 10.8,
+   "text": "See",
+   "texts": [
+    "See",
+    "Sea"
+   ]
+  },
+  {
+   "start": 12.46,
+   "end": 13.24,
+   "text": "Desert.",
+   "texts": [
+    "Desert.",
+    "Desert"
+   ]
+  },
+  {
+   "start": 15.24,
+   "end": 16.22,
+   "text": "Rainforest.",
+   "texts": [
+    "Rainforest.",
+    "Rainforest"
+   ]
+  },
+  {
+   "start": 18.4,
+   "end": 19.34,
+   "text": "Waterfall.",
+   "texts": [
+    "Waterfall.",
+    "Waterfall"
+   ]
+  },
+  {
+   "start": 21.32,
+   "end": 22.38,
+   "text": "Grassland",
+   "texts": [
+    "Grassland"
+   ]
+  },
+  {
+   "start": 24.38,
+   "end": 25.04,
+   "text": "Wet.",
+   "texts": [
+    "Wet.",
+    "Wet"
+   ]
+  },
+  {
+   "start": 27.04,
+   "end": 27.78,
+   "text": "Plant.",
+   "texts": [
+    "Plant.",
+    "Plant"
+   ]
+  },
+  {
+   "start": 29.32,
+   "end": 30.04,
+   "text": "Animal",
+   "texts": [
+    "Animal"
+   ]
+  },
+  {
+   "start": 31.68,
+   "end": 32.3,
+   "text": "Fall.",
+   "texts": [
+    "Fall.",
+    "Fall"
+   ]
+  },
+  {
+   "start": 34.1,
+   "end": 34.72,
+   "text": "Hill",
+   "texts": [
+    "Hill"
+   ]
+  },
+  {
+   "start": 36.28,
+   "end": 37.04,
+   "text": "Grass.",
+   "texts": [
+    "Grass.",
+    "Grass"
+   ]
+  },
+  {
+   "start": 38.38,
+   "end": 39.3,
+   "text": "Elephant",
+   "texts": [
+    "Elephant"
+   ]
+  },
+  {
+   "start": 41.14,
+   "end": 41.74,
+   "text": "Here.",
+   "texts": [
+    "Here.",
+    "Air"
+   ]
+  },
+  {
+   "start": 43.76,
+   "end": 44.16,
+   "text": "top",
+   "texts": [
+    "top",
+    "Top"
+   ]
+  },
+  {
+   "start": 46.52,
+   "end": 47.18,
+   "text": "Place.",
+   "texts": [
+    "Place."
+   ]
+  },
+  {
+   "start": 48.96,
+   "end": 49.44,
+   "text": "Sheep.",
+   "texts": [
+    "Sheep.",
+    "Sheep"
+   ]
+  },
+  {
+   "start": 51.22,
+   "end": 52.06,
+   "text": "Climate.",
+   "texts": [
+    "Climate.",
+    "Climate"
+   ]
+  },
+  {
+   "start": 53.6,
+   "end": 54.34,
+   "text": "House",
+   "texts": [
+    "House"
+   ]
+  },
+  {
+   "start": 55.76,
+   "end": 56.62,
+   "text": "window",
+   "texts": [
+    "window",
+    "Window"
+   ]
+  },
+  {
+   "start": 58.12,
+   "end": 58.66,
+   "text": "Get!",
+   "texts": [
+    "Get!",
+    "Get"
+   ]
+  },
+  {
+   "start": 61.6,
+   "end": 63.12,
+   "text": "Exploring the topic.",
+   "texts": [
+    "Exploring the topic.",
+    "Exploring the"
+   ]
+  },
+  {
+   "start": 65.36,
+   "end": 65.98,
+   "text": "Bats!",
+   "texts": [
+    "Bats!",
+    "Bat"
+   ]
+  },
+  {
+   "start": 68.08,
+   "end": 68.76,
+   "text": "Fly.",
+   "texts": [
+    "Fly.",
+    "Fly"
+   ]
+  },
+  {
+   "start": 70.76,
+   "end": 71.54,
+   "text": "Active.",
+   "texts": [
+    "Active.",
+    "Active"
+   ]
+  },
+  {
+   "start": 72.6,
+   "end": 73.28,
+   "text": "Night.",
+   "texts": [
+    "Night.",
+    "Night"
+   ]
+  },
+  {
+   "start": 74.54,
+   "end": 75.34,
+   "text": "Panda",
+   "texts": [
+    "Panda"
+   ]
+  },
+  {
+   "start": 77.34,
+   "end": 78.02,
+   "text": "Tae-yo.",
+   "texts": [
+    "Tae-yo.",
+    "Tale"
+   ]
+  },
+  {
+   "start": 80.02,
+   "end": 80.9,
+   "text": "Bamboo!",
+   "texts": [
+    "Bamboo!",
+    "Bamboo"
+   ]
+  },
+  {
+   "start": 82.9,
+   "end": 83.64,
+   "text": "Brown",
+   "texts": [
+    "Brown"
+   ]
+  },
+  {
+   "start": 85.62,
+   "end": 86.24,
+   "text": "There!",
+   "texts": [
+    "There!",
+    "Bear"
+   ]
+  },
+  {
+   "start": 88.4,
+   "end": 89.28,
+   "text": "Forest",
+   "texts": [
+    "Forest"
+   ]
+  },
+  {
+   "start": 91.3,
+   "end": 91.86,
+   "text": "North.",
+   "texts": [
+    "North.",
+    "North"
+   ]
+  },
+  {
+   "start": 94.12,
+   "end": 94.82,
+   "text": "Fish.",
+   "texts": [
+    "Fish.",
+    "Fish"
+   ]
+  },
+  {
+   "start": 96.98,
+   "end": 97.5,
+   "text": "Think.",
+   "texts": [
+    "Think.",
+    "Think"
+   ]
+  },
+  {
+   "start": 99.54,
+   "end": 100.34,
+   "text": "These.",
+   "texts": [
+    "These.",
+    "These"
+   ]
+  },
+  {
+   "start": 102.36,
+   "end": 103.08,
+   "text": "Grow.",
+   "texts": [
+    "Grow.",
+    "Grow"
+   ]
+  },
+  {
+   "start": 105.08,
+   "end": 105.78,
+   "text": "May.",
+   "texts": [
+    "May."
+   ]
+  },
+  {
+   "start": 107.8,
+   "end": 108.52,
+   "text": "Cune!",
+   "texts": [
+    "Cune!",
+    "June"
+   ]
+  },
+  {
+   "start": 110.52,
+   "end": 111.26,
+   "text": "Green.",
+   "texts": [
+    "Green.",
+    "Green"
+   ]
+  },
+  {
+   "start": 113.26,
+   "end": 114.06,
+   "text": "Plenty.",
+   "texts": [
+    "Plenty.",
+    "Plenty"
+   ]
+  },
+  {
+   "start": 116.4,
+   "end": 117.34,
+   "text": "Cactus",
+   "texts": [
+    "Cactus"
+   ]
+  },
+  {
+   "start": 119.94,
+   "end": 120.5,
+   "text": "Feew",
+   "texts": [
+    "Feew",
+    "Few"
+   ]
+  },
+  {
+   "start": 122.5,
+   "end": 123.24,
+   "text": "Wonder.",
+   "texts": [
+    "Wonder.",
+    "Wonder"
+   ]
+  },
+  {
+   "start": 125.24,
+   "end": 126.0,
+   "text": "Main.",
+   "texts": [
+    "Main.",
+    "Main"
+   ]
+  },
+  {
+   "start": 128.0,
+   "end": 128.92,
+   "text": "difference",
+   "texts": [
+    "difference",
+    "Difference"
+   ]
+  },
+  {
+   "start": 130.9,
+   "end": 131.64,
+   "text": "Horse.",
+   "texts": [
+    "Horse.",
+    "Horse,"
+   ]
+  },
+  {
+   "start": 132.46,
+   "end": 132.84,
+   "text": "Drink!",
+   "texts": [
+    "Drink!",
+    "drink,"
+   ]
+  },
+  {
+   "start": 134.44,
+   "end": 134.84,
+   "text": "Earth!",
+   "texts": [
+    "Earth!"
+   ]
+  },
+  {
+   "start": 137.02,
+   "end": 137.52,
+   "text": "Egg!",
+   "texts": [
+    "Egg!",
+    "egg,"
+   ]
+  },
+  {
+   "start": 139.56,
+   "end": 140.18,
+   "text": "cow,",
+   "texts": [
+    "Cow",
+    "cow,"
+   ]
+  },
+  {
+   "start": 142.18,
+   "end": 142.56,
+   "text": "Map.",
+   "texts": [
+    "Map.",
+    "map,"
+   ]
+  },
+  {
+   "start": 144.82,
+   "end": 145.46,
+   "text": "Apple",
+   "texts": [
+    "Apple"
+   ]
+  },
+  {
+   "start": 147.56,
+   "end": 148.44,
+   "text": "Skye",
+   "texts": [
+    "Skye",
+    "sky,"
+   ]
+  },
+  {
+   "start": 150.4,
+   "end": 151.22,
+   "text": "Wendy.",
+   "texts": [
+    "Wendy.",
+    "windy,"
+   ]
+  },
+  {
+   "start": 153.2,
+   "end": 153.84,
+   "text": "Kite.",
+   "texts": [
+    "Kite.",
+    "kite,"
+   ]
+  },
+  {
+   "start": 155.84,
+   "end": 156.72,
+   "text": "orange,",
+   "texts": [
+    "Orange",
+    "orange,"
+   ]
+  },
+  {
+   "start": 158.72,
+   "end": 159.3,
+   "text": "bee,",
+   "texts": [
+    "B.",
+    "bee,"
+   ]
+  },
+  {
+   "start": 161.32,
+   "end": 161.8,
+   "text": "Shark!",
+   "texts": [
+    "Shark!"
+   ]
+  },
+  {
+   "start": 164.08,
+   "end": 164.84,
+   "text": "Shark Climb",
+   "texts": [
+    "Climb.",
+    "Shark Climb"
+   ]
+  },
+  {
+   "start": 166.84,
+   "end": 167.68,
+   "text": "Monkey",
+   "texts": [
+    "Monkey"
+   ]
+  },
+  {
+   "start": 169.6,
+   "end": 170.54,
+   "text": "Butterfly!",
+   "texts": [
+    "Butterfly!",
+    "Butterfly"
+   ]
+  },
+  {
+   "start": 172.52,
+   "end": 173.04,
+   "text": "Duck.",
+   "texts": [
+    "Duck."
+   ]
+  },
+  {
+   "start": 175.06,
+   "end": 175.74,
+   "text": "Call.",
+   "texts": [
+    "Call.",
+    "Call"
+   ]
+  },
+  {
+   "start": 177.74,
+   "end": 178.86,
+   "text": "Understand.",
+   "texts": [
+    "Understand.",
+    "Understand"
+   ]
+  },
+  {
+   "start": 180.74,
+   "end": 182.22,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "Developing the"
+   ]
+  },
+  {
+   "start": 184.42,
+   "end": 185.14,
+   "text": "Wild.",
+   "texts": [
+    "Wild.",
+    "Wild"
+   ]
+  },
+  {
+   "start": 187.16,
+   "end": 187.74,
+   "text": "Rest.",
+   "texts": [
+    "Rest.",
+    "rest"
+   ]
+  },
+  {
+   "start": 189.9,
+   "end": 190.54,
+   "text": "Under",
+   "texts": [
+    "Under",
+    "under"
+   ]
+  },
+  {
+   "start": 191.92,
+   "end": 192.58,
+   "text": "Bring.",
+   "texts": [
+    "Bring.",
+    "bring"
+   ]
+  },
+  {
+   "start": 193.92,
+   "end": 195.04,
+   "text": "Importance.",
+   "texts": [
+    "Importance.",
+    "importance"
+   ]
+  },
+  {
+   "start": 197.16,
+   "end": 197.82,
+   "text": "Fresh.",
+   "texts": [
+    "Fresh."
+   ]
+  },
+  {
+   "start": 199.84,
+   "end": 200.7,
+   "text": "fresh everyday",
+   "texts": [
+    "Every day.",
+    "fresh everyday"
+   ]
+  },
+  {
+   "start": 202.7,
+   "end": 203.38,
+   "text": "Milk.",
+   "texts": [
+    "Milk.",
+    "milk"
+   ]
+  },
+  {
+   "start": 205.5,
+   "end": 206.08,
+   "text": "South.",
+   "texts": [
+    "South.",
+    "south"
+   ]
+  },
+  {
+   "start": 207.3,
+   "end": 208.0,
+   "text": "Will.",
+   "texts": [
+    "Will.",
+    "will"
+   ]
+  },
+  {
+   "start": 209.86,
+   "end": 210.72,
+   "text": "Wrapping up the top.",
+   "texts": [
+    "Wrapping up the top.",
+    "wrapping up"
+   ]
+  },
+  {
+   "start": 210.96,
+   "end": 211.52,
+   "text": "up the topic.",
+   "texts": [
+    "up the topic.",
+    "the topic"
+   ]
+  },
+  {
+   "start": 212.76,
+   "end": 213.72,
+   "text": "Highland",
+   "texts": [
+    "Highland"
+   ]
+  },
+  {
+   "start": 214.9,
+   "end": 215.62,
+   "text": "World.",
+   "texts": [
+    "World."
+   ]
+  },
+  {
+   "start": 216.52,
+   "end": 217.34,
+   "text": "Healthy.",
+   "texts": [
+    "Healthy."
+   ]
+  },
+  {
+   "start": 218.86,
+   "end": 219.46,
+   "text": "Fire.",
+   "texts": [
+    "Fire",
+    "Fire."
+   ]
+  },
+  {
+   "start": 221.46,
+   "end": 222.24,
+   "text": "Noodle!",
+   "texts": [
+    "Noodle!",
+    "Noodle."
+   ]
+  },
+  {
+   "start": 224.24,
+   "end": 225.04,
+   "text": "Dumpling.",
+   "texts": [
+    "Dumpling."
+   ]
+  },
+  {
+   "start": 227.04,
+   "end": 227.76,
+   "text": "River.",
+   "texts": [
+    "River."
+   ]
+  },
+  {
+   "start": 229.74,
+   "end": 230.7,
+   "text": "Vegetable.",
+   "texts": [
+    "Vegetable."
+   ]
+  },
+  {
+   "start": 232.7,
+   "end": 233.44,
+   "text": "Rice.",
+   "texts": [
+    "Rice."
+   ]
+  }
+ ]
+}

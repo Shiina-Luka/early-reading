@@ -1,0 +1,396 @@
+{
+ "book": "grade7-vol2",
+ "unit": 11,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.94,
+   "text": "Unit"
+  },
+  {
+   "start": 0.94,
+   "end": 1.98,
+   "text": "11."
+  },
+  {
+   "start": 2.78,
+   "end": 3.26,
+   "text": "Preparing"
+  },
+  {
+   "start": 3.26,
+   "end": 3.78,
+   "text": "for"
+  },
+  {
+   "start": 3.78,
+   "end": 4.08,
+   "text": "the"
+  },
+  {
+   "start": 4.08,
+   "end": 4.78,
+   "text": "topic"
+  },
+  {
+   "start": 6.4,
+   "end": 7.68,
+   "text": "Rule"
+  },
+  {
+   "start": 9.24,
+   "end": 10.64,
+   "text": "Traffic"
+  },
+  {
+   "start": 12.16,
+   "end": 13.56,
+   "text": "Respect"
+  },
+  {
+   "start": 15.08,
+   "end": 15.8,
+   "text": "Forget"
+  },
+  {
+   "start": 18.16,
+   "end": 18.86,
+   "text": "Board"
+  },
+  {
+   "start": 21.38,
+   "end": 22.78,
+   "text": "Polite"
+  },
+  {
+   "start": 22.78,
+   "end": 23.88,
+   "text": "Exploring"
+  },
+  {
+   "start": 23.88,
+   "end": 26.3,
+   "text": "the"
+  },
+  {
+   "start": 26.3,
+   "end": 26.3,
+   "text": "topic"
+  },
+  {
+   "start": 26.3,
+   "end": 27.48,
+   "text": "Cause"
+  },
+  {
+   "start": 27.48,
+   "end": 30.02,
+   "text": "effect"
+  },
+  {
+   "start": 30.02,
+   "end": 33.64,
+   "text": "wall"
+  },
+  {
+   "start": 33.64,
+   "end": 35.58,
+   "text": "hurt"
+  },
+  {
+   "start": 35.58,
+   "end": 38.5,
+   "text": "himself"
+  },
+  {
+   "start": 38.5,
+   "end": 42.72,
+   "text": "housework"
+  },
+  {
+   "start": 42.72,
+   "end": 44.18,
+   "text": "alone"
+  },
+  {
+   "start": 44.18,
+   "end": 46.84,
+   "text": "people"
+  },
+  {
+   "start": 46.84,
+   "end": 49.2,
+   "text": "stranger"
+  },
+  {
+   "start": 49.2,
+   "end": 52.3,
+   "text": "delivery"
+  },
+  {
+   "start": 52.3,
+   "end": 54.56,
+   "text": "advantage"
+  },
+  {
+   "start": 54.56,
+   "end": 57.78,
+   "text": "cross"
+  },
+  {
+   "start": 57.78,
+   "end": 60.4,
+   "text": "guard"
+  },
+  {
+   "start": 60.4,
+   "end": 62.58,
+   "text": "accident"
+  },
+  {
+   "start": 62.58,
+   "end": 64.78,
+   "text": "noise"
+  },
+  {
+   "start": 68.8,
+   "end": 70.2,
+   "text": "environment"
+  },
+  {
+   "start": 70.2,
+   "end": 71.6,
+   "text": "fair"
+  },
+  {
+   "start": 71.6,
+   "end": 74.46,
+   "text": "court"
+  },
+  {
+   "start": 74.46,
+   "end": 77.5,
+   "text": "deer"
+  },
+  {
+   "start": 77.5,
+   "end": 79.38,
+   "text": "since"
+  },
+  {
+   "start": 79.38,
+   "end": 81.96,
+   "text": "fight"
+  },
+  {
+   "start": 85.84,
+   "end": 87.24,
+   "text": "mind"
+  },
+  {
+   "start": 87.24,
+   "end": 88.64,
+   "text": "herself"
+  },
+  {
+   "start": 88.64,
+   "end": 90.86,
+   "text": "French"
+  },
+  {
+   "start": 94.6,
+   "end": 96.0,
+   "text": "itself"
+  },
+  {
+   "start": 96.0,
+   "end": 97.4,
+   "text": "ourselves"
+  },
+  {
+   "start": 97.4,
+   "end": 99.84,
+   "text": "break"
+  },
+  {
+   "start": 99.84,
+   "end": 102.14,
+   "text": "head"
+  },
+  {
+   "start": 102.14,
+   "end": 104.74,
+   "text": "slowly"
+  },
+  {
+   "start": 104.74,
+   "end": 107.54,
+   "text": "speak"
+  },
+  {
+   "start": 111.14,
+   "end": 112.54,
+   "text": "Loudly"
+  },
+  {
+   "start": 112.54,
+   "end": 113.94,
+   "text": "Law"
+  },
+  {
+   "start": 114.54,
+   "end": 116.64,
+   "text": "Advice"
+  },
+  {
+   "start": 118.46,
+   "end": 119.86,
+   "text": "Attention"
+  },
+  {
+   "start": 120.54,
+   "end": 121.74,
+   "text": "Developing"
+  },
+  {
+   "start": 121.74,
+   "end": 122.04,
+   "text": "the"
+  },
+  {
+   "start": 122.04,
+   "end": 124.22,
+   "text": "topic"
+  },
+  {
+   "start": 124.22,
+   "end": 125.32,
+   "text": "Swimming"
+  },
+  {
+   "start": 125.32,
+   "end": 127.14,
+   "text": "pool"
+  },
+  {
+   "start": 127.14,
+   "end": 129.08,
+   "text": "Pool"
+  },
+  {
+   "start": 129.08,
+   "end": 131.0,
+   "text": "Mess"
+  },
+  {
+   "start": 131.54,
+   "end": 132.76,
+   "text": "Angry"
+  },
+  {
+   "start": 133.54,
+   "end": 134.62,
+   "text": "Loud"
+  },
+  {
+   "start": 137.58,
+   "end": 138.98,
+   "text": "Promise"
+  },
+  {
+   "start": 138.98,
+   "end": 140.38,
+   "text": "Wrapping"
+  },
+  {
+   "start": 140.38,
+   "end": 140.74,
+   "text": "up"
+  },
+  {
+   "start": 140.74,
+   "end": 143.16,
+   "text": "the"
+  },
+  {
+   "start": 143.16,
+   "end": 143.16,
+   "text": "topic"
+  },
+  {
+   "start": 143.16,
+   "end": 144.78,
+   "text": "Mean"
+  },
+  {
+   "start": 144.78,
+   "end": 147.32,
+   "text": "Behavior"
+  },
+  {
+   "start": 150.3,
+   "end": 151.7,
+   "text": "Warning"
+  },
+  {
+   "start": 151.7,
+   "end": 153.1,
+   "text": "Subway"
+  },
+  {
+   "start": 153.1,
+   "end": 155.5,
+   "text": "Dollar"
+  },
+  {
+   "start": 155.5,
+   "end": 157.02,
+   "text": "Helmut"
+  },
+  {
+   "start": 159.6,
+   "end": 161.0,
+   "text": "Rider"
+  },
+  {
+   "start": 161.0,
+   "end": 162.4,
+   "text": "Meeting"
+  },
+  {
+   "start": 165.6,
+   "end": 167.0,
+   "text": "manner"
+  },
+  {
+   "start": 167.0,
+   "end": 168.4,
+   "text": "seat"
+  },
+  {
+   "start": 168.4,
+   "end": 171.7,
+   "text": "person"
+  },
+  {
+   "start": 171.7,
+   "end": 174.98,
+   "text": "wrong"
+  },
+  {
+   "start": 174.98,
+   "end": 176.88,
+   "text": "plate"
+  },
+  {
+   "start": 176.88,
+   "end": 180.0,
+   "text": "chopstick"
+  },
+  {
+   "start": 180.0,
+   "end": 181.38,
+   "text": "point"
+  }
+ ]
+}

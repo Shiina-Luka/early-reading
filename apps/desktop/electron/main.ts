@@ -1,9 +1,8 @@
 import { app, BrowserWindow, ipcMain, Menu, protocol, session } from 'electron';
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
-import type { BootstrapPayload, PackManifest, VocabData } from '@early-reading/core';
+import type { BookPayload, LibraryPayload, PackManifest, VocabData } from '@early-reading/core';
 
-const PACK_ID = 'grade9-vol1';
 const SCHEME = 'early-reading';
 const MIME_MP3 = 'audio/mpeg';
 
@@ -25,44 +24,67 @@ if (process.env.EARLY_READING_E2E === '1' && process.env.EARLY_READING_TEST_USER
 }
 
 let mainWindow: BrowserWindow | null = null;
-let bootstrapPromise: Promise<BootstrapPayload> | null = null;
+let bootstrapPromise: Promise<LibraryPayload> | null = null;
 
 function packsRoot(): string {
   if (app.isPackaged) return path.join(process.resourcesPath, 'packs');
   return path.resolve(app.getAppPath(), '..', '..', 'resources', 'packs');
 }
 
-function packRoot(): string {
-  return path.join(packsRoot(), PACK_ID);
+const VOLUME_ORDER: Record<string, number> = { 上册: 0, 下册: 1 };
+
+function sortKey(pack: PackManifest): [number, number, string] {
+  return [pack.grade, VOLUME_ORDER[pack.volume] ?? 9, pack.id];
 }
 
-async function loadBootstrap(): Promise<BootstrapPayload> {
-  const root = packRoot();
+async function readPack(root: string, expectedId?: string): Promise<BookPayload> {
   const manifestRaw = await fs.readFile(path.join(root, 'pack.json'), 'utf8');
   const pack = JSON.parse(manifestRaw) as PackManifest;
-  if (pack.schema !== 1 || pack.id !== PACK_ID) throw new Error('Unexpected resource pack manifest');
+  if (pack.schema !== 1 || !/^[a-z0-9-]+$/.test(pack.id)) throw new Error('Unexpected resource pack manifest');
+  if (expectedId && pack.id !== expectedId) throw new Error('Pack id does not match folder: ' + expectedId);
   const vocabPath = path.resolve(root, pack.vocab);
   if (!vocabPath.startsWith(root + path.sep)) throw new Error('Invalid vocab path');
   const vocab = JSON.parse(await fs.readFile(vocabPath, 'utf8')) as VocabData;
   const audioUrls: Record<string, string> = {};
   for (const unit of pack.units) {
-    audioUrls[String(unit.id)] = `${SCHEME}://pack/${PACK_ID}/${unit.audio}`;
+    audioUrls[String(unit.id)] = `${SCHEME}://pack/${pack.id}/${unit.audio}`;
   }
+  return { vocab, pack, audioUrls };
+}
+
+async function loadLibrary(): Promise<LibraryPayload> {
+  const root = packsRoot();
+  const entries = await fs.readdir(root, { withFileTypes: true });
+  const books: BookPayload[] = [];
+  for (const entry of entries) {
+    if (!entry.isDirectory()) continue;
+    const dir = path.join(root, entry.name);
+    try {
+      await fs.access(path.join(dir, 'pack.json'));
+    } catch {
+      continue;
+    }
+    books.push(await readPack(dir, entry.name));
+  }
+  if (!books.length) throw new Error('No resource packs found under ' + root);
+  books.sort((a, b) => {
+    const ka = sortKey(a.pack);
+    const kb = sortKey(b.pack);
+    return ka[0] - kb[0] || ka[1] - kb[1] || ka[2].localeCompare(kb[2]);
+  });
   return {
-    vocab,
-    pack,
-    audioUrls,
+    books,
     e2e: process.env.EARLY_READING_E2E === '1',
   };
 }
 
-function getBootstrap(): Promise<BootstrapPayload> {
-  if (!bootstrapPromise) bootstrapPromise = loadBootstrap();
+function getBootstrap(): Promise<LibraryPayload> {
+  if (!bootstrapPromise) bootstrapPromise = loadLibrary();
   return bootstrapPromise;
 }
 
 function normalAudioRelativePath(root: string, rel: string): string | null {
-  if (!/^audio\/unit[1-6]\.mp3$/.test(rel)) return null;
+  if (!/^audio\/unit\d{1,2}\.mp3$/.test(rel)) return null;
   const resolved = path.resolve(root, rel);
   if (!resolved.startsWith(root + path.sep)) return null;
   return resolved;
@@ -71,17 +93,26 @@ function normalAudioRelativePath(root: string, rel: string): string | null {
 async function handlePackRequest(request: Request): Promise<Response> {
   try {
     const url = new URL(request.url);
-    const prefix = `/${PACK_ID}/`;
-    if (url.hostname !== 'pack' || !url.pathname.startsWith(prefix)) {
+    if (url.hostname !== 'pack') {
       return new Response('Not found', { status: 404 });
     }
+    // /<packId>/audio/unitN.mp3
+    const segments = url.pathname.split('/').filter(Boolean);
+    if (segments.length !== 3) return new Response('Not found', { status: 404 });
+    let packId: string;
     let rel: string;
     try {
-      rel = decodeURIComponent(url.pathname.slice(prefix.length));
+      packId = decodeURIComponent(segments[0]);
+      rel = decodeURIComponent(segments[1] + '/' + segments[2]);
     } catch {
       return new Response('Bad request', { status: 400 });
     }
-    const root = path.resolve(packRoot());
+    if (!/^[a-z0-9-]+$/.test(packId)) return new Response('Forbidden', { status: 403 });
+    const library = await getBootstrap();
+    if (!library.books.some((book) => book.pack.id === packId)) {
+      return new Response('Not found', { status: 404 });
+    }
+    const root = path.resolve(packsRoot(), packId);
     const file = normalAudioRelativePath(root, rel);
     if (!file) return new Response('Forbidden', { status: 403 });
 
@@ -167,7 +198,7 @@ function createWindow(): void {
     show: false,
     backgroundColor: '#eceae3',
     autoHideMenuBar: true,
-    title: '九年级上册 · 早读跟读词汇（Unit 1–6）',
+    title: '英语早读跟读词汇',
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
       contextIsolation: true,

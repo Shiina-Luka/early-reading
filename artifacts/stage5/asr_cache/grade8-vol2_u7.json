@@ -1,0 +1,857 @@
+{
+ "book": "grade8-vol2",
+ "unit": 7,
+ "file": "Unit_7.mp3",
+ "duration": 270.707,
+ "bursts": [
+  {
+   "start": 2.1,
+   "end": 4.46,
+   "text": "Words in each unit.",
+   "texts": [
+    "Words in each unit.",
+    "Words in each unit"
+   ]
+  },
+  {
+   "start": 6.48,
+   "end": 7.86,
+   "text": "Unit 7",
+   "texts": [
+    "Unit 7"
+   ]
+  },
+  {
+   "start": 8.88,
+   "end": 10.66,
+   "text": "Preparing for the topic.",
+   "texts": [
+    "Preparing for the topic.",
+    "Preparing for the topic"
+   ]
+  },
+  {
+   "start": 12.94,
+   "end": 13.68,
+   "text": "Lana",
+   "texts": [
+    "Lana"
+   ]
+  },
+  {
+   "start": 14.7,
+   "end": 15.42,
+   "text": "Learner",
+   "texts": [
+    "Learner"
+   ]
+  },
+  {
+   "start": 17.58,
+   "end": 18.28,
+   "text": "Attend.",
+   "texts": [
+    "Attend.",
+    "Attend"
+   ]
+  },
+  {
+   "start": 20.44,
+   "end": 21.5,
+   "text": "experiment",
+   "texts": [
+    "experiment",
+    "Experiment"
+   ]
+  },
+  {
+   "start": 23.52,
+   "end": 24.3,
+   "text": "Note",
+   "texts": [
+    "Note"
+   ]
+  },
+  {
+   "start": 26.34,
+   "end": 27.26,
+   "text": "Internet",
+   "texts": [
+    "Internet"
+   ]
+  },
+  {
+   "start": 28.28,
+   "end": 29.24,
+   "text": "Internet.",
+   "texts": [
+    "Internet.",
+    "Internet"
+   ]
+  },
+  {
+   "start": 31.26,
+   "end": 32.28,
+   "text": "Relative.",
+   "texts": [
+    "Relative.",
+    "Relative"
+   ]
+  },
+  {
+   "start": 34.34,
+   "end": 35.06,
+   "text": "Pizza!",
+   "texts": [
+    "Pizza!",
+    "Pizza"
+   ]
+  },
+  {
+   "start": 37.08,
+   "end": 38.04,
+   "text": "Chemistry",
+   "texts": [
+    "Chemistry"
+   ]
+  },
+  {
+   "start": 40.12,
+   "end": 40.52,
+   "text": "Chemistry",
+   "texts": [
+    "shocked",
+    "Chemistry"
+   ]
+  },
+  {
+   "start": 40.76,
+   "end": 40.92,
+   "text": "shocked.",
+   "texts": [
+    "shocked.",
+    "Shocked"
+   ]
+  },
+  {
+   "start": 41.94,
+   "end": 42.44,
+   "text": "SHOCKED!",
+   "texts": [
+    "SHOCKED!",
+    "Shocked"
+   ]
+  },
+  {
+   "start": 42.66,
+   "end": 42.8,
+   "text": "Docked.",
+   "texts": [
+    "Docked."
+   ]
+  },
+  {
+   "start": 44.82,
+   "end": 45.54,
+   "text": "purple",
+   "texts": [
+    "purple",
+    "Purple"
+   ]
+  },
+  {
+   "start": 46.56,
+   "end": 47.24,
+   "text": "Purple.",
+   "texts": [
+    "Purple.",
+    "Purple"
+   ]
+  },
+  {
+   "start": 49.26,
+   "end": 50.04,
+   "text": "Silver",
+   "texts": [
+    "Silver"
+   ]
+  },
+  {
+   "start": 52.06,
+   "end": 52.82,
+   "text": "Cooking",
+   "texts": [
+    "Cooking"
+   ]
+  },
+  {
+   "start": 54.82,
+   "end": 56.2,
+   "text": "Cooking Pronunciation",
+   "texts": [
+    "Pronunciation.",
+    "Cooking Pronunciation"
+   ]
+  },
+  {
+   "start": 58.22,
+   "end": 59.12,
+   "text": "Program.",
+   "texts": [
+    "Program.",
+    "Program"
+   ]
+  },
+  {
+   "start": 61.16,
+   "end": 61.96,
+   "text": "Hardly",
+   "texts": [
+    "Hardly"
+   ]
+  },
+  {
+   "start": 63.04,
+   "end": 63.82,
+   "text": "Hardly",
+   "texts": [
+    "Hardly"
+   ]
+  },
+  {
+   "start": 65.86,
+   "end": 66.62,
+   "text": "Whenever.",
+   "texts": [
+    "Whenever.",
+    "Whenever"
+   ]
+  },
+  {
+   "start": 68.64,
+   "end": 69.5,
+   "text": "Repeat.",
+   "texts": [
+    "Repeat."
+   ]
+  },
+  {
+   "start": 71.56,
+   "end": 72.2,
+   "text": "Repeat",
+   "texts": [
+    "Oral",
+    "Repeat"
+   ]
+  },
+  {
+   "start": 76.36,
+   "end": 78.1,
+   "text": "Exploring the topic.",
+   "texts": [
+    "Exploring the topic.",
+    "Exploring the topic"
+   ]
+  },
+  {
+   "start": 80.12,
+   "end": 81.0,
+   "text": "A broad...",
+   "texts": [
+    "A broad...",
+    "Abroad"
+   ]
+  },
+  {
+   "start": 83.02,
+   "end": 83.66,
+   "text": "HEN!",
+   "texts": [
+    "HEN!",
+    "Pen"
+   ]
+  },
+  {
+   "start": 85.7,
+   "end": 86.38,
+   "text": "Die!",
+   "texts": [
+    "Die!",
+    "Die"
+   ]
+  },
+  {
+   "start": 88.4,
+   "end": 88.6,
+   "text": "Background",
+   "texts": [
+    "Background"
+   ]
+  },
+  {
+   "start": 88.82,
+   "end": 89.52,
+   "text": "Background.",
+   "texts": [
+    "Background.",
+    "Background"
+   ]
+  },
+  {
+   "start": 91.52,
+   "end": 92.5,
+   "text": "Remind.",
+   "texts": [
+    "Remind."
+   ]
+  },
+  {
+   "start": 94.52,
+   "end": 95.56,
+   "text": "Disappointed.",
+   "texts": [
+    "Disappointed.",
+    "Disappointed"
+   ]
+  },
+  {
+   "start": 97.58,
+   "end": 98.54,
+   "text": "Imagine.",
+   "texts": [
+    "Imagine.",
+    "Imagine"
+   ]
+  },
+  {
+   "start": 100.56,
+   "end": 101.52,
+   "text": "Educator",
+   "texts": [
+    "Educator"
+   ]
+  },
+  {
+   "start": 103.54,
+   "end": 104.36,
+   "text": "Educator State",
+   "texts": [
+    "State.",
+    "Educator State"
+   ]
+  },
+  {
+   "start": 106.38,
+   "end": 107.28,
+   "text": "Master",
+   "texts": [
+    "Master"
+   ]
+  },
+  {
+   "start": 108.3,
+   "end": 109.22,
+   "text": "Master",
+   "texts": [
+    "Master"
+   ]
+  },
+  {
+   "start": 111.24,
+   "end": 112.2,
+   "text": "Private.",
+   "texts": [
+    "Private.",
+    "Private"
+   ]
+  },
+  {
+   "start": 114.38,
+   "end": 115.04,
+   "text": "Thought.",
+   "texts": [
+    "Thought.",
+    "Thought"
+   ]
+  },
+  {
+   "start": 117.14,
+   "end": 117.9,
+   "text": "Poem",
+   "texts": [
+    "Poem"
+   ]
+  },
+  {
+   "start": 118.9,
+   "end": 119.58,
+   "text": "poem",
+   "texts": [
+    "poem",
+    "Poem"
+   ]
+  },
+  {
+   "start": 121.7,
+   "end": 122.46,
+   "text": "Et cetera.",
+   "texts": [
+    "Et cetera.",
+    "etc."
+   ]
+  },
+  {
+   "start": 124.52,
+   "end": 125.34,
+   "text": "Wise.",
+   "texts": [
+    "Wise."
+   ]
+  },
+  {
+   "start": 127.36,
+   "end": 128.0,
+   "text": "Truth.",
+   "texts": [
+    "Truth."
+   ]
+  },
+  {
+   "start": 130.2,
+   "end": 131.14,
+   "text": "Increase.",
+   "texts": [
+    "Increase."
+   ]
+  },
+  {
+   "start": 132.22,
+   "end": 133.2,
+   "text": "Increase.",
+   "texts": [
+    "Increase."
+   ]
+  },
+  {
+   "start": 135.2,
+   "end": 136.0,
+   "text": "Digital",
+   "texts": [
+    "Digital"
+   ]
+  },
+  {
+   "start": 138.02,
+   "end": 138.96,
+   "text": "Ability.",
+   "texts": [
+    "Ability."
+   ]
+  },
+  {
+   "start": 140.96,
+   "end": 141.98,
+   "text": "Husband.",
+   "texts": [
+    "Husband."
+   ]
+  },
+  {
+   "start": 144.0,
+   "end": 145.18,
+   "text": "Education!",
+   "texts": [
+    "Education!",
+    "Education."
+   ]
+  },
+  {
+   "start": 147.18,
+   "end": 148.16,
+   "text": "Suppose.",
+   "texts": [
+    "Suppose",
+    "Suppose."
+   ]
+  },
+  {
+   "start": 150.32,
+   "end": 151.04,
+   "text": "Foreign",
+   "texts": [
+    "Foreign"
+   ]
+  },
+  {
+   "start": 152.24,
+   "end": 152.92,
+   "text": "Foreign",
+   "texts": [
+    "Foreign"
+   ]
+  },
+  {
+   "start": 154.9,
+   "end": 156.1,
+   "text": "Educational",
+   "texts": [
+    "Educational"
+   ]
+  },
+  {
+   "start": 158.12,
+   "end": 159.26,
+   "text": "Satisfy.",
+   "texts": [
+    "Satisfy."
+   ]
+  },
+  {
+   "start": 161.26,
+   "end": 162.22,
+   "text": "Personal",
+   "texts": [
+    "Personal"
+   ]
+  },
+  {
+   "start": 163.22,
+   "end": 164.1,
+   "text": "Personal",
+   "texts": [
+    "Personal"
+   ]
+  },
+  {
+   "start": 166.1,
+   "end": 166.86,
+   "text": "Abel",
+   "texts": [
+    "Abel",
+    "Able"
+   ]
+  },
+  {
+   "start": 169.0,
+   "end": 169.4,
+   "text": "Except",
+   "texts": [
+    "Except"
+   ]
+  },
+  {
+   "start": 169.62,
+   "end": 169.78,
+   "text": "Except",
+   "texts": [
+    "sept",
+    "Except"
+   ]
+  },
+  {
+   "start": 171.8,
+   "end": 172.5,
+   "text": "Else.",
+   "texts": [
+    "Else.",
+    "Else"
+   ]
+  },
+  {
+   "start": 174.54,
+   "end": 175.36,
+   "text": "meaning",
+   "texts": [
+    "meaning",
+    "Meaning"
+   ]
+  },
+  {
+   "start": 177.38,
+   "end": 178.6,
+   "text": "Socialism",
+   "texts": [
+    "Socialism"
+   ]
+  },
+  {
+   "start": 180.6,
+   "end": 181.52,
+   "text": "Dictionary.",
+   "texts": [
+    "Dictionary."
+   ]
+  },
+  {
+   "start": 182.68,
+   "end": 183.46,
+   "text": "Dictionary Dictionary",
+   "texts": [
+    "Dictionary.",
+    "Dictionary Dictionary"
+   ]
+  },
+  {
+   "start": 187.46,
+   "end": 189.12,
+   "text": "Developing the topic.",
+   "texts": [
+    "Developing the topic.",
+    "Developing"
+   ]
+  },
+  {
+   "start": 191.38,
+   "end": 192.22,
+   "text": "Allowed.",
+   "texts": [
+    "Allowed.",
+    "Allowed"
+   ]
+  },
+  {
+   "start": 194.24,
+   "end": 195.2,
+   "text": "discussion",
+   "texts": [
+    "discussion",
+    "Discussion"
+   ]
+  },
+  {
+   "start": 199.22,
+   "end": 200.82,
+   "text": "Wrapping up the topic.",
+   "texts": [
+    "Wrapping up the topic.",
+    "Wrapping up the"
+   ]
+  },
+  {
+   "start": 203.04,
+   "end": 204.08,
+   "text": "Solution",
+   "texts": [
+    "Solution"
+   ]
+  },
+  {
+   "start": 206.06,
+   "end": 206.54,
+   "text": "topic",
+   "texts": [
+    "topic"
+   ]
+  },
+  {
+   "start": 207.82,
+   "end": 208.58,
+   "text": "topic",
+   "texts": [
+    "topic",
+    "Topic"
+   ]
+  },
+  {
+   "start": 210.74,
+   "end": 211.66,
+   "text": "Explain!",
+   "texts": [
+    "Explain!",
+    "Explain"
+   ]
+  },
+  {
+   "start": 213.68,
+   "end": 214.76,
+   "text": "Memorize.",
+   "texts": [
+    "Memorize."
+   ]
+  },
+  {
+   "start": 216.78,
+   "end": 217.86,
+   "text": "Memorize Serious",
+   "texts": [
+    "Serious.",
+    "Memorize Serious"
+   ]
+  },
+  {
+   "start": 218.9,
+   "end": 219.9,
+   "text": "Serious.",
+   "texts": [
+    "Serious."
+   ]
+  },
+  {
+   "start": 221.9,
+   "end": 222.34,
+   "text": "Death!",
+   "texts": [
+    "Death!",
+    "Deaf"
+   ]
+  },
+  {
+   "start": 224.54,
+   "end": 225.46,
+   "text": "Actually...",
+   "texts": [
+    "Actually...",
+    "Actually"
+   ]
+  },
+  {
+   "start": 227.46,
+   "end": 228.08,
+   "text": "Cool.",
+   "texts": [
+    "Cool."
+   ]
+  },
+  {
+   "start": 229.12,
+   "end": 229.72,
+   "text": "Poor.",
+   "texts": [
+    "Poor.",
+    "Poor"
+   ]
+  },
+  {
+   "start": 231.76,
+   "end": 232.6,
+   "text": "afford,",
+   "texts": [
+    "afford",
+    "afford,"
+   ]
+  },
+  {
+   "start": 233.62,
+   "end": 234.46,
+   "text": "A forward.",
+   "texts": [
+    "A forward."
+   ]
+  },
+  {
+   "start": 236.42,
+   "end": 237.16,
+   "text": "Borrow!",
+   "texts": [
+    "Borrow!"
+   ]
+  },
+  {
+   "start": 238.16,
+   "end": 238.92,
+   "text": "Borrow.",
+   "texts": [
+    "Borrow."
+   ]
+  },
+  {
+   "start": 240.76,
+   "end": 241.76,
+   "text": "Progress.",
+   "texts": [
+    "Progress."
+   ]
+  },
+  {
+   "start": 242.78,
+   "end": 243.84,
+   "text": "Progress.",
+   "texts": [
+    "Progress."
+   ]
+  },
+  {
+   "start": 245.86,
+   "end": 246.62,
+   "text": "Effort",
+   "texts": [
+    "Effort"
+   ]
+  },
+  {
+   "start": 247.62,
+   "end": 248.42,
+   "text": "Effort.",
+   "texts": [
+    "Effort."
+   ]
+  },
+  {
+   "start": 250.42,
+   "end": 251.14,
+   "text": "Enter.",
+   "texts": [
+    "Enter."
+   ]
+  },
+  {
+   "start": 253.16,
+   "end": 254.06,
+   "text": "college,",
+   "texts": [
+    "College",
+    "college,"
+   ]
+  },
+  {
+   "start": 255.06,
+   "end": 256.04,
+   "text": "College",
+   "texts": [
+    "College"
+   ]
+  },
+  {
+   "start": 258.04,
+   "end": 259.16,
+   "text": "Graduates!",
+   "texts": [
+    "Graduates!",
+    "Graduate."
+   ]
+  },
+  {
+   "start": 260.16,
+   "end": 261.24,
+   "text": "Graduates!",
+   "texts": [
+    "Graduates!",
+    "Graduate."
+   ]
+  },
+  {
+   "start": 263.28,
+   "end": 264.4,
+   "text": "Realize.",
+   "texts": [
+    "Realize."
+   ]
+  },
+  {
+   "start": 265.66,
+   "end": 266.72,
+   "text": "Realize.",
+   "texts": [
+    "Realize."
+   ]
+  },
+  {
+   "start": 267.9,
+   "end": 268.38,
+   "text": "Stick.",
+   "texts": [
+    "Stick."
+   ]
+  }
+ ]
+}

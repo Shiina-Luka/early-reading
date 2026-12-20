@@ -1,0 +1,526 @@
+{
+ "book": "grade7-vol2",
+ "unit": 9,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 0.74,
+   "text": "Unit"
+  },
+  {
+   "start": 0.74,
+   "end": 1.78,
+   "text": "9"
+  },
+  {
+   "start": 1.78,
+   "end": 2.92,
+   "text": "Preparing"
+  },
+  {
+   "start": 2.92,
+   "end": 3.32,
+   "text": "for"
+  },
+  {
+   "start": 3.32,
+   "end": 3.58,
+   "text": "the"
+  },
+  {
+   "start": 3.58,
+   "end": 4.28,
+   "text": "topic"
+  },
+  {
+   "start": 5.94,
+   "end": 7.34,
+   "text": "Bank"
+  },
+  {
+   "start": 8.5,
+   "end": 9.62,
+   "text": "Gym"
+  },
+  {
+   "start": 11.64,
+   "end": 13.04,
+   "text": "Gymnasium"
+  },
+  {
+   "start": 13.04,
+   "end": 14.44,
+   "text": "Hotel"
+  },
+  {
+   "start": 15.5,
+   "end": 16.5,
+   "text": "Theatre"
+  },
+  {
+   "start": 18.74,
+   "end": 19.5,
+   "text": "Museum"
+  },
+  {
+   "start": 21.76,
+   "end": 22.5,
+   "text": "Road"
+  },
+  {
+   "start": 23.94,
+   "end": 25.34,
+   "text": "Bridge"
+  },
+  {
+   "start": 27.0,
+   "end": 27.84,
+   "text": "Across"
+  },
+  {
+   "start": 30.86,
+   "end": 32.26,
+   "text": "corner"
+  },
+  {
+   "start": 32.26,
+   "end": 33.66,
+   "text": "excuse"
+  },
+  {
+   "start": 33.66,
+   "end": 36.14,
+   "text": "excuse"
+  },
+  {
+   "start": 36.14,
+   "end": 38.16,
+   "text": "cinema"
+  },
+  {
+   "start": 40.62,
+   "end": 42.02,
+   "text": "madam"
+  },
+  {
+   "start": 42.02,
+   "end": 43.28,
+   "text": "could"
+  },
+  {
+   "start": 43.28,
+   "end": 44.56,
+   "text": "police"
+  },
+  {
+   "start": 44.56,
+   "end": 46.06,
+   "text": "men"
+  },
+  {
+   "start": 46.06,
+   "end": 46.64,
+   "text": "police"
+  },
+  {
+   "start": 46.64,
+   "end": 49.24,
+   "text": "men"
+  },
+  {
+   "start": 49.24,
+   "end": 49.7,
+   "text": "Sir,"
+  },
+  {
+   "start": 52.56,
+   "end": 52.56,
+   "text": "Sir,"
+  },
+  {
+   "start": 54.1,
+   "end": 54.1,
+   "text": "Line,"
+  },
+  {
+   "start": 56.1,
+   "end": 56.68,
+   "text": "Station,"
+  },
+  {
+   "start": 58.12,
+   "end": 58.92,
+   "text": "Change,"
+  },
+  {
+   "start": 61.04,
+   "end": 61.04,
+   "text": "Minute,"
+  },
+  {
+   "start": 62.8,
+   "end": 63.7,
+   "text": "Along,"
+  },
+  {
+   "start": 65.16,
+   "end": 66.06,
+   "text": "Until,"
+  },
+  {
+   "start": 68.8,
+   "end": 68.8,
+   "text": "Two,"
+  },
+  {
+   "start": 70.14,
+   "end": 70.14,
+   "text": "Crossing,"
+  },
+  {
+   "start": 72.18,
+   "end": 73.28,
+   "text": "Left,"
+  },
+  {
+   "start": 75.34,
+   "end": 75.96,
+   "text": "Exploring"
+  },
+  {
+   "start": 75.96,
+   "end": 76.2,
+   "text": "the"
+  },
+  {
+   "start": 76.2,
+   "end": 78.66,
+   "text": "topic"
+  },
+  {
+   "start": 78.66,
+   "end": 80.0,
+   "text": "gift"
+  },
+  {
+   "start": 80.0,
+   "end": 83.16,
+   "text": "build"
+  },
+  {
+   "start": 83.16,
+   "end": 86.12,
+   "text": "speed"
+  },
+  {
+   "start": 86.12,
+   "end": 88.74,
+   "text": "sign"
+  },
+  {
+   "start": 88.74,
+   "end": 91.48,
+   "text": "stand"
+  },
+  {
+   "start": 91.48,
+   "end": 93.8,
+   "text": "dark"
+  },
+  {
+   "start": 93.8,
+   "end": 96.34,
+   "text": "Row"
+  },
+  {
+   "start": 96.34,
+   "end": 99.44,
+   "text": "Island"
+  },
+  {
+   "start": 99.44,
+   "end": 102.7,
+   "text": "Front"
+  },
+  {
+   "start": 102.7,
+   "end": 105.26,
+   "text": "Safe"
+  },
+  {
+   "start": 107.3,
+   "end": 108.7,
+   "text": "Myself."
+  },
+  {
+   "start": 112.66,
+   "end": 113.36,
+   "text": "Sad."
+  },
+  {
+   "start": 117.84,
+   "end": 118.64,
+   "text": "Tense."
+  },
+  {
+   "start": 120.62,
+   "end": 121.18,
+   "text": "Camp."
+  },
+  {
+   "start": 123.3,
+   "end": 124.02,
+   "text": "Unforgettable."
+  },
+  {
+   "start": 126.36,
+   "end": 127.12,
+   "text": "Trip."
+  },
+  {
+   "start": 129.0,
+   "end": 129.64,
+   "text": "Hold."
+  },
+  {
+   "start": 131.76,
+   "end": 132.52,
+   "text": "Follow."
+  },
+  {
+   "start": 136.4,
+   "end": 137.8,
+   "text": "Return"
+  },
+  {
+   "start": 137.8,
+   "end": 139.2,
+   "text": "Hug"
+  },
+  {
+   "start": 139.2,
+   "end": 141.42,
+   "text": "Clear"
+  },
+  {
+   "start": 141.42,
+   "end": 143.78,
+   "text": "Safety"
+  },
+  {
+   "start": 143.78,
+   "end": 147.64,
+   "text": "Problem"
+  },
+  {
+   "start": 147.64,
+   "end": 150.72,
+   "text": "Solve"
+  },
+  {
+   "start": 150.72,
+   "end": 152.9,
+   "text": "Behind"
+  },
+  {
+   "start": 152.9,
+   "end": 154.68,
+   "text": "Post"
+  },
+  {
+   "start": 154.68,
+   "end": 156.64,
+   "text": "Office"
+  },
+  {
+   "start": 158.48,
+   "end": 159.88,
+   "text": "Post"
+  },
+  {
+   "start": 159.88,
+   "end": 161.28,
+   "text": "Office"
+  },
+  {
+   "start": 161.28,
+   "end": 163.26,
+   "text": "Village"
+  },
+  {
+   "start": 166.62,
+   "end": 168.02,
+   "text": "Beside"
+  },
+  {
+   "start": 168.02,
+   "end": 169.42,
+   "text": "Neighbor"
+  },
+  {
+   "start": 171.94,
+   "end": 173.34,
+   "text": "Happen"
+  },
+  {
+   "start": 173.34,
+   "end": 174.64,
+   "text": "Community"
+  },
+  {
+   "start": 177.28,
+   "end": 178.68,
+   "text": "Add"
+  },
+  {
+   "start": 178.68,
+   "end": 180.08,
+   "text": "Cry"
+  },
+  {
+   "start": 182.8,
+   "end": 184.2,
+   "text": "Care"
+  },
+  {
+   "start": 184.2,
+   "end": 185.6,
+   "text": "Suddenly"
+  },
+  {
+   "start": 187.22,
+   "end": 188.62,
+   "text": "Shake"
+  },
+  {
+   "start": 190.28,
+   "end": 191.68,
+   "text": "Sit"
+  },
+  {
+   "start": 193.08,
+   "end": 194.02,
+   "text": "Developing"
+  },
+  {
+   "start": 194.02,
+   "end": 196.76,
+   "text": "the"
+  },
+  {
+   "start": 196.76,
+   "end": 196.76,
+   "text": "topic"
+  },
+  {
+   "start": 196.76,
+   "end": 199.04,
+   "text": "Arrive"
+  },
+  {
+   "start": 200.08,
+   "end": 201.0,
+   "text": "Sleep"
+  },
+  {
+   "start": 202.98,
+   "end": 203.68,
+   "text": "Soon"
+  },
+  {
+   "start": 205.4,
+   "end": 206.8,
+   "text": "Here,"
+  },
+  {
+   "start": 208.34,
+   "end": 209.52,
+   "text": "kiss,"
+  },
+  {
+   "start": 211.62,
+   "end": 212.12,
+   "text": "wrapping"
+  },
+  {
+   "start": 212.12,
+   "end": 212.58,
+   "text": "up"
+  },
+  {
+   "start": 212.58,
+   "end": 212.9,
+   "text": "the"
+  },
+  {
+   "start": 212.9,
+   "end": 213.68,
+   "text": "topic,"
+  },
+  {
+   "start": 214.82,
+   "end": 215.76,
+   "text": "easy,"
+  },
+  {
+   "start": 217.7,
+   "end": 218.48,
+   "text": "center,"
+  },
+  {
+   "start": 220.36,
+   "end": 221.22,
+   "text": "service,"
+  },
+  {
+   "start": 223.3,
+   "end": 224.24,
+   "text": "pet,"
+  },
+  {
+   "start": 226.26,
+   "end": 226.74,
+   "text": "Italian,"
+  },
+  {
+   "start": 228.92,
+   "end": 229.52,
+   "text": "police,"
+  },
+  {
+   "start": 231.04,
+   "end": 231.72,
+   "text": "China,"
+  },
+  {
+   "start": 236.68,
+   "end": 238.08,
+   "text": "Famous"
+  },
+  {
+   "start": 238.08,
+   "end": 239.48,
+   "text": "Exciting"
+  },
+  {
+   "start": 239.48,
+   "end": 241.7,
+   "text": "Tired"
+  },
+  {
+   "start": 244.08,
+   "end": 245.48,
+   "text": "Yours"
+  },
+  {
+   "start": 245.48,
+   "end": 246.44,
+   "text": "Turning"
+  },
+  {
+   "start": 248.36,
+   "end": 249.06,
+   "text": "Straight"
+  }
+ ]
+}

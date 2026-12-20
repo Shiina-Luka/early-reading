@@ -1,0 +1,371 @@
+{
+ "book": "grade8-vol2",
+ "unit": 10,
+ "tokens": [
+  {
+   "start": 0.0,
+   "end": 2.74,
+   "text": "Unit"
+  },
+  {
+   "start": 2.74,
+   "end": 3.86,
+   "text": "10"
+  },
+  {
+   "start": 3.86,
+   "end": 5.38,
+   "text": "Preparing"
+  },
+  {
+   "start": 5.38,
+   "end": 5.88,
+   "text": "for"
+  },
+  {
+   "start": 5.88,
+   "end": 6.16,
+   "text": "the"
+  },
+  {
+   "start": 6.16,
+   "end": 7.0,
+   "text": "topic"
+  },
+  {
+   "start": 8.4,
+   "end": 9.8,
+   "text": "Download"
+  },
+  {
+   "start": 11.6,
+   "end": 13.0,
+   "text": "Banking"
+  },
+  {
+   "start": 15.08,
+   "end": 16.48,
+   "text": "Video"
+  },
+  {
+   "start": 16.48,
+   "end": 18.96,
+   "text": "Social"
+  },
+  {
+   "start": 18.96,
+   "end": 21.74,
+   "text": "Whatever"
+  },
+  {
+   "start": 21.74,
+   "end": 23.0,
+   "text": "Whatever"
+  },
+  {
+   "start": 24.76,
+   "end": 26.16,
+   "text": "Account"
+  },
+  {
+   "start": 26.16,
+   "end": 28.94,
+   "text": "Hate"
+  },
+  {
+   "start": 28.94,
+   "end": 32.08,
+   "text": "Connection"
+  },
+  {
+   "start": 32.08,
+   "end": 35.06,
+   "text": "Chess"
+  },
+  {
+   "start": 35.06,
+   "end": 39.18,
+   "text": "Steel"
+  },
+  {
+   "start": 41.7,
+   "end": 42.4,
+   "text": "Exploring"
+  },
+  {
+   "start": 42.4,
+   "end": 42.8,
+   "text": "the"
+  },
+  {
+   "start": 42.8,
+   "end": 44.88,
+   "text": "topic"
+  },
+  {
+   "start": 44.88,
+   "end": 47.72,
+   "text": "Disadvantage"
+  },
+  {
+   "start": 47.72,
+   "end": 50.46,
+   "text": "Disadvantage"
+  },
+  {
+   "start": 50.46,
+   "end": 52.2,
+   "text": "virus"
+  },
+  {
+   "start": 54.54,
+   "end": 55.94,
+   "text": "way"
+  },
+  {
+   "start": 56.46,
+   "end": 58.18,
+   "text": "ton"
+  },
+  {
+   "start": 59.46,
+   "end": 60.52,
+   "text": "powerful"
+  },
+  {
+   "start": 61.46,
+   "end": 63.22,
+   "text": "powerful"
+  },
+  {
+   "start": 63.22,
+   "end": 65.62,
+   "text": "desktop"
+  },
+  {
+   "start": 67.54,
+   "end": 68.94,
+   "text": "desktop"
+  },
+  {
+   "start": 68.94,
+   "end": 70.96,
+   "text": "lap"
+  },
+  {
+   "start": 71.46,
+   "end": 73.36,
+   "text": "smartphone"
+  },
+  {
+   "start": 75.08,
+   "end": 76.48,
+   "text": "smartphone"
+  },
+  {
+   "start": 76.48,
+   "end": 78.22,
+   "text": "tablet"
+  },
+  {
+   "start": 79.78,
+   "end": 81.18,
+   "text": "Risk."
+  },
+  {
+   "start": 83.04,
+   "end": 84.22,
+   "text": "Password."
+  },
+  {
+   "start": 93.2,
+   "end": 93.72,
+   "text": "Link."
+  },
+  {
+   "start": 97.74,
+   "end": 98.56,
+   "text": "Reply."
+  },
+  {
+   "start": 100.62,
+   "end": 101.38,
+   "text": "App."
+  },
+  {
+   "start": 103.2,
+   "end": 103.42,
+   "text": "Application."
+  },
+  {
+   "start": 103.42,
+   "end": 106.2,
+   "text": "partner"
+  },
+  {
+   "start": 106.2,
+   "end": 109.84,
+   "text": "partner"
+  },
+  {
+   "start": 109.84,
+   "end": 111.82,
+   "text": "mail"
+  },
+  {
+   "start": 111.82,
+   "end": 115.22,
+   "text": "collection"
+  },
+  {
+   "start": 116.96,
+   "end": 118.36,
+   "text": "developing"
+  },
+  {
+   "start": 118.36,
+   "end": 119.0,
+   "text": "the"
+  },
+  {
+   "start": 119.0,
+   "end": 120.68,
+   "text": "topic"
+  },
+  {
+   "start": 120.68,
+   "end": 122.52,
+   "text": "proper"
+  },
+  {
+   "start": 122.52,
+   "end": 125.88,
+   "text": "proper"
+  },
+  {
+   "start": 125.88,
+   "end": 127.26,
+   "text": "amaze"
+  },
+  {
+   "start": 127.26,
+   "end": 129.68,
+   "text": "latest"
+  },
+  {
+   "start": 133.56,
+   "end": 134.96,
+   "text": "Wrapping"
+  },
+  {
+   "start": 134.96,
+   "end": 135.42,
+   "text": "up"
+  },
+  {
+   "start": 135.42,
+   "end": 135.72,
+   "text": "the"
+  },
+  {
+   "start": 135.72,
+   "end": 137.84,
+   "text": "topic"
+  },
+  {
+   "start": 137.84,
+   "end": 139.56,
+   "text": "Expert"
+  },
+  {
+   "start": 139.56,
+   "end": 143.16,
+   "text": "Expert"
+  },
+  {
+   "start": 146.28,
+   "end": 147.68,
+   "text": "Product"
+  },
+  {
+   "start": 147.68,
+   "end": 149.08,
+   "text": "Product"
+  },
+  {
+   "start": 149.08,
+   "end": 152.22,
+   "text": "Possibility"
+  },
+  {
+   "start": 152.22,
+   "end": 155.36,
+   "text": "Possibility"
+  },
+  {
+   "start": 155.36,
+   "end": 157.56,
+   "text": "disappear"
+  },
+  {
+   "start": 157.56,
+   "end": 160.24,
+   "text": "disappear"
+  },
+  {
+   "start": 160.24,
+   "end": 161.78,
+   "text": "citizen"
+  },
+  {
+   "start": 164.72,
+   "end": 166.12,
+   "text": "judge"
+  },
+  {
+   "start": 166.12,
+   "end": 167.52,
+   "text": "safely"
+  },
+  {
+   "start": 167.52,
+   "end": 170.54,
+   "text": "communication"
+  },
+  {
+   "start": 173.84,
+   "end": 175.24,
+   "text": "airport"
+  },
+  {
+   "start": 175.24,
+   "end": 176.64,
+   "text": "airport"
+  },
+  {
+   "start": 176.64,
+   "end": 178.5,
+   "text": "cancel"
+  },
+  {
+   "start": 180.3,
+   "end": 181.7,
+   "text": "mention"
+  },
+  {
+   "start": 183.96,
+   "end": 184.66,
+   "text": "watchful"
+  },
+  {
+   "start": 187.04,
+   "end": 188.44,
+   "text": "watchful"
+  },
+  {
+   "start": 188.44,
+   "end": 188.94,
+   "text": "shoulder"
+  }
+ ]
+}

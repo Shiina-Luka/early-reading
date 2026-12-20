@@ -228,21 +228,24 @@ async function main(): Promise<void> {
 
   const boot = await page.evaluate(async () => {
     const b = await window.earlyReading.getBootstrap();
+    const g9 = b.books.find((x) => x.pack.id === 'grade9-vol1')!;
     return {
       e2e: b.e2e,
-      pack: b.pack,
-      audioUrls: b.audioUrls,
-      wordCount: b.vocab.words.length,
-      unitIds: [...new Set(b.vocab.words.map((w) => w.unit))],
-      metaBook: b.vocab.meta?.book,
+      pack: g9.pack,
+      audioUrls: g9.audioUrls,
+      wordCount: g9.vocab.words.length,
+      unitIds: [...new Set(g9.vocab.words.map((w) => w.unit))],
+      metaBook: g9.vocab.meta?.book,
+      books: b.books.map((x) => ({ id: x.pack.id, words: x.vocab.words.length })),
     };
   });
   report.bootstrap = boot;
   check('I-10', boot.wordCount === 263 && boot.unitIds.length === 6 && boot.unitIds.every((u, i) => u === i + 1), '安装包内的数据是完整 263 词、Unit 1–6');
   check('I-11', boot.pack.id === 'grade9-vol1' && boot.e2e === true, 'bootstrap.pack.id=grade9-vol1，且仅 E2E 环境变量开启调试快照');
+  check('I-11b', boot.books.length === 5 && boot.books.map((x: { id: string }) => x.id).join(',') === 'grade7-vol1,grade7-vol2,grade8-vol1,grade8-vol2,grade9-vol1', '安装包内五册齐全且按年级/上下册排序');
   check('I-12', [1, 2, 3, 4, 5, 6].every((u) => boot.audioUrls[String(u)] === `early-reading://pack/grade9-vol1/audio/unit${u}.mp3`), '六个音频 URL 均为安装包内自定义协议，不指向磁盘绝对路径');
   check('I-13', !JSON.stringify(boot).includes('D:\\') && !JSON.stringify(boot).includes('D:/'), 'bootstrap 数据中无 D 盘路径');
-  check('I-14', (await page.locator('#unitBar .unit-btn[data-unit]:not([data-unit="all"])').count()) === 6 && (await page.locator('#cards .solo-word, #cards .word').count()) > 0, '安装版界面已渲染 6 个单元入口与词汇卡片（另有“全部单元”，初始每页 1 词为 solo-card）');
+  check('I-14', (await page.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn[data-unit]:not([data-unit="all"])').count()) === 6 && (await page.locator('#cards .solo-word, #cards .word').count()) > 0, '安装版界面已渲染 6 个单元入口与词汇卡片（另有“全部单元”，初始每页 1 词为 solo-card）');
   check('I-15', (await page.locator('#autoBtn').innerText()) === '▶ 播放' && (await page.locator('#followBtn').innerText()) === '▶ 跟读', '初始播放/跟读按钮文案正常');
 
   // Chromium 网络栈切到 offline，并用 CSP 之外的运行时 fetch 探针确认。
@@ -274,24 +277,29 @@ async function main(): Promise<void> {
       await page.keyboard.press('Escape');
       await waitForSnapshot(page, (s) => !s.state.follow && !s.playing, `停止单元 ${unit} 之前的状态`, 5000);
     }
-    await page.locator(`#unitBar .unit-btn[data-unit="${unit}"]`).click();
+    await page.locator(`#bookList .book-group[data-book="grade9-vol1"] .unit-btn[data-unit="${unit}"]`).click();
     await waitForSnapshot(page, (s) => s.state.unit === unit && s.state.page === 1, `选择单元 ${unit}`, 3000);
     const firstWord = await page.locator('#cards .solo-word, #cards .word').first().getAttribute('data-word');
     await page.locator('#followBtn').click();
     const started = await waitForSnapshot(
       page,
-      (s) => s.state.follow && s.playing && !s.audio.isPaused && s.audio.sourceKey === String(unit) && s.state.unit === unit,
+      (s) => s.state.follow && s.playing && !s.audio.isPaused && s.audio.sourceKey === `grade9-vol1:${unit}` && s.state.unit === unit,
       `单元 ${unit} 开始播放`,
       8000,
     );
     const t0 = started.audio.currentTime;
     await sleep(1300);
-    const advanced = await snapshot(page);
+    let advanced = await snapshot(page);
+    // 音频设备启动偶尔有延迟：若 1.3s 内尚未推进 0.6s，再给最多 4s 观察窗口。
+    for (let extra = 0; extra < 16 && !(advanced.audio.currentTime > t0 + 0.6); extra++) {
+      await sleep(250);
+      advanced = await snapshot(page);
+    }
     const playingAndAdvancing =
       advanced.state.follow &&
       advanced.playing &&
       !advanced.audio.isPaused &&
-      advanced.audio.sourceKey === String(unit) &&
+      advanced.audio.sourceKey === `grade9-vol1:${unit}` &&
       advanced.state.unit === unit &&
       advanced.audio.currentTime > t0 + 0.6;
     check(
@@ -311,19 +319,19 @@ async function main(): Promise<void> {
   check('NET-01', requests.every((r) => !/^https?:/i.test(r.url)), '整个运行期间没有 http/https 请求');
 
   // 真实时间跟读翻词：Unit 1 第一词 leisure 的音频播到下一词 treatment 的 start，页面应自动跟随。
-  await page.locator('#unitBar .unit-btn[data-unit="1"]').click();
+  await page.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn[data-unit="1"]').click();
   await waitForSnapshot(page, (s) => s.state.unit === 1 && s.state.page === 1 && s.state.mode === 'page', '跟读翻词前回到 Unit 1 第 1 页', 3000);
   const followStartWall = Date.now();
   await page.locator('#followBtn').click();
   const followStarted = await waitForSnapshot(
     page,
-    (s) => s.state.follow && s.playing && s.audio.sourceKey === '1' && s.state.page === 1 && s.state.perPage === 1 && !s.loop.active,
+    (s) => s.state.follow && s.playing && s.audio.sourceKey === 'grade9-vol1:1' && s.state.page === 1 && s.state.perPage === 1 && !s.loop.active,
     '真实时间跟读开始',
     6000,
   );
   const followFlipped = await waitForSnapshot(
     page,
-    (s) => s.state.follow && s.state.page === 2 && s.audio.sourceKey === '1' && s.playing,
+    (s) => s.state.follow && s.state.page === 2 && s.audio.sourceKey === 'grade9-vol1:1' && s.playing,
     '真实时间自动从第 1 词翻到第 2 词',
     9000,
   );
@@ -366,7 +374,7 @@ async function main(): Promise<void> {
   const gapResults: Array<Record<string, unknown>> = [];
   for (const gap of [0, 2, 3, 4]) {
     await page.locator(`.gap-btn[data-gap="${gap}"]`).click();
-    await page.locator('#unitBar .unit-btn[data-unit="6"]').click();
+    await page.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn[data-unit="6"]').click();
     await waitForSnapshot(page, (s) => s.state.unit === 6 && s.state.page === 1 && !s.state.follow && s.state.wordGap === gap && s.playMode === 2, `配置 gap=${gap}`, 3000);
     await page.evaluate(() => {
       (window as unknown as { __mediaEvents: Array<Record<string, unknown>> }).__mediaEvents.length = 0;
@@ -394,13 +402,13 @@ async function main(): Promise<void> {
         throw error;
       }
     }
-    const events = await page.evaluate(() => [...(window as unknown as { __mediaEvents: Array<Record<string, unknown>> }).__mediaEvents]);
     const afterResume = await waitForSnapshot(
       page,
       (s) => s.loop.active && s.loop.index === 1 && s.state.page === 2 && !s.hasGapTimer && s.playing && !s.audio.isPaused,
       `gap=${gap} 后已恢复并翻到 iron`,
       5000,
     );
+    const events = await page.evaluate(() => [...(window as unknown as { __mediaEvents: Array<Record<string, unknown>> }).__mediaEvents]);
     const p = events.find((e) => e.type === 'pause-call');
     const plays = events.filter((e) => e.type === 'play-call');
     let measured = 0;
@@ -414,7 +422,7 @@ async function main(): Promise<void> {
       const within = measured >= gap * 1000 - 100 && measured <= gap * 1000 + 800;
       check(`G-${gap}-time`, within, `gap=${gap} 秒：pause 到恢复 play 的页面高精度时钟差 = ${measured.toFixed(1)} ms`);
     }
-    check(`G-${gap}-resume`, afterResume.loop.word === 'iron' && afterResume.loop.index === 1 && afterResume.state.page === 2 && afterResume.audio.sourceKey === '6', `gap=${gap} 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=6、currentTime=${afterResume.audio.currentTime.toFixed(3)}`);
+    check(`G-${gap}-resume`, afterResume.loop.word === 'iron' && afterResume.loop.index === 1 && afterResume.state.page === 2 && afterResume.audio.sourceKey === 'grade9-vol1:6', `gap=${gap} 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=grade9-vol1:6、currentTime=${afterResume.audio.currentTime.toFixed(3)}`);
     gapResults.push({ gapSeconds: gap, measuredMs: measured, wallStartToResumeMs: Date.now() - wallStart, events, afterResume });
     report.gaps = gapResults;
     await page.keyboard.press('Escape');
