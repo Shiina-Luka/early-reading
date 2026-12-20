@@ -1,4 +1,5 @@
 import {
+  APP_VERSION,
   bookLabel,
   buildUnitModels,
   cardHtml,
@@ -7,20 +8,33 @@ import {
   createDefaultState,
   currentSlice as sliceForState,
   documentTitle,
+  escapeHtml,
+  FAVORITES_KEY,
+  FAVORITES_SEEN_KEY,
+  favoriteKey,
   filterWords,
+  hasUnreadFavorites,
+  highlight,
+  isFavorite,
   loadPrefs,
+  matchScore,
   nextScale,
   pageInfo,
+  parseFavorites,
+  parseSeenFavoriteKeys,
   playModeLabel,
   playModeTitle,
   playModeToast,
   PREFS_KEY,
   resultCount,
   selectLoopWords,
+  serializeFavorites,
   serializePrefs,
+  serializeSeenFavoriteKeys,
   soloHtml,
   stopThresholdFor,
   TOAST_DURATION_MS,
+  toggleFavorite,
   totalPages,
   unitRangeLabel,
   wantFor,
@@ -29,6 +43,7 @@ import {
 } from '@early-reading/core';
 import type {
   BookPayload,
+  FavoriteRef,
   LibraryPayload,
   PlayMode,
   ReadingState,
@@ -61,6 +76,18 @@ function escapeAttr(s: unknown): string {
   });
 }
 
+/** 侧边栏标签页 */
+type SideTab = 'list' | 'stars' | 'about';
+
+interface SearchHit {
+  bookId: string;
+  bookLabel: string;
+  unit: number;
+  word: string;
+  meaning: string;
+  score: number;
+}
+
 /**
  * 桌面控制器：对应原网页 <script> 的状态、事件与时间逻辑。
  * 纯规则在 @early-reading/core；声音唯一出入口是 AudioPort（桌面为 HtmlAudioAdapter）。
@@ -75,6 +102,11 @@ class ReadingApp {
   private audioUrls: Record<string, string>;
   private sidebarCollapsed = false;
   private readonly openBooks = new Set<string>();
+  private favorites: FavoriteRef[] = [];
+  private seenFavorites = new Set<string>();
+  private activeTab: SideTab = 'list';
+  private readonly supportsFullscreen = window.earlyReading.supportsFullscreen !== false;
+  private targetTimer: ReturnType<typeof setTimeout> | null = null;
   private readonly audio: AudioPort;
   private readonly loop = new WordLoop();
   private playing = false;
@@ -86,13 +118,28 @@ class ReadingApp {
 
   private readonly prevBtn = $<HTMLButtonElement>('#prevBtn');
   private readonly nextBtn = $<HTMLButtonElement>('#nextBtn');
-  private readonly pageInfoEl = $<HTMLSpanElement>('#pageInfo');
+  private readonly pageInfoEl = $<HTMLButtonElement>('#pageInfo');
   private readonly resultCountEl = $<HTMLSpanElement>('#resultCount');
   private readonly autoBtn = $<HTMLButtonElement>('#autoBtn');
   private readonly modeBtn = $<HTMLButtonElement>('#modeBtn');
   private readonly followBtn = $<HTMLButtonElement>('#followBtn');
-  private readonly advBtn = $<HTMLButtonElement>('#advBtn');
-  private readonly advanced = $<HTMLDivElement>('#advanced');
+  private readonly settingsBtn = $<HTMLButtonElement>('#settingsBtn');
+  private readonly settingsModal = $<HTMLDivElement>('#settingsModal');
+  private readonly settingsClose = $<HTMLButtonElement>('#settingsClose');
+  private readonly sideTabs = $<HTMLDivElement>('#sideTabs');
+  private readonly panels = Array.from(document.querySelectorAll<HTMLElement>('[data-panel]'));
+  private readonly starList = $<HTMLDivElement>('#starList');
+  private readonly favDot = $<HTMLSpanElement>('#favDot');
+  private readonly favCountText = $<HTMLSpanElement>('#favCountText');
+  private readonly wordListModal = $<HTMLDivElement>('#wordListModal');
+  private readonly wordListTitle = $<HTMLHeadingElement>('#wordListTitle');
+  private readonly wordListSub = $<HTMLSpanElement>('#wordListSub');
+  private readonly wordListBody = $<HTMLDivElement>('#wordListBody');
+  private readonly wordListClose = $<HTMLButtonElement>('#wordListClose');
+  private readonly wordSearch = $<HTMLInputElement>('#wordSearch');
+  private readonly searchResults = $<HTMLDivElement>('#searchResults');
+  private readonly searchWrap = $<HTMLDivElement>('#searchWrap');
+  private readonly githubLink = $<HTMLButtonElement>('#githubLink');
   private readonly modePage = $<HTMLButtonElement>('#modePage');
   private readonly modeScroll = $<HTMLButtonElement>('#modeScroll');
   private readonly speedSel = $<HTMLSelectElement>('#speedSel');
@@ -138,6 +185,15 @@ class ReadingApp {
 
   init(): void {
     this.bindEvents();
+    this.loadFavorites();
+    this.loadSeenFavorites();
+    if (!this.supportsFullscreen) {
+      this.fsBtn.hidden = true;
+      document.body.classList.add('no-fs');
+    }
+    document.querySelectorAll<HTMLElement>('[data-version]').forEach((el) => {
+      el.textContent = 'v' + APP_VERSION;
+    });
     let raw: string | null = null;
     try {
       raw = localStorage.getItem(PREFS_KEY);
@@ -159,14 +215,378 @@ class ReadingApp {
     this.setPlayMode(this.playMode);
     this.setGap(this.state.wordGap);
     document.body.setAttribute('data-theme', this.state.theme);
-    this.themeBtn.textContent = this.state.theme === 'dark' ? '日间模式' : '夜间高对比';
+    this.themeBtn.textContent = this.state.theme === 'dark' ? '日间模式' : '夜间模式';
     this.speedSel.value = String(this.state.speedIdx);
     this.perPageSel.value = String(this.state.perPage);
     this.followBtn.textContent = '▶ 跟读';
     this.applyScale();
     this.buildSidebar();
+    this.buildStarList();
+    this.setSidebarTab('list');
     this.render();
     this.autoBtn.textContent = '▶ 播放';
+  }
+
+  // ------------------------------------------------------------------
+  // 生词表（星标单词）：独立 localStorage 键，不改动原偏好结构
+  // ------------------------------------------------------------------
+
+  private loadFavorites(): void {
+    try {
+      this.favorites = parseFavorites(localStorage.getItem(FAVORITES_KEY));
+    } catch {
+      this.favorites = [];
+    }
+  }
+
+  private saveFavorites(): void {
+    try {
+      localStorage.setItem(FAVORITES_KEY, serializeFavorites(this.favorites));
+    } catch {
+      // 本地存储不可用时静默（与偏好保存一致）。
+    }
+  }
+
+  private loadSeenFavorites(): void {
+    try {
+      this.seenFavorites = new Set(parseSeenFavoriteKeys(localStorage.getItem(FAVORITES_SEEN_KEY)));
+    } catch {
+      this.seenFavorites = new Set();
+    }
+  }
+
+  private saveSeenFavorites(): void {
+    try {
+      localStorage.setItem(FAVORITES_SEEN_KEY, serializeSeenFavoriteKeys(this.seenFavorites));
+    } catch {
+      // 本地存储不可用时静默（与偏好保存一致）。
+    }
+  }
+
+  /** 生词表标签红点：只有存在“尚未点开查看过”的收藏时才显示。 */
+  private updateFavDot(): void {
+    this.favDot.hidden = !hasUnreadFavorites(this.favorites, this.seenFavorites);
+  }
+
+  /** 打开生词表标签时，把当前所有收藏标为已查看，红点消失。 */
+  private markFavoritesSeen(): void {
+    let changed = false;
+    for (const ref of this.favorites) {
+      const key = favoriteKey(ref);
+      if (!this.seenFavorites.has(key)) {
+        this.seenFavorites.add(key);
+        changed = true;
+      }
+    }
+    if (changed) this.saveSeenFavorites();
+    this.updateFavDot();
+  }
+
+  private favKeyFor(e: VocabWord): string {
+    return favoriteKey({ book: this.activeBookId, unit: e.unit, word: e.word });
+  }
+
+  private isFavWord(e: VocabWord): boolean {
+    return isFavorite(this.favorites, { book: this.activeBookId, unit: e.unit, word: e.word });
+  }
+
+  private favModel(e: VocabWord): { key: string; on: boolean } {
+    return { key: this.favKeyFor(e), on: this.isFavWord(e) };
+  }
+
+  private toggleFavKey(key: string, bookId: string, unit: number, word: string): boolean {
+    if (!key) return false;
+    const result = toggleFavorite(this.favorites, { book: bookId, unit, word });
+    this.favorites = result.list;
+    this.saveFavorites();
+    if (!result.added) {
+      this.seenFavorites.delete(key);
+      this.saveSeenFavorites();
+    }
+    this.syncFavButtons();
+    this.buildStarList();
+    if (result.added && this.activeTab === 'stars') this.markFavoritesSeen();
+    this.toast(result.added ? '已加入生词表：' + word : '已移出生词表：' + word);
+    return result.added;
+  }
+
+  private syncFavButtons(): void {
+    this.cards.querySelectorAll<HTMLButtonElement>('.fav-btn').forEach((btn) => {
+      const key = btn.getAttribute('data-fav') || '';
+      const on = this.favorites.some((f) => favoriteKey(f) === key);
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', String(on));
+      const label = on ? '已收藏，点击移出生词表' : '加入生词表';
+      btn.setAttribute('aria-label', label);
+      btn.title = label;
+      const ico = btn.querySelector('.fav-ico');
+      const text = btn.querySelector('.fav-text');
+      if (ico) ico.textContent = on ? '★' : '☆';
+      if (text) text.textContent = on ? '已收藏' : '收藏';
+    });
+  }
+
+  private buildStarList(): void {
+    const rows: string[] = [];
+    let total = 0;
+    const list = this.favorites.slice().reverse();
+    for (const ref of list) {
+      const book = this.bookById(ref.book);
+      if (!book) continue;
+      const word = book.vocab.words.find(
+        (w) => w.unit === ref.unit && w.word.toLowerCase() === ref.word.toLowerCase(),
+      );
+      if (!word) continue;
+      total++;
+      const key = favoriteKey(ref);
+      const pos = word.defs[0]?.pos || '';
+      const meaning = word.defs[0]?.meaning || '';
+      const ipa = word.ipa[0] || '';
+      rows.push(
+        '<div class="star-item" role="button" tabindex="0" data-star-book="' +
+          escapeAttr(ref.book) +
+          '" data-star-unit="' +
+          ref.unit +
+          '" data-star-word="' +
+          escapeAttr(ref.word) +
+          '"><div class="star-main"><div class="star-word-row"><b class="star-word">' +
+          escapeHtml(ref.word) +
+          '</b><span class="star-ipa">' +
+          escapeHtml(ipa) +
+          '</span></div><div class="star-meta">' +
+          escapeHtml(bookLabel(book.pack)) +
+          ' · Unit ' +
+          ref.unit +
+          ' · ' +
+          escapeHtml(pos) +
+          ' ' +
+          escapeHtml(meaning) +
+          '</div></div>' +
+          '<button class="fav-btn star-remove on" type="button" data-fav="' +
+          escapeAttr(key) +
+          '" data-star-book="' +
+          escapeAttr(ref.book) +
+          '" data-star-unit="' +
+          ref.unit +
+          '" data-star-word="' +
+          escapeAttr(ref.word) +
+          '" aria-label="移出生词表" title="移出生词表"><span class="fav-ico" aria-hidden="true">★</span></button></div>',
+      );
+    }
+    this.starList.innerHTML = rows.length
+      ? rows.join('')
+      : '<div class="star-empty"><span aria-hidden="true">☆</span><b>还没有生词</b><small>点击单词卡片左下角的星标，把不熟的词收进来。</small></div>';
+    this.favCountText.textContent = total ? '共 ' + total + ' 词' : '';
+    this.updateFavDot();
+  }
+
+  private setSidebarTab(tab: SideTab): void {
+    this.activeTab = tab;
+    this.sideTabs.querySelectorAll<HTMLButtonElement>('.side-tab').forEach((btn) => {
+      const on = btn.getAttribute('data-tab') === tab;
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-selected', String(on));
+    });
+    this.panels.forEach((panel) => {
+      panel.hidden = panel.getAttribute('data-panel') !== tab;
+    });
+    if (tab === 'stars') {
+      this.buildStarList();
+      this.markFavoritesSeen();
+    }
+  }
+
+  // ------------------------------------------------------------------
+  // 设置弹窗
+  // ------------------------------------------------------------------
+
+  private openSettings(): void {
+    if (!this.settingsModal.hidden) return;
+    this.settingsModal.hidden = false;
+    document.body.classList.add('modal-open');
+    this.settingsClose.focus();
+  }
+
+  private closeSettings(): void {
+    if (this.settingsModal.hidden) return;
+    this.settingsModal.hidden = true;
+    document.body.classList.remove('modal-open');
+    this.settingsBtn.focus();
+  }
+
+  // ------------------------------------------------------------------
+  // 搜索定位
+  // ------------------------------------------------------------------
+
+  private searchBooks(query: string): SearchHit[] {
+    const q = query.trim();
+    if (!q) return [];
+    const hits: SearchHit[] = [];
+    for (const book of this.books) {
+      let order = 0;
+      for (const w of book.vocab.words) {
+        const score = matchScore(w, q);
+        if (score !== null) {
+          hits.push({
+            bookId: book.pack.id,
+            bookLabel: bookLabel(book.pack),
+            unit: w.unit,
+            word: w.word,
+            meaning: (w.defs[0]?.pos ? w.defs[0].pos + ' ' : '') + (w.defs[0]?.meaning || ''),
+            score: score * 100000 + order,
+          });
+        }
+        order++;
+      }
+    }
+    hits.sort((a, b) => a.score - b.score);
+    return hits.slice(0, 8);
+  }
+
+  private renderSearchResults(): void {
+    const q = this.wordSearch.value.trim();
+    if (!q) {
+      this.searchResults.hidden = true;
+      this.searchResults.innerHTML = '';
+      return;
+    }
+    const hits = this.searchBooks(q);
+    this.searchResults.innerHTML = hits.length
+      ? hits
+          .map(
+            (h) =>
+              '<button class="search-hit" type="button" data-book="' +
+              escapeAttr(h.bookId) +
+              '" data-unit="' +
+              h.unit +
+              '" data-word="' +
+              escapeAttr(h.word) +
+              '"><span class="search-hit-word"><b>' +
+              highlight(h.word, q) +
+              '</b><small>' +
+              escapeHtml(h.bookLabel) +
+              ' · Unit ' +
+              h.unit +
+              '</small></span><span class="search-hit-def">' +
+              escapeHtml(h.meaning) +
+              '</span></button>',
+          )
+          .join('')
+      : '<div class="search-empty">没有找到匹配的单词</div>';
+    this.searchResults.hidden = false;
+  }
+
+  private clearSearch(): void {
+    this.wordSearch.value = '';
+    this.searchResults.hidden = true;
+    this.searchResults.innerHTML = '';
+  }
+
+  private locateWord(bookId: string, unit: number, word: string): boolean {
+    const book = this.bookById(bookId);
+    if (!book) return false;
+    const unitWords = book.vocab.words.filter((w) => w.unit === unit);
+    const idx = unitWords.findIndex((w) => w.word.toLowerCase() === word.toLowerCase());
+    if (idx < 0) return false;
+    if (this.state.follow) this.stopFollow(true);
+    else {
+      this.stopOfficial();
+      this.stopAuto();
+    }
+    if (bookId !== this.activeBookId) this.applyBook(book);
+    this.openBooks.add(bookId);
+    this.state.unit = unit;
+    this.state.query = '';
+    this.state.mode = 'page';
+    const per = Math.max(1, this.state.perPage);
+    this.state.page = Math.floor(idx / per) + 1;
+    this.stopAuto();
+    this.buildSidebar();
+    this.render();
+    this.savePrefs();
+    if (this.isNarrowLayout()) {
+      this.sidebarCollapsed = true;
+      this.applySidebarCollapsed();
+      this.savePrefs();
+    }
+    const target = Array.from(this.cards.querySelectorAll<HTMLElement>('[data-word]')).find(
+      (el) => (el.getAttribute('data-word') || '').toLowerCase() === word.toLowerCase(),
+    );
+    const card = target?.closest<HTMLElement>('.card, .solo-card');
+    if (card) {
+      if (this.targetTimer !== null) clearTimeout(this.targetTimer);
+      card.classList.add('is-target');
+      this.targetTimer = setTimeout(() => {
+        card.classList.remove('is-target');
+        this.targetTimer = null;
+      }, 1500);
+    }
+    return true;
+  }
+
+  private chooseSearchHit(bookId: string, unit: number, word: string): void {
+    if (this.locateWord(bookId, unit, word)) {
+      this.clearSearch();
+      this.wordSearch.blur();
+      this.toast('已定位：' + word);
+    } else {
+      this.toast('未找到该单词');
+    }
+  }
+
+  // ------------------------------------------------------------------
+  // 当前单元单词列表弹窗（点击顶部“第 X / Y 词”打开）
+  // ------------------------------------------------------------------
+
+  private openWordList(): void {
+    const unit = this.state.unit;
+    const list = unit === 'all' ? this.words : this.words.filter((w) => w.unit === unit);
+    if (!list.length) {
+      this.toast('当前单元暂无单词');
+      return;
+    }
+    let title = bookLabel(this.activeBook.pack) + ' · 全部单词';
+    if (unit !== 'all') {
+      const meta = this.data.meta.units.find((u) => u.id === unit);
+      title = 'Unit ' + unit + (meta?.title ? ' · ' + meta.title : '');
+    }
+    this.wordListTitle.textContent = title;
+    this.wordListSub.textContent = '共 ' + list.length + ' 词 · 点击单词可定位到该词';
+    const current = new Set(this.currentSlice().map((w) => w.unit + '|' + w.word.toLowerCase()));
+    this.wordListBody.innerHTML = list
+      .map((w, idx) => {
+        const pos = w.defs[0]?.pos || '';
+        const meaning = w.defs.map((d) => d.meaning).join('；');
+        const isCurrent = current.has(w.unit + '|' + w.word.toLowerCase());
+        return (
+          '<button class="word-list-item' +
+          (isCurrent ? ' current' : '') +
+          '" type="button" data-wl-unit="' +
+          w.unit +
+          '" data-wl-word="' +
+          escapeAttr(w.word) +
+          '"><span class="wl-idx">' +
+          String(idx + 1).padStart(2, '0') +
+          '</span><span class="wl-word-wrap"><b class="wl-word">' +
+          escapeHtml(w.word) +
+          '</b><small class="wl-ipa">' +
+          escapeHtml(w.ipa[0] || '') +
+          '</small></span><span class="wl-def">' +
+          (pos ? '<i class="pos">' + escapeHtml(pos) + '</i> ' : '') +
+          escapeHtml(meaning) +
+          '</span></button>'
+        );
+      })
+      .join('');
+    this.wordListModal.hidden = false;
+    this.wordListBody.scrollTop = 0;
+    this.wordListClose.focus();
+  }
+
+  private closeWordList(): void {
+    if (this.wordListModal.hidden) return;
+    this.wordListModal.hidden = true;
+    this.pageInfoEl.focus();
   }
 
   // ------------------------------------------------------------------
@@ -578,8 +998,8 @@ class ReadingApp {
     this.stage.setAttribute('data-solo', solo ? '1' : '0');
     this.cards.className = solo ? 'solo' : '';
     this.cards.innerHTML = solo
-      ? soloHtml(view.slice[0], (this.state.page - 1) * this.state.perPage, list.length, q, this.state.follow)
-      : view.slice.map((e, i) => cardHtml(e, i, q)).join('');
+      ? soloHtml(view.slice[0], (this.state.page - 1) * this.state.perPage, list.length, q, this.state.follow, this.favModel(view.slice[0]))
+      : view.slice.map((e, i) => cardHtml(e, i, q, this.favModel(e))).join('');
     this.empty.classList.toggle('show', list.length === 0);
     this.pageInfoEl.textContent = pageInfo(this.state, view);
     this.resultCountEl.textContent = resultCount(this.words.length, list.length);
@@ -751,14 +1171,27 @@ class ReadingApp {
   // 主题 / 全屏 / 键盘 / 初始化事件（原版 L677–L767）
   // ------------------------------------------------------------------
 
+  /** 全屏按钮状态：进入全屏后变为“缩小”，再点退出并恢复“全屏”。 */
+  private syncFsButton(full: boolean): void {
+    this.fsBtn.classList.toggle('is-fs', full);
+    const label = this.fsBtn.querySelector<HTMLElement>('.fs-label');
+    if (label) label.textContent = full ? '缩小' : '全屏';
+    this.fsBtn.title = full ? '退出全屏' : '进入全屏';
+    this.fsBtn.setAttribute('aria-label', full ? '退出全屏' : '进入全屏');
+  }
+
   private toggleFs(): void {
-    void window.earlyReading.toggleFullscreen().catch(() => {});
+    if (!this.supportsFullscreen) return;
+    void window.earlyReading
+      .toggleFullscreen()
+      .then((full) => this.syncFsButton(Boolean(full)))
+      .catch(() => {});
   }
 
   private setTheme(t: Theme): void {
     this.state.theme = t;
     document.body.setAttribute('data-theme', t);
-    this.themeBtn.textContent = t === 'dark' ? '日间模式' : '夜间高对比';
+    this.themeBtn.textContent = t === 'dark' ? '日间模式' : '夜间模式';
     this.savePrefs();
   }
 
@@ -770,6 +1203,18 @@ class ReadingApp {
       return;
     }
     if (e.key === 'Escape') {
+      if (!this.wordListModal.hidden) {
+        this.closeWordList();
+        return;
+      }
+      if (!this.settingsModal.hidden) {
+        this.closeSettings();
+        return;
+      }
+      if (!this.searchResults.hidden) {
+        this.clearSearch();
+        return;
+      }
       if (this.state.follow) this.stopFollow();
       else this.stopAuto();
       return;
@@ -808,6 +1253,93 @@ class ReadingApp {
 
   private bindEvents(): void {
     this.sidebarToggle.addEventListener('click', () => this.toggleSidebar());
+    this.sideTabs.addEventListener('click', (ev) => {
+      const tab = (ev.target as Element | null)?.closest<HTMLElement>('.side-tab')?.getAttribute('data-tab');
+      if (tab === 'list' || tab === 'stars' || tab === 'about') this.setSidebarTab(tab);
+    });
+    this.starList.addEventListener('click', (ev) => {
+      const target = ev.target as Element | null;
+      const remove = target?.closest<HTMLElement>('.star-remove');
+      if (remove) {
+        const key = remove.getAttribute('data-fav') || '';
+        this.toggleFavKey(
+          key,
+          remove.getAttribute('data-star-book') || '',
+          Number(remove.getAttribute('data-star-unit')),
+          remove.getAttribute('data-star-word') || '',
+        );
+        return;
+      }
+      const item = target?.closest<HTMLElement>('.star-item');
+      if (item) {
+        const ok = this.locateWord(
+          item.getAttribute('data-star-book') || '',
+          Number(item.getAttribute('data-star-unit')),
+          item.getAttribute('data-star-word') || '',
+        );
+        if (ok) this.toast('已定位：' + (item.getAttribute('data-star-word') || ''));
+      }
+    });
+    this.starList.addEventListener('keydown', (ev) => {
+      if (ev.key !== 'Enter' && ev.key !== ' ') return;
+      const item = (ev.target as Element | null)?.closest<HTMLElement>('.star-item');
+      if (!item || (ev.target as Element | null)?.closest('.star-remove')) return;
+      ev.preventDefault();
+      item.click();
+    });
+    this.settingsBtn.addEventListener('click', () => this.openSettings());
+    this.settingsClose.addEventListener('click', () => this.closeSettings());
+    this.settingsModal.addEventListener('click', (ev) => {
+      if (ev.target === this.settingsModal) this.closeSettings();
+    });
+    this.pageInfoEl.addEventListener('click', () => this.openWordList());
+    this.wordListClose.addEventListener('click', () => this.closeWordList());
+    this.wordListModal.addEventListener('click', (ev) => {
+      if (ev.target === this.wordListModal) this.closeWordList();
+    });
+    this.wordListBody.addEventListener('click', (ev) => {
+      const item = (ev.target as Element | null)?.closest<HTMLElement>('.word-list-item');
+      if (!item) return;
+      const unit = Number(item.getAttribute('data-wl-unit'));
+      const word = item.getAttribute('data-wl-word') || '';
+      if (this.locateWord(this.activeBookId, unit, word)) {
+        this.closeWordList();
+        this.toast('已定位：' + word);
+      }
+    });
+    this.githubLink.addEventListener('click', () => {
+      void window.earlyReading.openRepo().catch(() => {});
+    });
+    this.wordSearch.addEventListener('input', () => this.renderSearchResults());
+    this.wordSearch.addEventListener('focus', () => {
+      if (this.wordSearch.value.trim()) this.renderSearchResults();
+    });
+    this.wordSearch.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        ev.preventDefault();
+        const hits = this.searchBooks(this.wordSearch.value);
+        if (hits.length) this.chooseSearchHit(hits[0].bookId, hits[0].unit, hits[0].word);
+        else this.toast('未找到该单词');
+      } else if (ev.key === 'Escape') {
+        ev.preventDefault();
+        this.clearSearch();
+        this.wordSearch.blur();
+      }
+    });
+    this.searchResults.addEventListener('pointerdown', (ev) => ev.preventDefault());
+    this.searchResults.addEventListener('click', (ev) => {
+      const hit = (ev.target as Element | null)?.closest<HTMLElement>('.search-hit');
+      if (!hit) return;
+      this.chooseSearchHit(
+        hit.getAttribute('data-book') || '',
+        Number(hit.getAttribute('data-unit')),
+        hit.getAttribute('data-word') || '',
+      );
+    });
+    document.addEventListener('pointerdown', (ev) => {
+      const target = ev.target as Node | null;
+      if (target && !this.searchWrap.contains(target)) this.searchResults.hidden = true;
+    });
     this.bookList.addEventListener('click', (ev) => {
       const target = ev.target as Element | null;
       const toggle = target?.closest<HTMLElement>('[data-book-toggle]');
@@ -871,14 +1403,20 @@ class ReadingApp {
         this.toast(n === 0 ? '换词间隔 0 秒：读完立刻换' : '换词间隔 ' + n + ' 秒');
       });
     });
-    this.advBtn.addEventListener('click', () => {
-      this.advanced.hidden = !this.advanced.hidden;
-      this.advBtn.classList.toggle('on', !this.advanced.hidden);
-    });
     this.themeBtn.addEventListener('click', () => this.setTheme(this.state.theme === 'dark' ? 'light' : 'dark'));
     this.fsBtn.addEventListener('click', () => this.toggleFs());
     this.cards.addEventListener('click', (ev) => {
       const target = ev.target as Element | null;
+      const fav = target?.closest<HTMLElement>('.fav-btn');
+      if (fav) {
+        const key = fav.getAttribute('data-fav') || '';
+        const parts = key.split('|');
+        const bookId = parts.shift() || '';
+        const unit = Number(parts.shift());
+        const word = parts.join('|');
+        this.toggleFavKey(key, bookId, unit, word);
+        return;
+      }
       const t = target?.closest('[data-word]');
       if (t) {
         this.speak(t.getAttribute('data-word') || '');

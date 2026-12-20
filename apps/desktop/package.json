@@ -1,6 +1,6 @@
 {
   "name": "@early-reading/desktop",
-  "version": "0.2.0-beta.1",
+  "version": "1.0.0",
   "private": true,
   "description": "九上英语早读跟读词汇 — 离线桌面客户端",
   "main": "dist/main.cjs"

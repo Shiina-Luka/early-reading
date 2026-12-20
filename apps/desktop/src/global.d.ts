@@ -29,7 +29,10 @@ declare global {
   interface Window {
     earlyReading: {
       getBootstrap(): Promise<LibraryPayload>;
+      /** 桌面版为 true；Android APK 不需要全屏入口，为 false。 */
+      supportsFullscreen: boolean;
       toggleFullscreen(): Promise<boolean>;
+      openRepo(): Promise<boolean>;
     };
     __earlyReadingTest?: {
       snapshot(): TestSnapshot;

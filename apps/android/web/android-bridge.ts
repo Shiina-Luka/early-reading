@@ -55,17 +55,18 @@ Object.defineProperty(window, 'earlyReading', {
     getBootstrap(): Promise<LibraryPayload> {
       return Promise.resolve(payload);
     },
+    // Android APK 本身即为全屏式使用，不需要全屏按键；渲染层据此隐藏 #fsBtn 并忽略 F 键。
+    supportsFullscreen: false,
     async toggleFullscreen(): Promise<boolean> {
-      if (document.fullscreenElement) {
-        await document.exitFullscreen();
+      return false;
+    },
+    async openRepo(): Promise<boolean> {
+      try {
+        window.open('https://github.com/Shiina-Luka/early-reading', '_blank', 'noopener');
+        return true;
+      } catch {
         return false;
       }
-      const root = document.documentElement;
-      if (typeof root.requestFullscreen !== 'function') {
-        throw new Error('Fullscreen API is unavailable in this WebView');
-      }
-      await root.requestFullscreen();
-      return Boolean(document.fullscreenElement);
     },
   }),
 });

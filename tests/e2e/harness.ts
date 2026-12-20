@@ -103,8 +103,13 @@ export async function resetApp(harness: Harness): Promise<void> {
 }
 
 export async function openAdvanced(page: Page): Promise<void> {
-  const hidden = await page.locator('#advanced').evaluate((el) => (el as HTMLElement).hidden);
-  if (hidden) await page.locator('#advBtn').click();
+  const hidden = await page.locator('#settingsModal').evaluate((el) => (el as HTMLElement).hidden);
+  if (hidden) await page.locator('#settingsBtn').click();
+}
+
+export async function closeAdvanced(page: Page): Promise<void> {
+  const hidden = await page.locator('#settingsModal').evaluate((el) => (el as HTMLElement).hidden);
+  if (!hidden) await page.locator('#settingsClose').click();
 }
 
 export async function isFullScreen(harness: Harness): Promise<boolean> {

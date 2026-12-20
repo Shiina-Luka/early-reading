@@ -49,5 +49,6 @@ await build({
 
 await cp(path.join(appDir, 'src', 'index.html'), path.join(rendererOut, 'index.html'));
 await cp(path.join(appDir, 'src', 'style.css'), path.join(rendererOut, 'style.css'));
+await cp(path.join(appDir, 'src', 'assets'), path.join(rendererOut, 'assets'), { recursive: true });
 
 console.log('Built Electron main, preload, renderer and static assets into apps/desktop/dist');

@@ -349,8 +349,8 @@ async function main(): Promise<void> {
   // 跨过 stopAt+0.1 后进入换词间隔；在页面内记录 pause/play 方法的真实调用时间。
   await page.locator('#modeBtn').click();
   check('G-00', (await snapshot(page)).playMode === 2, '点击后进入逐词×2 模式');
-  const advancedHidden = await page.locator('#advanced').evaluate((el) => (el as HTMLElement).hidden);
-  if (advancedHidden) await page.locator('#advBtn').click();
+  const advancedHidden = await page.locator('#settingsModal').evaluate((el) => (el as HTMLElement).hidden);
+  if (advancedHidden) await page.locator('#settingsBtn').click();
   // 用原始脚本字符串注入，避免 tsx/esbuild 给命名函数加 __name 辅助函数而无法序列化。
   await page.evaluate([
     '(function () {',
@@ -373,7 +373,11 @@ async function main(): Promise<void> {
   ].join('\n'));
   const gapResults: Array<Record<string, unknown>> = [];
   for (const gap of [0, 2, 3, 4]) {
+    if (await page.locator('#settingsModal').evaluate((el) => (el as HTMLElement).hidden)) {
+      await page.locator('#settingsBtn').click();
+    }
     await page.locator(`.gap-btn[data-gap="${gap}"]`).click();
+    await page.locator('#settingsClose').click();
     await page.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn[data-unit="6"]').click();
     await waitForSnapshot(page, (s) => s.state.unit === 6 && s.state.page === 1 && !s.state.follow && s.state.wordGap === gap && s.playMode === 2, `配置 gap=${gap}`, 3000);
     await page.evaluate(() => {
@@ -432,14 +436,18 @@ async function main(): Promise<void> {
   check('PAGE-DOM', (await page.locator('#pageInfo').innerText()).startsWith('第 2 / 56'), '换词后 pageInfo 已同步显示“第 2 / 56”');
 
   // 通过真实界面修改各项偏好；随后关闭应用，检查真正写入的是 userData 而不是安装目录。
-  await page.locator('#themeBtn').click();
+  if (await page.locator('#settingsModal').evaluate((el) => (el as HTMLElement).hidden)) {
+    await page.locator('#settingsBtn').click();
+  }
   await page.locator('#fontPlus').click();
   await page.locator('#perPageSel').selectOption('4');
-  await page.locator('#modeScroll').click();
   await page.locator('#speedSel').selectOption('3');
+  await page.locator('.gap-btn[data-gap="2"]').click();
+  await page.locator('#settingsClose').click();
+  await page.locator('#themeBtn').click();
+  await page.locator('#modeScroll').click();
   const modeNow = await snapshot(page);
   if (modeNow.playMode !== 2) await page.locator('#modeBtn').click();
-  await page.locator('.gap-btn[data-gap="2"]').click();
   const prefsBeforeClose = await snapshot(page);
   const rawPrefs = await page.evaluate(() => localStorage.getItem('morningVocab'));
   const stored = JSON.parse(rawPrefs || '{}') as Record<string, unknown>;

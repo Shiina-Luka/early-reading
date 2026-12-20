@@ -3,6 +3,9 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import {
+  APP_VERSION,
+  FAVORITES_KEY,
+  FAVORITES_SEEN_KEY,
   SPEEDS,
   WordLoop,
   bookLabel,
@@ -14,23 +17,32 @@ import {
   currentSlice,
   documentTitle,
   escapeHtml,
+  favoriteKey,
   filterWords,
   findWordIndex,
+  hasUnreadFavorites,
   highlight,
+  isFavorite,
   loadPrefs,
+  matchScore,
   nextScale,
   pageInfo,
+  parseFavorites,
+  parseSeenFavoriteKeys,
   playModeLabel,
   playModeTitle,
   playModeToast,
   resolvePlayTarget,
   resultCount,
   selectLoopWords,
+  serializeFavorites,
   serializePrefs,
+  serializeSeenFavoriteKeys,
   soloHtml,
   speedFor,
   stopAtFor,
   stopThresholdFor,
+  toggleFavorite,
   totalPages,
   unitRangeLabel,
   validatePackAndVocab,
@@ -531,4 +543,68 @@ test('L-02/L-06 WordLoop：page 按当前 loopIndex+1 同步且暂停后状态�
   assert.deepEqual(mismatch.tick(a.start, 5, 0), { page: 1 });
   // 即使 t 超出阈值，本轮仍先把 page 对齐。
   assert.deepEqual(mismatch.tick(stopAtFor(a) + 0.1, 5, 0), { page: 1, seekTo: a.start });
+});
+
+test('V-01 版本号与生词表工具：宽松解析、切换、键与搜索排序', () => {
+  assert.equal(APP_VERSION, '1.0.0');
+  assert.equal(FAVORITES_KEY, 'earlyReadingFavorites');
+  const ref = { book: 'grade9-vol1', unit: 1, word: 'Leisure' };
+  assert.equal(favoriteKey(ref), 'grade9-vol1|1|leisure');
+  assert.deepEqual(parseFavorites(null), []);
+  assert.deepEqual(parseFavorites('{bad'), []);
+  assert.deepEqual(parseFavorites('{"a":1}'), []);
+  assert.deepEqual(
+    parseFavorites('[{"book":"grade7-vol1","unit":1,"word":"let"},{"book":"grade7-vol1","unit":1,"word":"LET"},{"book":"","unit":2,"word":"x"},null,5]'),
+    [{ book: 'grade7-vol1', unit: 1, word: 'let' }],
+  );
+  let list = parseFavorites(serializeFavorites([ref]));
+  assert.equal(isFavorite(list, { ...ref, word: 'leisure' }), true);
+  const added = toggleFavorite(list, { book: 'grade7-vol1', unit: 1, word: 'let' });
+  assert.equal(added.added, true);
+  list = added.list;
+  assert.equal(list.length, 2);
+  const removed = toggleFavorite(list, { ...ref, word: 'LEISURE' });
+  assert.equal(removed.added, false);
+  assert.deepEqual(removed.list, [{ book: 'grade7-vol1', unit: 1, word: 'let' }]);
+
+  const words = [firstWord('treatment'), firstWord('leisure')];
+  assert.equal(matchScore(words[0], 'treat'), 1);
+  assert.equal(matchScore(words[0], 'leisure'), null);
+  assert.equal(matchScore(words[0], 'eat'), 2);
+  assert.equal(matchScore(words[0], '治疗'), 3);
+  assert.equal(matchScore(words[0], '   '), null);
+});
+
+test('V-02 cardHtml / soloHtml 星标按钮：可选、转义、开合状态', () => {
+  const e = firstWord('leisure');
+  const plainCard = cardHtml(e, 0, '');
+  assert.ok(!plainCard.includes('fav-btn'));
+  const offCard = cardHtml(e, 0, '', { key: 'grade9-vol1|1|leisure', on: false });
+  assert.match(offCard, /<div class="card-foot"><button class="fav-btn" type="button" data-fav="grade9-vol1\|1\|leisure" aria-pressed="false"/);
+  assert.ok(offCard.includes('☆'));
+  assert.ok(offCard.includes('>收藏<'));
+  const onCard = cardHtml(e, 0, '', { key: 'grade9-vol1|1|leisure', on: true });
+  assert.ok(onCard.includes('class="fav-btn on"'));
+  assert.ok(onCard.includes('aria-pressed="true"'));
+  assert.ok(onCard.includes('★'));
+  assert.ok(onCard.includes('>已收藏<'));
+
+  const solo = soloHtml(e, 0, 263, '', false, { key: 'k|x"<&', on: false });
+  assert.ok(solo.includes('class="fav-btn solo-fav-btn"'));
+  assert.ok(solo.includes('data-fav="k|x&quot;&lt;&amp;"'));
+});
+
+test('V-03 生词表红点：已查看键解析与未读判断', () => {
+  assert.equal(FAVORITES_SEEN_KEY, 'earlyReadingFavoritesSeen');
+  assert.deepEqual(parseSeenFavoriteKeys(null), []);
+  assert.deepEqual(parseSeenFavoriteKeys('{bad'), []);
+  assert.deepEqual(parseSeenFavoriteKeys('{"a":1}'), []);
+  assert.deepEqual(parseSeenFavoriteKeys('["k1",2,"","k1","k2"]'), ['k1', 'k2']);
+  assert.equal(serializeSeenFavoriteKeys(['k2', 'k1', 'k2']), '["k2","k1"]');
+  const a = { book: 'grade9-vol1', unit: 1, word: 'leisure' };
+  const b = { book: 'grade7-vol1', unit: 1, word: 'let' };
+  assert.equal(hasUnreadFavorites([], []), false);
+  assert.equal(hasUnreadFavorites([a], []), true);
+  assert.equal(hasUnreadFavorites([a], ['grade9-vol1|1|leisure']), false);
+  assert.equal(hasUnreadFavorites([a, b], ['grade9-vol1|1|leisure']), true);
 });

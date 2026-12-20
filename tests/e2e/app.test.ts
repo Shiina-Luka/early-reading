@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import type { VocabData, VocabWord } from '@early-reading/core';
 import {
+  closeAdvanced,
   closeHarness,
   isFullScreen,
   launchHarness,
@@ -90,11 +91,12 @@ test('E2E-01 首屏、安装内资源、离线隔离与整段播放按钮', asyn
     await p.locator('#brandSub').innerText(),
     '新仁爱英语 九年级上册（2026秋） · Unit 1–6 · 共 263 词',
   );
-  assert.equal(await p.locator('#sidebar .sidebar-title').innerText(), '早读列表');
+  assert.equal(await p.locator('#sidebar .sidebar-title').innerText(), '功能导航');
   assert.equal(await p.locator('#sidebar').evaluate((el) => el.classList.contains('collapsed')), false);
   assert.equal(await p.locator('#sidebarToggle').getAttribute('aria-expanded'), 'true');
 
-  assert.equal(await p.locator('#advanced').evaluate((el) => (el as HTMLElement).hidden), true);
+  assert.equal(await p.locator('#settingsModal').evaluate((el) => (el as HTMLElement).hidden), true);
+  assert.equal(await p.locator('#advBtn').count(), 0, '旧“设置”按钮已移除');
   assert.equal(await p.locator('#prevBtn').isDisabled(), true);
   assert.equal(await p.locator('#nextBtn').isDisabled(), false);
   assert.equal(await p.locator('#cards .solo-card').count(), 1);
@@ -294,6 +296,7 @@ test('E2E-01 首屏、安装内资源、离线隔离与整段播放按钮', asyn
   assert.equal(s.playing, true);
   assert.equal(s.audio.playbackRate, 1);
   assert.equal(await p.locator('#progressBar').evaluate((el) => (el as HTMLElement).style.width), '0%');
+  await closeAdvanced(p);
 
   await p.locator('#autoBtn').click();
   s = await waitForSnapshot(
@@ -338,6 +341,7 @@ test('E2E-02 快捷键、输入框优先级、非静默停止与 G/g', async () 
   await p.keyboard.press('Escape');
   assert.notEqual(await p.evaluate(() => document.activeElement?.id), 'speedSel');
   await p.locator('#speedSel').selectOption('2');
+  await closeAdvanced(p);
   await p.keyboard.press('ArrowRight');
   await waitForSnapshot(p, (cur) => cur.state.page === 2, 'Escape 释放焦点后 → 恢复翻词');
   await p.keyboard.press('ArrowLeft');
@@ -574,6 +578,7 @@ test('E2E-04 分页数量、边界按钮、滚动步进、单栏与双列布局'
 
   assert.equal(await p.locator('#prevBtn').isDisabled(), true);
   assert.equal(await p.locator('#nextBtn').isDisabled(), false);
+  await closeAdvanced(p);
   await p.locator('#nextBtn').click();
   await waitForSnapshot(p, (cur) => cur.state.page === 2, '下一页按钮');
   assert.equal(await p.locator('#cards .solo-word').getAttribute('data-word'), 'treatment');
@@ -581,6 +586,7 @@ test('E2E-04 分页数量、边界按钮、滚动步进、单栏与双列布局'
   await p.locator('#prevBtn').click();
   await waitForSnapshot(p, (cur) => cur.state.page === 1, '上一页按钮');
 
+  await openAdvanced(p);
   for (const [perPage, total] of [
     [4, 66],
     [6, 44],
@@ -593,6 +599,7 @@ test('E2E-04 分页数量、边界按钮、滚动步进、单栏与双列布局'
     assert.equal(await p.locator('#pageInfo').innerText(), `第 1 / ${total} 页`);
     assert.equal(await p.locator('#cards .solo-card').count(), 0);
   }
+  await closeAdvanced(p);
 
   for (let i = 0; i < 26; i++) await p.locator('#nextBtn').click();
   await waitForSnapshot(p, (cur) => cur.state.page === 27, 'U10 翻至最后一页');
@@ -601,8 +608,10 @@ test('E2E-04 分页数量、边界按钮、滚动步进、单栏与双列布局'
   assert.equal(await p.locator('#prevBtn').isDisabled(), false);
   assert.equal(await p.locator('#pageInfo').innerText(), '第 27 / 27 页');
 
+  await openAdvanced(p);
   await p.locator('#perPageSel').selectOption('6');
   await waitForSnapshot(p, (cur) => cur.state.perPage === 6 && cur.state.page === 1, '回到每页6');
+  await closeAdvanced(p);
   const colsOf = () =>
     p.locator('#cards').evaluate((el) => getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length);
   assert.equal(await colsOf(), 2);
@@ -660,12 +669,11 @@ test('E2E-04 分页数量、边界按钮、滚动步进、单栏与双列布局'
 test('E2E-05 设置项、偏好保存、主题/字号实质生效并重载恢复', async () => {
   await resetApp(harness);
   const p = harness.page;
-  assert.equal(await p.locator('#advanced').evaluate((el) => (el as HTMLElement).hidden), true);
-  await p.locator('#advBtn').click();
-  assert.equal(await p.locator('#advanced').evaluate((el) => (el as HTMLElement).hidden), false);
-  assert.equal(await p.locator('#advBtn').evaluate((el) => el.classList.contains('on')), true);
-  await p.locator('#advBtn').click();
-  assert.equal(await p.locator('#advanced').evaluate((el) => (el as HTMLElement).hidden), true);
+  assert.equal(await p.locator('#settingsModal').evaluate((el) => (el as HTMLElement).hidden), true);
+  await p.locator('#settingsBtn').click();
+  assert.equal(await p.locator('#settingsModal').evaluate((el) => (el as HTMLElement).hidden), false);
+  await p.locator('#settingsClose').click();
+  assert.equal(await p.locator('#settingsModal').evaluate((el) => (el as HTMLElement).hidden), true);
   await openAdvanced(p);
 
   const lightBg = await p.evaluate(() => getComputedStyle(document.body).backgroundColor);
@@ -692,6 +700,7 @@ test('E2E-05 设置项、偏好保存、主题/字号实质生效并重载恢复
   assert.notEqual(scaledWordSize, initialWordSize);
   assert.notEqual(scaledSoloSize, initialSoloSize);
   assert.equal(await p.locator('#toast').innerText(), '字号 120%');
+  await closeAdvanced(p);
 
   await p.locator('#themeBtn').click();
   s = await snapshot(p);
@@ -709,8 +718,10 @@ test('E2E-05 设置项、偏好保存、主题/字号实质生效并重载恢复
   assert.equal(await p.locator('#progressBar').evaluate((el) => (el as HTMLElement).style.width), '0%');
   assert.equal(await p.locator('#cards .solo-card').count(), 1);
 
+  await openAdvanced(p);
   await p.locator('#perPageSel').selectOption('6');
   await waitForSnapshot(p, (cur) => cur.state.perPage === 6 && cur.state.page === 1, '每页6保存');
+  await closeAdvanced(p);
   await p.locator('#nextBtn').click();
   await waitForSnapshot(p, (cur) => cur.state.page === 2, '翻到第2页后保存');
   const stored = await p.evaluate(() => JSON.parse(localStorage.getItem('morningVocab') ?? 'null'));
@@ -742,7 +753,7 @@ test('E2E-05 设置项、偏好保存、主题/字号实质生效并重载恢复
   assert.equal(s.state.auto, false);
   assert.equal(s.book, 'grade9-vol1', '上次查看的册已恢复');
   assert.equal(s.sidebarCollapsed, false);
-  assert.equal(await p.locator('#advanced').evaluate((el) => (el as HTMLElement).hidden), true);
+  assert.equal(await p.locator('#settingsModal').evaluate((el) => (el as HTMLElement).hidden), true);
   assert.equal(await p.locator('#speedSel').inputValue(), '4');
   assert.equal(await p.locator('#perPageSel').inputValue(), '6');
   assert.equal(await p.locator('#modeBtn').innerText(), '逐词×2');
@@ -769,6 +780,7 @@ test('E2E-06 逐词×2真实跟读：natural=2只读一遍不重复、natural=1�
   await resetApp(harness);
   const p = harness.page;
   await openAdvanced(p);
+  await closeAdvanced(p);
   await p.locator('#modeBtn').click();
   let s = await snapshot(p);
   assert.equal(s.playMode, 2);
@@ -884,6 +896,7 @@ test('E2E-07 换词间隔2秒真实暂停/恢复、跟读UI和0/3/4秒控件', a
   assert.deepEqual(gaps, ['0', '2', '3', '4']);
   await p.locator('.gap-btn[data-gap="2"]').click();
   assert.equal(await p.locator('#toast').innerText(), '换词间隔 2 秒');
+  await closeAdvanced(p);
   await p.locator('#modeBtn').click();
   await p.locator('#followBtn').click();
   let s = await waitForSnapshot(
@@ -959,18 +972,27 @@ test('E2E-07 换词间隔2秒真实暂停/恢复、跟读UI和0/3/4秒控件', a
   assert.equal(await p.locator('#toast').innerText(), '已停止');
 });
 
-test('E2E-08 F/f与全屏按钮调用真实原生全屏并可恢复', async () => {
+test('E2E-08 F/f与全屏按钮调用真实原生全屏并可恢复，按钮文案切换为缩小', async () => {
   await resetApp(harness);
   const p = harness.page;
   assert.equal(await isFullScreen(harness), false);
+  assert.equal(await p.locator('#fsBtn .fs-label').innerText(), '全屏');
+  assert.equal(await p.locator('#fsBtn').evaluate((el) => el.classList.contains('is-fs')), false);
   await p.keyboard.press('f');
   await waitForFullScreen(harness, true);
+  await p.waitForFunction(() => document.querySelector('#fsBtn .fs-label')?.textContent === '缩小');
+  assert.equal(await p.locator('#fsBtn').evaluate((el) => el.classList.contains('is-fs')), true);
   await p.keyboard.press('F');
   await waitForFullScreen(harness, false);
+  await p.waitForFunction(() => document.querySelector('#fsBtn .fs-label')?.textContent === '全屏');
   await p.locator('#fsBtn').click();
   await waitForFullScreen(harness, true);
+  await p.waitForFunction(() => document.querySelector('#fsBtn .fs-label')?.textContent === '缩小');
+  assert.equal(await p.locator('#fsBtn').getAttribute('aria-label'), '退出全屏');
   await p.locator('#fsBtn').click();
   await waitForFullScreen(harness, false);
+  await p.waitForFunction(() => document.querySelector('#fsBtn .fs-label')?.textContent === '全屏');
+  assert.equal(await p.locator('#fsBtn').evaluate((el) => el.classList.contains('is-fs')), false);
   assert.equal(await isFullScreen(harness), false);
 });
 
@@ -1104,4 +1126,212 @@ test('E2E-09 折叠侧边栏、每册一个隔断、多册切换与偏好持久�
   s = await snapshot(p);
   assert.equal(s.book, 'grade9-vol1');
   assert.equal(await p.title(), '九年级上册 · Unit 1–6 · 早读跟读词汇');
+});
+
+test('E2E-10 侧边栏三标签、生词表星标与红点、搜索定位、关于卡片、设置与单词列表弹窗', async () => {
+  await resetApp(harness);
+  const p = harness.page;
+  assert.equal(await p.locator('#themeBtn').innerText(), '夜间模式');
+
+  // 侧边栏三个可点击标签，关于右侧为浅色小号版本号
+  const tabs = await p.locator('#sideTabs .side-tab').evaluateAll((els) =>
+    els.map((el) => ({
+      tab: el.getAttribute('data-tab'),
+      text: (el.textContent ?? '').replace(/\s+/g, ''),
+      selected: el.getAttribute('aria-selected'),
+    })),
+  );
+  assert.deepEqual(
+    tabs.map((t) => [t.tab, t.text]),
+    [
+      ['list', '早读列表'],
+      ['stars', '生词表'],
+      ['about', '关于v1.0.0'],
+    ],
+  );
+  const verStyle = await p.locator('#sideTabs .ver').evaluate((el) => {
+    const s = getComputedStyle(el);
+    return { fontSize: parseFloat(s.fontSize), color: s.color, text: el.textContent ?? '' };
+  });
+  assert.equal(verStyle.text, 'v1.0.0');
+  assert.ok(verStyle.fontSize <= 10, '版本号字号更小');
+  const tabColor = await p.locator('#sideTabs .side-tab.on').evaluate((el) => getComputedStyle(el).color);
+  assert.notEqual(verStyle.color, tabColor, '版本号颜色更淡');
+
+  assert.equal(await p.locator('#panelList').isVisible(), true);
+  assert.equal(await p.locator('#panelStars').isHidden(), true);
+  assert.equal(await p.locator('#panelAbout').isHidden(), true);
+  assert.equal(await p.locator('#favDot').isHidden(), true, '初始无新收藏，不显示红点');
+
+  // 空生词表
+  await p.locator('.side-tab[data-tab="stars"]').click();
+  assert.equal(await p.locator('#panelStars').isVisible(), true);
+  assert.equal(await p.locator('#starList .star-item').count(), 0);
+  assert.ok((await p.locator('.star-empty').innerText()).includes('还没有生词'));
+  await p.locator('.side-tab[data-tab="list"]').click();
+
+  // 主界面每页1词卡片左下角有星标，点击加入生词表并持久化
+  const fav = p.locator('#cards .solo-card .solo-fav-btn');
+  assert.equal(await fav.count(), 1);
+  assert.equal(((await fav.textContent()) ?? '').replace(/\s+/g, ''), '☆收藏');
+  await fav.click();
+  assert.equal(await p.locator('#cards .solo-card .solo-fav-btn').getAttribute('aria-pressed'), 'true');
+  assert.ok((await p.locator('#cards .solo-card .solo-fav-btn').innerText()).includes('已收藏'));
+  assert.equal(await p.locator('#toast').innerText(), '已加入生词表：leisure');
+  assert.deepEqual(
+    await p.evaluate(() => JSON.parse(localStorage.getItem('earlyReadingFavorites') ?? '[]')),
+    [{ book: 'grade9-vol1', unit: 1, word: 'leisure' }],
+  );
+  assert.equal(await p.locator('#favDot').isVisible(), true, '收藏后生词表标签出现红点');
+
+  // 点开生词表：红点消失，生词表里能看到、定位、移除
+  await p.locator('.side-tab[data-tab="stars"]').click();
+  assert.equal(await p.locator('#favDot').isHidden(), true, '点开生词表后红点消失');
+  assert.equal(await p.locator('#starList .star-item').count(), 1);
+  assert.ok((await p.locator('#starList .star-item').innerText()).includes('leisure'));
+  assert.ok((await p.locator('#starList .star-item').innerText()).includes('九年级上册 · Unit 1'));
+  await p.locator('#starList .star-item').click();
+  let s = await snapshot(p);
+  assert.equal(s.book, 'grade9-vol1');
+  assert.equal(s.state.unit, 1);
+  assert.equal(s.state.page, 1);
+  assert.equal(await p.locator('#toast').innerText(), '已定位：leisure');
+  await p.locator('.side-tab[data-tab="stars"]').click();
+  await p.locator('#starList .star-remove').click();
+  assert.equal(await p.locator('#starList .star-item').count(), 0);
+  assert.equal(await p.evaluate(() => localStorage.getItem('earlyReadingFavorites')), '[]');
+  await p.locator('.side-tab[data-tab="list"]').click();
+
+  // 普通多词卡片同样有左下角星标
+  await openAdvanced(p);
+  await p.locator('#perPageSel').selectOption('4');
+  await closeAdvanced(p);
+  assert.equal(await p.locator('#cards .card .card-foot .fav-btn').count(), 4);
+  await p.locator('#cards .card .fav-btn').first().click();
+  assert.equal(await p.locator('#cards .card .fav-btn').first().getAttribute('aria-pressed'), 'true');
+  assert.equal(await p.locator('#favDot').isVisible(), true, '新增收藏后红点再次出现');
+  await p.reload({ waitUntil: 'load' });
+  await p.waitForFunction(() => window.__earlyReadingTest !== undefined, undefined, { timeout: 30000 });
+  assert.equal(await p.locator('#cards .card .fav-btn.on').count(), 1, '星标重载后保留');
+  assert.equal(await p.locator('#favDot').isVisible(), true, '未查看的新收藏红点重载后仍在');
+  await p.locator('.side-tab[data-tab="stars"]').click();
+  assert.equal(await p.locator('#favDot').isHidden(), true);
+  assert.equal(await p.locator('#starList .star-item').count(), 1);
+  await p.reload({ waitUntil: 'load' });
+  await p.waitForFunction(() => window.__earlyReadingTest !== undefined, undefined, { timeout: 30000 });
+  assert.equal(await p.locator('#favDot').isHidden(), true, '查看过的收藏红点重载后仍不显示');
+  assert.equal(await p.locator('#favCountText').innerText(), '共 1 词');
+  await p.locator('.side-tab[data-tab="list"]').click();
+  await openAdvanced(p);
+  await p.locator('#perPageSel').selectOption('1');
+  await closeAdvanced(p);
+
+  // 搜索栏在侧边栏底部，左侧是设置按钮
+  assert.equal(
+    await p.evaluate(() => document.querySelector('#settingsBtn')?.nextElementSibling?.id),
+    'searchWrap',
+  );
+  await p.locator('#wordSearch').fill('treatment');
+  assert.equal(await p.locator('#searchResults').isVisible(), true);
+  assert.equal(await p.locator('#searchResults .search-hit').count(), 1);
+  assert.ok((await p.locator('#searchResults .search-hit').innerText()).includes('treatment'));
+  await p.locator('#wordSearch').press('Enter');
+  s = await snapshot(p);
+  assert.equal(s.state.unit, 1);
+  assert.equal(s.state.page, 2);
+  assert.equal(await p.locator('#cards .solo-word').getAttribute('data-word'), 'treatment');
+  assert.equal(await p.locator('#toast').innerText(), '已定位：treatment');
+  assert.equal(await p.locator('#wordSearch').inputValue(), '');
+
+  // 跨册搜索并定位
+  await p.locator('#wordSearch').fill('let');
+  await p.locator('#searchResults .search-hit').first().click();
+  s = await waitForSnapshot(p, (cur) => cur.book === 'grade7-vol1' && cur.state.page === 1, '搜索定位到七上 let');
+  assert.equal(s.state.unit, 1);
+  assert.equal(await p.locator('#cards .solo-word').getAttribute('data-word'), 'let');
+  assert.equal(await p.locator('#toast').innerText(), '已定位：let');
+
+  // 搜索无结果提示
+  await p.locator('#wordSearch').fill('zzzznotaword');
+  assert.ok((await p.locator('#searchResults').innerText()).includes('没有找到匹配的单词'));
+  await p.locator('#wordSearch').press('Escape');
+  assert.equal(await p.locator('#searchResults').isHidden(), true);
+
+  // 关于面板：顶部 GitHub 账号卡片（头像图片 + 名字 + 右侧跳转）、软件信息
+  await p.locator('.side-tab[data-tab="about"]').click();
+  assert.equal(await p.locator('#panelAbout').isVisible(), true);
+  const gh = p.locator('#githubLink');
+  assert.ok((await gh.innerText()).includes('Shiina-Luka'));
+  assert.equal(await gh.locator('.gh-avatar').count(), 1);
+  const avatar = gh.locator('.gh-avatar-img');
+  assert.equal(await avatar.count(), 1);
+  assert.match((await avatar.getAttribute('src')) || '', /assets\/github-avatar\.jpg$/);
+  assert.ok((await avatar.evaluate((el) => (el as HTMLImageElement).naturalWidth)) > 0, 'GitHub 头像本地图片已加载');
+  assert.equal(await gh.locator('.gh-go').count(), 0, '右侧跳转按钮已取消，整卡可点');
+  const ghChildren = await gh.evaluate((el) => Array.from(el.children).map((c) => c.className));
+  assert.deepEqual(ghChildren, ['gh-avatar', 'gh-info']);
+  const ghSizes = await gh.evaluate((el) => ({
+    avatar: parseFloat(getComputedStyle(el.querySelector('.gh-avatar')!).width),
+    name: parseFloat(getComputedStyle(el.querySelector('.gh-info strong')!).fontSize),
+    cursor: getComputedStyle(el).cursor,
+  }));
+  assert.ok(ghSizes.avatar >= 50, '头像已放大');
+  assert.ok(ghSizes.name >= 15, '名字字号已放大');
+  assert.equal(ghSizes.cursor, 'pointer');
+  assert.ok((await p.locator('#panelAbout').innerText()).includes('v1.0.0'));
+  assert.ok((await p.locator('#panelAbout').innerText()).includes('纯离线'));
+
+  // 点击顶部“第 X / Y 词”打开当前单元完整单词列表弹窗，可点击单词定位
+  await p.locator('.side-tab[data-tab="list"]').click();
+  await p.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn[data-unit="2"]').click();
+  s = await waitForSnapshot(p, (cur) => cur.book === 'grade9-vol1' && cur.state.unit === 2 && cur.state.page === 1, '切到九上 Unit 2');
+  await p.locator('#pageInfo').click();
+  assert.equal(await p.locator('#wordListModal').isVisible(), true);
+  assert.ok((await p.locator('#wordListTitle').innerText()).startsWith('Unit 2 ·'));
+  assert.equal(await p.locator('#wordListSub').innerText(), '共 45 词 · 点击单词可定位到该词');
+  assert.equal(await p.locator('#wordListBody .word-list-item').count(), 45);
+  const targetWl = p.locator('#wordListBody .word-list-item').nth(6);
+  const targetWord = (await targetWl.getAttribute('data-wl-word')) || '';
+  assert.equal(await targetWl.evaluate((el) => el.classList.contains('current')), false);
+  await targetWl.click();
+  assert.equal(await p.locator('#wordListModal').isHidden(), true);
+  s = await waitForSnapshot(p, (cur) => cur.state.unit === 2 && cur.state.page === 7, '单词列表定位到第 7 词');
+  assert.equal(await p.locator('#cards .solo-word').getAttribute('data-word'), targetWord);
+  assert.equal(await p.locator('#toast').innerText(), '已定位：' + targetWord);
+  // Esc 与关闭按钮都能关闭单词列表弹窗；“全部单元”时列出整册
+  await p.locator('#pageInfo').click();
+  assert.equal(await p.locator('#wordListModal').isVisible(), true);
+  assert.equal(await p.locator('#wordListBody .word-list-item.current').getAttribute('data-wl-word'), targetWord);
+  await p.keyboard.press('Escape');
+  assert.equal(await p.locator('#wordListModal').isHidden(), true);
+  await p.locator('#bookList .book-group[data-book="grade9-vol1"] .unit-btn[data-unit="all"]').click();
+  await waitForSnapshot(p, (cur) => cur.state.unit === 'all', '回到全部单元');
+  await p.locator('#pageInfo').click();
+  assert.ok((await p.locator('#wordListTitle').innerText()).includes('全部单词'));
+  assert.equal(await p.locator('#wordListBody .word-list-item').count(), 263);
+  await p.locator('#wordListClose').click();
+  assert.equal(await p.locator('#wordListModal').isHidden(), true);
+
+  // 设置按钮打开弹窗，原顶栏设置按钮已删除
+  assert.equal(await p.locator('#advBtn').count(), 0);
+  assert.equal(await p.locator('#advanced').isVisible(), false);
+  await p.locator('.side-tab[data-tab="list"]').click();
+  await p.locator('.side-tab[data-tab="about"]').click();
+  await p.locator('#settingsBtn').click();
+  assert.equal(await p.locator('#settingsModal').isVisible(), true);
+  assert.equal(await p.locator('#advanced').isVisible(), true);
+  assert.equal(await p.locator('#speedSel').isVisible(), true);
+  assert.equal(await p.locator('#perPageSel').isVisible(), true);
+  await p.locator('#settingsModal').click({ position: { x: 5, y: 5 } });
+  assert.equal(await p.locator('#settingsModal').isHidden(), true);
+
+  // 全屏按钮固定在屏幕右下角
+  const fsRect = await p.locator('#fsBtn').evaluate((el) => {
+    const r = el.getBoundingClientRect();
+    const s = getComputedStyle(el);
+    return { right: innerWidth - r.right, bottom: innerHeight - r.bottom, position: s.position };
+  });
+  assert.equal(fsRect.position, 'fixed');
+  assert.ok(fsRect.right >= 0 && fsRect.right <= 32, '全屏按钮贴近右边缘');
+  assert.ok(fsRect.bottom >= 0 && fsRect.bottom <= 32, '全屏按钮贴近下边缘');
 });

@@ -1,6 +1,6 @@
 {
   "name": "@early-reading/android-shell",
-  "version": "0.2.0-beta.1",
+  "version": "1.0.0",
   "private": true,
   "description": "九上英语早读跟读词汇 — Capacitor Android 壳（复用桌面 renderer 与 AudioPort）"
 }

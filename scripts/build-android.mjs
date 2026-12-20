@@ -86,6 +86,7 @@ await writeFile(path.join(webOut, 'index.html'), androidHtml, 'utf8');
 await writeFile(path.join(webOut, 'android-bootstrap.js'), bootstrapJs, 'utf8');
 await copyFile(path.join(desktopDist, 'renderer.js'), path.join(webOut, 'renderer.js'));
 await copyFile(path.join(desktopDist, 'style.css'), path.join(webOut, 'style.css'));
+await cp(path.join(desktopDist, 'assets'), path.join(webOut, 'assets'), { recursive: true });
 // 整库复制（pack.json + vocab.json + audio/unitN.mp3），WebView 内相对路径 ./packs/<id>/... 读取。
 for (const { dir, pack } of bookSources) {
   await cp(dir, path.join(webOut, 'packs', pack.id), { recursive: true });

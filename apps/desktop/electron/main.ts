@@ -1,10 +1,12 @@
-import { app, BrowserWindow, ipcMain, Menu, protocol, session } from 'electron';
+import { app, BrowserWindow, ipcMain, Menu, protocol, session, shell } from 'electron';
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import type { BookPayload, LibraryPayload, PackManifest, VocabData } from '@early-reading/core';
 
 const SCHEME = 'early-reading';
 const MIME_MP3 = 'audio/mpeg';
+// 仅允许从“关于”面板打开这一个仓库地址（系统默认浏览器），不接受渲染层传入任意 URL。
+const REPO_URL = 'https://github.com/Shiina-Luka/early-reading';
 
 protocol.registerSchemesAsPrivileged([
   {
@@ -186,6 +188,14 @@ function registerIpc(): void {
     const target = !win.isFullScreen();
     win.setFullScreen(target);
     return target;
+  });
+  ipcMain.handle('early-reading:open-repo', async () => {
+    try {
+      await shell.openExternal(REPO_URL);
+      return true;
+    } catch {
+      return false;
+    }
   });
 }
 

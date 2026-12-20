@@ -13,6 +13,7 @@ export const SPEED_LABELS: readonly string[] = ['很慢', '较慢', '适中', '�
 export const PER_PAGE_OPTIONS: readonly number[] = [1, 4, 6, 8, 10];
 export const GAP_OPTIONS: readonly number[] = [0, 2, 3, 4];
 export const PREFS_KEY = 'morningVocab';
+export const APP_VERSION = '1.0.0';
 export const TOAST_DURATION_MS = 1800;
 export const GAP_THRESHOLD_GRACE_SECONDS = 0.1;
 

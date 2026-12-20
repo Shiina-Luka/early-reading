@@ -9,7 +9,7 @@
 </head>
 <body data-theme="light">
 
-<div class="topbar">
+<header class="topbar">
   <div class="brand">
     <div class="title" id="brandTitle">英语早读跟读词汇</div>
     <div class="sub" id="brandSub">新仁爱英语 · 多册词汇</div>
@@ -18,47 +18,74 @@
     <button id="modePage" type="button" class="on" title="翻页模式">翻页</button>
     <button id="modeScroll" type="button" title="连续滚动">连续</button>
     <button id="prevBtn" type="button" title="上一个">◀</button>
-    <span id="pageInfo">第 1 / 1 页</span>
+    <button id="pageInfo" class="page-info" type="button" title="查看当前单元单词列表" aria-haspopup="dialog">第 1 / 1 页</button>
     <button id="nextBtn" type="button" title="下一个">▶</button>
     <button id="autoBtn" type="button" title="播放/暂停本单元音频">▶ 播放</button>
     <button id="modeBtn" type="button" title="切换播放方式：整段念 / 逐词连读两遍">整段念</button>
     <button id="followBtn" type="button" title="播放并跟随单词">跟读</button>
-    <button id="advBtn" type="button" title="更多设置">设置</button>
   </div>
   <div class="top-actions">
-    <button id="themeBtn" type="button">夜间高对比</button>
-    <button id="fsBtn" type="button">全屏</button>
+    <button id="themeBtn" type="button">夜间模式</button>
   </div>
-</div>
+</header>
 
 <div class="workspace">
-  <aside class="sidebar" id="sidebar" aria-label="早读列表">
+  <aside class="sidebar" id="sidebar" aria-label="侧边栏">
     <div class="sidebar-head">
-      <span class="sidebar-title">早读列表</span>
+      <span class="sidebar-title">功能导航</span>
       <button id="sidebarToggle" type="button" title="折叠侧边栏" aria-expanded="true">«</button>
     </div>
-    <nav class="book-list" id="bookList"></nav>
-  </aside>
-  <div class="content">
-    <div class="toolbar">
-      <div class="controls advanced" id="advanced" hidden>
-        <select id="speedSel" title="播放/滚动速度">
-          <option value="0">很慢</option><option value="1">较慢</option><option value="2" selected>适中</option><option value="3">较快</option><option value="4">很快</option>
-        </select>
-        <select id="perPageSel" title="每页词条数">
-          <option value="1" selected>每页 1 词</option><option value="4">每页 4 词</option><option value="6">每页 6 词</option><option value="8">每页 8 词</option><option value="10">每页 10 词</option>
-        </select>
-        <button id="fontMinus" type="button" title="缩小字号">A−</button>
-        <button id="fontPlus" type="button" title="放大字号">A+</button>
-        <span class="gap-label">换词间隔</span>
-        <button class="gap-btn" type="button" data-gap="0" title="读完一个词立刻换下一个">0 秒</button>
-        <button class="gap-btn" type="button" data-gap="2" title="读完一个词后停 2 秒再换">2 秒</button>
-        <button class="gap-btn" type="button" data-gap="3" title="读完一个词后停 3 秒再换">3 秒</button>
-        <button class="gap-btn" type="button" data-gap="4" title="读完一个词后停 4 秒再换">4 秒</button>
-        <span id="resultCount"></span>
+
+    <div class="side-tabs" id="sideTabs" role="tablist" aria-label="侧边栏功能">
+      <button class="side-tab on" type="button" role="tab" aria-selected="true" aria-controls="panelList" data-tab="list">早读列表</button>
+      <button class="side-tab" type="button" role="tab" aria-selected="false" aria-controls="panelStars" data-tab="stars">生词表<span class="fav-dot" id="favDot" hidden aria-label="有新的收藏"></span></button>
+      <button class="side-tab side-tab-about" type="button" role="tab" aria-selected="false" aria-controls="panelAbout" data-tab="about">关于<small class="ver" data-version>v1.0.0</small></button>
+    </div>
+
+    <div class="side-panel" id="panelList" data-panel="list" role="tabpanel">
+      <nav class="book-list" id="bookList"></nav>
+    </div>
+
+    <div class="side-panel" id="panelStars" data-panel="stars" role="tabpanel" hidden>
+      <div class="stars-head"><span>已标星生词</span><span id="favCountText"></span></div>
+      <div class="star-list" id="starList"></div>
+    </div>
+
+    <div class="side-panel" id="panelAbout" data-panel="about" role="tabpanel" hidden>
+      <div class="about-inner">
+        <button class="gh-card" id="githubLink" type="button" title="在浏览器中打开 GitHub 仓库">
+          <span class="gh-avatar" aria-hidden="true">
+            <img class="gh-avatar-img" src="./assets/github-avatar.jpg" alt="">
+          </span>
+          <span class="gh-info"><strong>Shiina-Luka</strong><small>Shiina-Luka / early-reading</small></span>
+        </button>
+        <div class="about-card">
+          <div class="about-app">仁爱版初中英语早读跟读词汇</div>
+          <div class="about-version" data-version>v1.0.0</div>
+          <p>纯离线早读 / 跟读工具，收录五册 30 个单元、2213 个词条与官方录音，词表与音频随安装包分发。</p>
+          <ul class="about-list">
+            <li>整段朗读、逐词×2、跟读模式</li>
+            <li>生词表与偏好保存在本机</li>
+            <li>运行时不联网，无第三方资源</li>
+          </ul>
+        </div>
+        <div class="about-foot">MIT License · © 2026 EarlyReading</div>
       </div>
     </div>
 
+    <div class="sidebar-foot">
+      <button id="settingsBtn" class="icon-btn" type="button" title="设置" aria-label="打开设置" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+      </button>
+      <div class="search-wrap" id="searchWrap">
+        <span class="search-ico" aria-hidden="true">⌕</span>
+        <input id="wordSearch" class="search-input" type="search" placeholder="搜索单词定位…" autocomplete="off" spellcheck="false" aria-label="搜索单词并定位">
+        <div class="search-results" id="searchResults" hidden></div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="content">
     <main id="stage">
       <div id="cards"></div>
       <div id="empty">没有找到匹配的词汇，换个关键词试试～</div>
@@ -72,6 +99,51 @@
       </div>
     </footer>
   </div>
+</div>
+
+<button id="fsBtn" class="fs-fab" type="button" title="全屏" aria-label="进入全屏">
+  <svg class="fs-ico fs-ico-enter" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"></path><path d="M16 3h3a2 2 0 0 1 2 2v3"></path><path d="M8 21H5a2 2 0 0 1-2-2v-3"></path><path d="M16 21h3a2 2 0 0 0 2-2v-3"></path></svg>
+  <svg class="fs-ico fs-ico-exit" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v3a2 2 0 0 1-2 2H3"></path><path d="M21 8h-3a2 2 0 0 1-2-2V3"></path><path d="M3 16h3a2 2 0 0 1 2 2v3"></path><path d="M16 21v-3a2 2 0 0 1 2-2h3"></path></svg>
+  <span class="fs-label">全屏</span>
+</button>
+
+<div class="modal-backdrop" id="settingsModal" hidden>
+  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-head">
+      <h2 id="settingsTitle">设置</h2>
+      <button id="settingsClose" class="modal-close" type="button" aria-label="关闭设置">✕</button>
+    </div>
+    <div class="controls advanced" id="advanced">
+      <select id="speedSel" title="播放/滚动速度">
+        <option value="0">很慢</option><option value="1">较慢</option><option value="2" selected>适中</option><option value="3">较快</option><option value="4">很快</option>
+      </select>
+      <select id="perPageSel" title="每页词条数">
+        <option value="1" selected>每页 1 词</option><option value="4">每页 4 词</option><option value="6">每页 6 词</option><option value="8">每页 8 词</option><option value="10">每页 10 词</option>
+      </select>
+      <button id="fontMinus" type="button" title="缩小字号">A−</button>
+      <button id="fontPlus" type="button" title="放大字号">A+</button>
+      <span class="gap-label">换词间隔</span>
+      <button class="gap-btn" type="button" data-gap="0" title="读完一个词立刻换下一个">0 秒</button>
+      <button class="gap-btn" type="button" data-gap="2" title="读完一个词后停 2 秒再换">2 秒</button>
+      <button class="gap-btn" type="button" data-gap="3" title="读完一个词后停 3 秒再换">3 秒</button>
+      <button class="gap-btn" type="button" data-gap="4" title="读完一个词后停 4 秒再换">4 秒</button>
+      <span id="resultCount"></span>
+    </div>
+    <p class="modal-tip">设置会立即生效并自动记住；翻页模式、每页词数、字号与换词间隔随时可调。点击空白处或按 Esc 关闭。</p>
+  </section>
+</div>
+
+<div class="modal-backdrop word-list-backdrop" id="wordListModal" hidden>
+  <section class="modal word-list-modal" role="dialog" aria-modal="true" aria-labelledby="wordListTitle">
+    <div class="modal-head">
+      <div class="word-list-heading">
+        <h2 id="wordListTitle">单词列表</h2>
+        <span id="wordListSub" class="word-list-sub"></span>
+      </div>
+      <button id="wordListClose" class="modal-close" type="button" aria-label="关闭单词列表">✕</button>
+    </div>
+    <div class="word-list-body" id="wordListBody"></div>
+  </section>
 </div>
 
 <div id="toast"></div>

@@ -206,13 +206,45 @@ export function wordIndexAtTime(
   return found;
 }
 
+export interface FavoriteButtonModel {
+  key: string;
+  on: boolean;
+}
+
+const FAV_ICON_OFF = '☆';
+const FAV_ICON_ON = '★';
+
+/** 生词表星标按钮：卡片左下角（普通卡与每页1词卡共用）。 */
+export function favButtonHtml(fav: FavoriteButtonModel, extraClass = ''): string {
+  const label = fav.on ? '已收藏，点击移出生词表' : '加入生词表';
+  return (
+    '<button class="fav-btn' +
+    (fav.on ? ' on' : '') +
+    (extraClass ? ' ' + extraClass : '') +
+    '" type="button" data-fav="' +
+    escapeHtml(fav.key) +
+    '" aria-pressed="' +
+    (fav.on ? 'true' : 'false') +
+    '" aria-label="' +
+    label +
+    '" title="' +
+    label +
+    '"><span class="fav-ico" aria-hidden="true">' +
+    (fav.on ? FAV_ICON_ON : FAV_ICON_OFF) +
+    '</span><span class="fav-text">' +
+    (fav.on ? '已收藏' : '收藏') +
+    '</span></button>'
+  );
+}
+
 export interface CardModelOptions {
   query: string;
   follow: boolean;
+  favorite?: FavoriteButtonModel;
 }
 
 /** 原版 cardHTML（L449–L470）逐字复写；普通卡的序号是当前切片内的 i+1。 */
-export function cardHtml(e: VocabWord, i: number, q: string): string {
+export function cardHtml(e: VocabWord, i: number, q: string, favorite?: FavoriteButtonModel): string {
   const ipaHtml = e.ipa
     .map((x, k) =>
       k === 0
@@ -257,12 +289,20 @@ export function cardHtml(e: VocabWord, i: number, q: string): string {
     defs +
     '</div>' +
     (e.note ? '<div class="note">备注：' + escapeHtml(e.note) + '</div>' : '') +
+    (favorite ? '<div class="card-foot">' + favButtonHtml(favorite) + '</div>' : '') +
     '</article>'
   );
 }
 
-/** 原版 soloHTML（L472–L496）。 */
-export function soloHtml(e: VocabWord, globalIdx: number, total: number, q: string, follow: boolean): string {
+/** 原版 soloHTML（L472–L496）；favorite 存在时在卡片左下角渲染星标按钮。 */
+export function soloHtml(
+  e: VocabWord,
+  globalIdx: number,
+  total: number,
+  q: string,
+  follow: boolean,
+  favorite?: FavoriteButtonModel,
+): string {
   const ipaHtml = e.ipa
     .map((x, k) =>
       k === 0 ? highlight(x, q) : '<span class="ipa-alt">又读 ' + highlight(x, q) + '</span>',
@@ -323,6 +363,7 @@ export function soloHtml(e: VocabWord, globalIdx: number, total: number, q: stri
     '<button type="button" id="soloPrev">◀ 上一个词</button>' +
     '<button type="button" id="soloNext">下一个词 ▶</button>' +
     '</div>' +
+    (favorite ? favButtonHtml(favorite, 'solo-fav-btn') : '') +
     '</article>'
   );
 }

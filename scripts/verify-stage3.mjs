@@ -41,9 +41,11 @@ check(
 // 阶段1已经过用户确认的候选映射：逻辑单元 -> 用户独立提供的原始音频文件。
 const sourceForUnit = { 1: 'Unit_1.mp3', 2: 'Unit_3.mp3', 3: 'Unit_2.mp3', 4: 'Unit_4.mp3', 5: 'Unit_5.mp3', 6: 'Unit_6.mp3' };
 const audioEvidence = [];
+// 原始音频对照目录：优先仓库内 aideo/，若已移至工作区根目录则回退 ../aideo。
+const originalAudioDir = existsSync(path.join(root, 'aideo')) ? path.join(root, 'aideo') : path.resolve(root, '..', 'aideo');
 for (const unit of manifest.units) {
   const normalized = readFileSync(path.join(packRoot, unit.audio));
-  const original = readFileSync(path.join(root, 'aideo', sourceForUnit[unit.id]));
+  const original = readFileSync(path.join(originalAudioDir, sourceForUnit[unit.id]));
   const normalizedHash = sha256(normalized);
   const originalHash = sha256(original);
   const item = {
@@ -138,90 +140,65 @@ for (const id of expectedPackIds.filter((x) => x !== 'grade9-vol1')) {
   });
 }
 
-// ---- 桌面壳：CSS / DOM 审计 -------------------------------------------------
-const htmlPath = path.join(root, '九上英语早读跟读词汇.html');
-const originalHtml = readFileSync(htmlPath, 'utf8').replace(/\r\n/g, '\n');
+// ---- 桌面壳：CSS / DOM 契约审计 ---------------------------------------------
 const appHtml = readFileSync(path.join(root, 'apps', 'desktop', 'src', 'index.html'), 'utf8').replace(/\r\n/g, '\n');
-const originalCss = originalHtml.split('<style>\n', 2)[1].split('\n</style>', 1)[0];
-const appCss = readFileSync(path.join(root, 'apps', 'desktop', 'src', 'style.css'), 'utf8').replace(/\r\n/g, '\n').replace(/\n$/, '');
-const originalBody = originalHtml.split('<body data-theme="light">', 2)[1].split('\n<script>', 1)[0];
-const appBody = appHtml.split('<body data-theme="light">', 2)[1].split('\n<script ', 1)[0];
-// Android 阶段 A 仅在文件末尾追加窄屏媒体查询；桌面 CSS 其余部分必须保留。
-const narrowCssMarker = '\n\n/* ---- 窄屏 / Android 竖屏：顶部操作完整可见、可触摸，不靠横向裁切 ---- */\n';
-const cssParts = appCss.split(narrowCssMarker);
-const desktopCss = cssParts[0];
-const narrowCss = cssParts.slice(1).join(narrowCssMarker);
-const narrowCssValid = cssParts.length === 2 && narrowCss.startsWith('@media(max-width:760px){') && narrowCss.trim().endsWith('}');
-
-// 多册改造只允许：移除 .unitbar 与旧 .unit-btn 布局 4 行，新增侧边栏/分组/内容区规则。
-const sidebarBlockStart = '/* ---- 多册工作区：可折叠侧边栏（每册一个隔断）+ 右侧内容 ---- */';
-const removedCssLines = [
-  '.unitbar{display:flex;gap:6px;padding:4px 20px;background:var(--panel);border-bottom:1px solid var(--line);overflow-x:auto;flex:none}',
-  '.unit-btn{flex:none;min-width:96px;max-width:172px;text-align:left;padding:4px 9px;display:flex;flex-direction:column;gap:1px}',
-  '.unit-btn b{font-size:clamp(13px,1vw,19px)}',
-  '.unit-btn small{font-size:clamp(9px,.6vw,11px);color:var(--muted);line-height:1.15;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:154px}',
+const appCss = readFileSync(path.join(root, 'apps', 'desktop', 'src', 'style.css'), 'utf8').replace(/\r\n/g, '\n');
+const requiredCss = [
+  '.side-tabs', '.side-tab', '.star-item', '.gh-card', '.about-inner', '.sidebar-foot',
+  '.search-results', '.fav-btn', '.solo-fav-btn', '.fs-fab', '.fs-fab.is-fs', '.fav-dot', '.word-list-item',
+  '.modal-backdrop', '.modal', '.card', '.solo-card', '.book-group', '.unit-btn',
 ];
-const origLines = originalCss.split('\n');
-const deskLines = desktopCss.split('\n');
-const removedActual = origLines.filter((l) => !deskLines.includes(l));
-const addedActual = deskLines.filter((l) => !origLines.includes(l));
-const sidebarStartIdx = deskLines.indexOf(sidebarBlockStart);
-const toolbarIdx = deskLines.findIndex((l) => l.startsWith('.toolbar{'));
-const contentIdx = deskLines.indexOf('.content{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column}');
-const addedInAllowedBlock = addedActual.filter((l) => {
-  const i = deskLines.indexOf(l);
-  return (i >= sidebarStartIdx && i < toolbarIdx) || i === contentIdx;
-});
 check(
-  '原桌面 CSS 除“移除横向单元栏 + 新增侧边栏/分组”外逐行保留，且仅在末尾追加窄屏覆盖',
-  narrowCssValid &&
-    sidebarStartIdx > 0 &&
-    toolbarIdx > sidebarStartIdx &&
-    contentIdx > 0 &&
-    removedActual.length === removedCssLines.length &&
-    removedActual.every((l) => removedCssLines.includes(l)) &&
-    addedActual.length > 0 &&
-    addedActual.length === addedInAllowedBlock.length &&
-    ['sidebar', 'book-group', 'book-head', 'book-units'].every((token) => desktopCss.includes(token)),
-  {
-    originalDesktopChars: originalCss.length,
-    retainedDesktopChars: desktopCss.length,
-    narrowOverrideChars: narrowCss.length,
-    removed: removedActual.length,
-    added: addedActual.length,
-  },
+  '界面样式覆盖新版侧边栏 / 生词表 / 关于 / 搜索 / 设置弹窗 / 星标 / 右下角全屏，并保留卡片与窄屏适配',
+  requiredCss.every((token) => appCss.includes(token)) &&
+    appCss.includes('@media(max-width:760px){') &&
+    appCss.includes('.sidebar.collapsed') &&
+    !appCss.includes('http://') &&
+    !appCss.includes('https://') &&
+    existsSync(path.join(root, 'apps', 'desktop', 'src', 'assets', 'github-avatar.jpg')),
+  { chars: appCss.length, missing: requiredCss.filter((token) => !appCss.includes(token)) },
 );
 
-const normalizeLines = (s) => s.split('\n').map((l) => l.trim()).join('\n');
-const origTail = normalizeLines(originalBody.slice(originalBody.indexOf('<div class="toolbar">')));
-const appTailFull = normalizeLines(appBody.slice(appBody.indexOf('<div class="toolbar">')));
-const tailEnd = '</footer>';
-const appTail = appTailFull.slice(0, appTailFull.indexOf(tailEnd) + tailEnd.length);
-const origTailCut = origTail.slice(0, origTail.indexOf(tailEnd) + tailEnd.length);
 const controlIds = [
-  'modePage', 'modeScroll', 'prevBtn', 'pageInfo', 'nextBtn', 'autoBtn', 'modeBtn', 'followBtn', 'advBtn',
-  'themeBtn', 'fsBtn', 'advanced', 'speedSel', 'perPageSel', 'fontMinus', 'fontPlus', 'resultCount',
-  'stage', 'cards', 'empty', 'progressBar', 'toast',
+  'modePage', 'modeScroll', 'prevBtn', 'pageInfo', 'nextBtn', 'autoBtn', 'modeBtn', 'followBtn',
+  'themeBtn', 'fsBtn', 'sidebarToggle', 'sideTabs', 'settingsBtn', 'settingsModal', 'settingsClose',
+  'advanced', 'speedSel', 'perPageSel', 'fontMinus', 'fontPlus', 'resultCount',
+  'bookList', 'starList', 'wordSearch', 'searchResults', 'githubLink', 'favDot', 'wordListModal',
+  'wordListClose', 'wordListBody', 'stage', 'cards', 'empty', 'progressBar', 'toast',
 ];
+const settingsModalAt = appHtml.indexOf('id="settingsModal"');
+const advancedAt = appHtml.indexOf('id="advanced"');
+const headerEndAt = appHtml.indexOf('</header>');
 check(
-  '多册 DOM：新增可折叠侧边栏（每册一个隔断）与内容区，移除横向 unitBar，其余控件标记不变',
-  appBody.includes('<div class="workspace">') &&
-    appBody.includes('<aside class="sidebar" id="sidebar"') &&
-    appBody.includes('<div class="sidebar-head">') &&
-    appBody.includes('<button id="sidebarToggle"') &&
-    appBody.includes('<nav class="book-list" id="bookList">') &&
-    appBody.includes('<div class="content">') &&
-    appBody.includes('id="brandTitle"') &&
-    appBody.includes('id="brandSub"') &&
-    !appBody.includes('unitBar') &&
-    appBody.indexOf('id="sidebar"') < appBody.indexOf('<div class="toolbar">') &&
-    controlIds.every((id) => appBody.includes(`id="${id}"`)) &&
-    appTail === origTailCut,
+  '界面 DOM 契约：三标签侧边栏 + 底部设置/搜索 + 弹窗设置 + 卡片星标 + 右下角全屏',
+  appHtml.includes('<div class="workspace">') &&
+    appHtml.includes('<aside class="sidebar" id="sidebar"') &&
+    appHtml.includes('id="bookList"') &&
+    appHtml.includes('data-tab="list"') &&
+    appHtml.includes('data-tab="stars"') &&
+    appHtml.includes('data-tab="about"') &&
+    appHtml.includes('v1.0.0') &&
+    appHtml.includes('>夜间模式<') &&
+    appHtml.includes('assets/github-avatar.jpg') &&
+    appHtml.includes('word-list-modal') &&
+    appHtml.includes('id="settingsBtn"') &&
+    appHtml.includes('id="wordSearch"') &&
+    appHtml.includes('id="githubLink"') &&
+    appHtml.includes('Shiina-Luka') &&
+    appHtml.includes('id="fsBtn"') &&
+    appHtml.indexOf('id="fsBtn"') > headerEndAt &&
+    appHtml.includes('class="fs-fab"') &&
+    !appHtml.includes('id="advBtn"') &&
+    !appHtml.includes('unitBar') &&
+    settingsModalAt > 0 && advancedAt > settingsModalAt &&
+    controlIds.every((id) => appHtml.includes(`id="${id}"`)),
   {
-    chars: appBody.length,
-    toolbarToFooterIdentical: appTail === origTailCut,
-    hasSidebar: appBody.includes('id="sidebar"'),
-    hasUnitBar: appBody.includes('unitBar'),
+    chars: appHtml.length,
+    hasSettingsButton: appHtml.includes('id="settingsBtn"'),
+    oldAdvBtnRemoved: !appHtml.includes('id="advBtn"'),
+    fsButtonOutsideHeader: appHtml.indexOf('id="fsBtn"') > headerEndAt,
+    settingsInsideModal: advancedAt > settingsModalAt,
+    missingIds: controlIds.filter((id) => !appHtml.includes(`id="${id}"`)),
   },
 );
 
