@@ -1,0 +1,45 @@
+{
+  "name": "early-reading",
+  "version": "0.1.0-beta.1",
+  "private": true,
+  "description": "九上英语早读跟读词汇 — 纯离线 Windows 桌面版与 Android 版",
+  "workspaces": [
+    "apps/desktop",
+    "apps/android",
+    "packages/core",
+    "packages/audio"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "node scripts/build.mjs && electron apps/desktop",
+    "test:unit": "tsx --test tests/unit/*.test.ts",
+    "test:e2e": "tsx --test tests/e2e/*.test.ts",
+    "verify:static": "node scripts/verify-stage3.mjs",
+    "verify:installed": "tsx scripts/verify-installed.ts",
+    "build:android": "node scripts/build-android.mjs",
+    "android:sync": "node scripts/build-android.mjs && cap sync android",
+    "android:sync:e2e": "node scripts/build-android.mjs --e2e && cap sync android",
+    "android:apk:debug": "node scripts/build-android.mjs && cap sync android && cd apps/android/android && gradlew.bat assembleDebug",
+    "android:apk:stage-a": "node scripts/build-android.mjs --e2e && cap sync android && cd apps/android/android && gradlew.bat assembleDebug",
+    "verify:android": "node scripts/verify-android.mjs",
+    "verify:android:final": "node scripts/verify-android-final.mjs",
+    "test": "npm run typecheck && npm run build && npm run test:unit && npm run test:e2e && npm run verify:static",
+    "dist:dir": "npm run build && electron-builder --win --dir --x64 --publish never --config electron-builder.yml",
+    "dist:win": "npm run build && electron-builder --win nsis --x64 --publish never --config electron-builder.yml"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "@types/node": "^24.0.0",
+    "electron": "45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.55.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  }
+}

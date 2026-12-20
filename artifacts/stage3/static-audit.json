@@ -1,0 +1,215 @@
+{
+  "generatedAt": "2026-12-19T05:52:42.141Z",
+  "allPassed": true,
+  "summary": "16/16 checks passed",
+  "checks": [
+    {
+      "name": "vocab.json 与阶段1冻结版逐字节相同",
+      "ok": true,
+      "evidence": {
+        "sha256": "d4109e19f2d0c758a855e26bbf5a26e6987780d9eac5b016cc37919cc64874ed",
+        "bytes": 108267
+      }
+    },
+    {
+      "name": "词汇共263条、六单元、逐单元词数与清单一致",
+      "ok": true,
+      "evidence": [
+        {
+          "unit": 1,
+          "words": 31
+        },
+        {
+          "unit": 2,
+          "words": 45
+        },
+        {
+          "unit": 3,
+          "words": 40
+        },
+        {
+          "unit": 4,
+          "words": 58
+        },
+        {
+          "unit": 5,
+          "words": 33
+        },
+        {
+          "unit": 6,
+          "words": 56
+        }
+      ]
+    },
+    {
+      "name": "Unit 1 规范文件 = 原始 Unit_1.mp3，字节数与清单相符",
+      "ok": true,
+      "evidence": {
+        "unit": 1,
+        "normalized": "audio/unit1.mp3",
+        "sourceForVerificationOnly": "Unit_1.mp3",
+        "bytes": 3419714,
+        "sha256": "d3ff94b08e0e881561d22b33c67f3c0d14de98a9457f2ac46b398311cb5f7857"
+      }
+    },
+    {
+      "name": "Unit 2 规范文件 = 原始 Unit_3.mp3，字节数与清单相符",
+      "ok": true,
+      "evidence": {
+        "unit": 2,
+        "normalized": "audio/unit2.mp3",
+        "sourceForVerificationOnly": "Unit_3.mp3",
+        "bytes": 4153861,
+        "sha256": "b58fddb9a655b4e6b162091e08394a6ad11ee6a21cf3c09cddbd8a698c357510"
+      }
+    },
+    {
+      "name": "Unit 3 规范文件 = 原始 Unit_2.mp3，字节数与清单相符",
+      "ok": true,
+      "evidence": {
+        "unit": 3,
+        "normalized": "audio/unit3.mp3",
+        "sourceForVerificationOnly": "Unit_2.mp3",
+        "bytes": 4163543,
+        "sha256": "eb1a93f8cbf41a94da11cb037113b66ef4fab1ec0647fb00ea23de13f8236465"
+      }
+    },
+    {
+      "name": "Unit 4 规范文件 = 原始 Unit_4.mp3，字节数与清单相符",
+      "ok": true,
+      "evidence": {
+        "unit": 4,
+        "normalized": "audio/unit4.mp3",
+        "sourceForVerificationOnly": "Unit_4.mp3",
+        "bytes": 5988282,
+        "sha256": "3685d941bd872504dcdd91439ffc5838a8c1a61ddf0dbb61eb31ce620c27cf0f"
+      }
+    },
+    {
+      "name": "Unit 5 规范文件 = 原始 Unit_5.mp3，字节数与清单相符",
+      "ok": true,
+      "evidence": {
+        "unit": 5,
+        "normalized": "audio/unit5.mp3",
+        "sourceForVerificationOnly": "Unit_5.mp3",
+        "bytes": 3738199,
+        "sha256": "8691df2d68fe8fb26a0995b4fd5bdc1683c5f3d29d1df16ff1ea22695f5383a8"
+      }
+    },
+    {
+      "name": "Unit 6 规范文件 = 原始 Unit_6.mp3，字节数与清单相符",
+      "ok": true,
+      "evidence": {
+        "unit": 6,
+        "normalized": "audio/unit6.mp3",
+        "sourceForVerificationOnly": "Unit_6.mp3",
+        "bytes": 5472312,
+        "sha256": "e4e3b6d0e6836c51e36e290674d658512eef102d11b2421f79c7c1da9afcb4bb"
+      }
+    },
+    {
+      "name": "资源目录只带六个规范命名的 MP3",
+      "ok": true,
+      "evidence": [
+        "unit1.mp3",
+        "unit2.mp3",
+        "unit3.mp3",
+        "unit4.mp3",
+        "unit5.mp3",
+        "unit6.mp3"
+      ]
+    },
+    {
+      "name": "内联 CSS 与原 HTML 逐字符相同（仅拆成独立本地文件）",
+      "ok": true,
+      "evidence": {
+        "chars": 8649
+      }
+    },
+    {
+      "name": "静态表单 DOM 与原 HTML 逐字符相同（仅拆出脚本并增加 CSP）",
+      "ok": true,
+      "evidence": {
+        "chars": 2469
+      }
+    },
+    {
+      "name": "运行代码/配置/构建产物无 Windows 绝对路径",
+      "ok": true,
+      "evidence": {
+        "scanned": 25,
+        "hits": []
+      }
+    },
+    {
+      "name": "运行代码/配置/构建产物无原素材目录/开发机标识",
+      "ok": true,
+      "evidence": {
+        "hits": []
+      }
+    },
+    {
+      "name": "运行页面/样式/构建产物无内嵌音频数据或超长 base64",
+      "ok": true,
+      "evidence": {
+        "hits": []
+      }
+    },
+    {
+      "name": "界面文件与渲染构建产物不含远程 HTTP(S) 资源引用",
+      "ok": true,
+      "evidence": {
+        "hits": []
+      }
+    },
+    {
+      "name": "CSP 禁止远程连接并仅允许本地脚本/样式",
+      "ok": true,
+      "evidence": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' early-reading:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    }
+  ],
+  "audioEvidence": [
+    {
+      "unit": 1,
+      "normalized": "audio/unit1.mp3",
+      "sourceForVerificationOnly": "Unit_1.mp3",
+      "bytes": 3419714,
+      "sha256": "d3ff94b08e0e881561d22b33c67f3c0d14de98a9457f2ac46b398311cb5f7857"
+    },
+    {
+      "unit": 2,
+      "normalized": "audio/unit2.mp3",
+      "sourceForVerificationOnly": "Unit_3.mp3",
+      "bytes": 4153861,
+      "sha256": "b58fddb9a655b4e6b162091e08394a6ad11ee6a21cf3c09cddbd8a698c357510"
+    },
+    {
+      "unit": 3,
+      "normalized": "audio/unit3.mp3",
+      "sourceForVerificationOnly": "Unit_2.mp3",
+      "bytes": 4163543,
+      "sha256": "eb1a93f8cbf41a94da11cb037113b66ef4fab1ec0647fb00ea23de13f8236465"
+    },
+    {
+      "unit": 4,
+      "normalized": "audio/unit4.mp3",
+      "sourceForVerificationOnly": "Unit_4.mp3",
+      "bytes": 5988282,
+      "sha256": "3685d941bd872504dcdd91439ffc5838a8c1a61ddf0dbb61eb31ce620c27cf0f"
+    },
+    {
+      "unit": 5,
+      "normalized": "audio/unit5.mp3",
+      "sourceForVerificationOnly": "Unit_5.mp3",
+      "bytes": 3738199,
+      "sha256": "8691df2d68fe8fb26a0995b4fd5bdc1683c5f3d29d1df16ff1ea22695f5383a8"
+    },
+    {
+      "unit": 6,
+      "normalized": "audio/unit6.mp3",
+      "sourceForVerificationOnly": "Unit_6.mp3",
+      "bytes": 5472312,
+      "sha256": "e4e3b6d0e6836c51e36e290674d658512eef102d11b2421f79c7c1da9afcb4bb"
+    }
+  ]
+}

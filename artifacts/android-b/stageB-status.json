@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "kind": "stageB-status",
+  "generatedAt": "2026-12-19T07:59:57Z",
+  "status": "passed",
+  "stage": "B",
+  "apk": {
+    "path": "artifacts/android-b/EarlyReading-Android-v1.0-debug.apk",
+    "bytes": 31757165,
+    "sha256": "2004a38abec4e6ce02cfd64e38a3169824d92430a5a035b903c294a86314f664",
+    "package": "com.classroom.earlyreading",
+    "versionName": "1.0",
+    "versionCode": 1,
+    "label": "英语早读",
+    "compileSdk": 37,
+    "targetSdk": 37,
+    "buildType": "debug",
+    "signing": {
+      "kind": "Android debug keystore",
+      "scheme": "APK Signature Scheme v2",
+      "v1Verified": false,
+      "v2Verified": true,
+      "v3Verified": false,
+      "certificateDn": "C=US, O=Android, CN=Android Debug",
+      "certificateSha256": "30945a897790ae10edaa7228d089d7789cfcd53749b3776d5ca172055c241b5a",
+      "certificateSha1": "91d9e91406af46976f71dda82f9eb614d92fe01a",
+      "key": "RSA 2048",
+      "zipalignVerified": true
+    },
+    "permissions": [
+      "com.classroom.earlyreading.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "forbiddenPermissions": [],
+    "e2eTestHook": false,
+    "assets": {
+      "vocabWords": 263,
+      "units": 6,
+      "packId": "grade9-vol1",
+      "audioFiles": 6
+    }
+  },
+  "deviceVerification": {
+    "status": "passed",
+    "checksPassed": 9,
+    "checksTotal": 9,
+    "runtimeExceptions": 0,
+    "startedAt": "2026-12-19T07:58:05.302Z",
+    "finishedAt": "2026-12-19T07:58:46.895Z",
+    "results": "artifacts/android-b/device-results.json",
+    "log": "artifacts/android-b/device-verification.log",
+    "screenshot": "artifacts/android-b/stageB-final.png",
+    "screenshotSha256": "f64bcde43a4c58e7d33fff87a246e3f7db723141e22cf57dd45520c09c8193be",
+    "installedApkSha256": "2004a38abec4e6ce02cfd64e38a3169824d92430a5a035b903c294a86314f664",
+    "deviceInstalledApk": "artifacts/android-b/device-installed.apk",
+    "device": {
+      "serial": "emulator-5554",
+      "model": "Android SDK built for x86_64",
+      "abi": "x86_64",
+      "android": "11",
+      "apiLevel": 30,
+      "webView": "83.0.4103.120",
+      "airplaneMode": "1",
+      "kind": "emulator"
+    },
+    "method": "外部 CDP 验证，不使用应用内 E2E hook；断言读取真实 HTMLAudioElement 时钟、DOM 与 ADB 安装包哈希"
+  },
+  "build": {
+    "command": "npm run android:apk:debug",
+    "log": "artifacts/android-b/build-final.log",
+    "result": "BUILD SUCCESSFUL"
+  },
+  "constraints": {
+    "coreRewrittenForAndroid": false,
+    "audioPortChangedForAndroid": false,
+    "newAndroidOnlyFeatures": [],
+    "preferencesInAppPrivateStorage": true
+  },
+  "report": "artifacts/android-b/阶段B最终APK与安装验证报告.md"
+}

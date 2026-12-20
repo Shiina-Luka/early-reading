@@ -1,0 +1,36 @@
+{
+    "verifiedAt":  "2026-12-19T06:48:12.6160962Z",
+    "cycle":  "fresh install, no app launch, NSIS uninstall",
+    "invocation":  "Uninstall EarlyReading.exe /currentuser /S",
+    "exitCode":  0,
+    "elapsedMs":  8202,
+    "waitAfterExitMs":  3000,
+    "before":  {
+                   "appDirectoryExists":  true,
+                   "installedExeExists":  true,
+                   "uninstallerExists":  true,
+                   "userDataDirectoryExists":  false,
+                   "desktopShortcutExists":  true,
+                   "startMenuShortcutExists":  true,
+                   "registryUninstallKeys":  [
+                                                 "0b106cff-0802-5b82-b2da-0d7d16578a6f"
+                                             ],
+                   "matchingProcessCount":  0
+               },
+    "after":  {
+                  "appDirectoryExists":  false,
+                  "installedExeExists":  false,
+                  "uninstallerExists":  false,
+                  "userDataDirectoryExists":  false,
+                  "desktopShortcutExists":  false,
+                  "startMenuShortcutExists":  false,
+                  "registryUninstallKeys":  [
+
+                                            ],
+                  "matchingProcessCount":  0
+              },
+    "residualPathsAfterWait":  [
+
+                               ],
+    "passed":  true
+}

@@ -1,0 +1,55 @@
+appId: com.classroom.earlyreading
+productName: "九上英语早读跟读词汇"
+copyright: "Copyright © 2026 九上英语早读跟读词汇"
+
+# electron-builder reads the desktop package.json as the app manifest and
+# bundles only compiled code. Source, tests, original materials and caches do
+# not enter app.asar.
+directories:
+  app: apps/desktop
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - package.json
+
+# Runtime data is installed beside app.asar, never fetched or read from the
+# original development paths. main.ts resolves this as process.resourcesPath/packs.
+extraResources:
+  - from: resources/packs
+    to: packs
+    filter:
+      - "**/*"
+
+asar: true
+compression: normal
+electronVersion: 45.8.2
+electronLanguages:
+  - zh-CN
+  - en-US
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  executableName: EarlyReading
+  artifactName: EarlyReading-Setup-${version}-${arch}.${ext}
+  requestedExecutionLevel: asInvoker
+  signAndEditExecutable: true
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: "英语早读"
+  uninstallDisplayName: "九上英语早读跟读词汇"
+  runAfterFinish: true
+  # A class PC shared by students: uninstalling removes the app's own user data
+  # (including morningVocab prefs) as well as installed files and shortcuts.
+  deleteAppDataOnUninstall: true
+  language: "2052"
+  multiLanguageInstaller: false

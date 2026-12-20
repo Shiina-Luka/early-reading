@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "scope": "九年级上册 Unit 1–6",
+  "status": "PENDING_USER_CONFIRMATION",
+  "confirmed": false,
+  "confirmed_by_user": null,
+  "note": "这不是已确认的最终映射。候选对调只作为证据供用户决定，阶段1没有移动、改名、覆盖或重编码任何原始音频。",
+  "shared_audio_root": "aideo",
+  "provided_mapping_as_named": [
+    {
+      "logical_unit": 1,
+      "provided_file": "aideo/Unit_1.mp3",
+      "bytes": 3419714,
+      "duration_s": 142.28898,
+      "sha256": "d3ff94b08e0e881561d22b33c67f3c0d14de98a9457f2ac46b398311cb5f7857",
+      "embedded_html_unit_key": 1,
+      "embedded_declared_bytes": 3419714,
+      "embedded_size_matches_same_numbered_file": true
+    },
+    {
+      "logical_unit": 2,
+      "provided_file": "aideo/Unit_2.mp3",
+      "bytes": 4163543,
+      "duration_s": 173.453061,
+      "sha256": "eb1a93f8cbf41a94da11cb037113b66ef4fab1ec0647fb00ea23de13f8236465",
+      "embedded_html_unit_key": 2,
+      "embedded_declared_bytes": 4153861,
+      "embedded_size_matches_same_numbered_file": false
+    },
+    {
+      "logical_unit": 3,
+      "provided_file": "aideo/Unit_3.mp3",
+      "bytes": 4153861,
+      "duration_s": 172.878367,
+      "sha256": "b58fddb9a655b4e6b162091e08394a6ad11ee6a21cf3c09cddbd8a698c357510",
+      "embedded_html_unit_key": 3,
+      "embedded_declared_bytes": 4163543,
+      "embedded_size_matches_same_numbered_file": false
+    },
+    {
+      "logical_unit": 4,
+      "provided_file": "aideo/Unit_4.mp3",
+      "bytes": 5988282,
+      "duration_s": 249.312653,
+      "sha256": "3685d941bd872504dcdd91439ffc5838a8c1a61ddf0dbb61eb31ce620c27cf0f",
+      "embedded_html_unit_key": 4,
+      "embedded_declared_bytes": 5988282,
+      "embedded_size_matches_same_numbered_file": true
+    },
+    {
+      "logical_unit": 5,
+      "provided_file": "aideo/Unit_5.mp3",
+      "bytes": 3738199,
+      "duration_s": 155.559184,
+      "sha256": "8691df2d68fe8fb26a0995b4fd5bdc1683c5f3d29d1df16ff1ea22695f5383a8",
+      "embedded_html_unit_key": 5,
+      "embedded_declared_bytes": 3738199,
+      "embedded_size_matches_same_numbered_file": true
+    },
+    {
+      "logical_unit": 6,
+      "provided_file": "aideo/Unit_6.mp3",
+      "bytes": 5472312,
+      "duration_s": 227.813878,
+      "sha256": "e4e3b6d0e6836c51e36e290674d658512eef102d11b2421f79c7c1da9afcb4bb",
+      "embedded_html_unit_key": 6,
+      "embedded_declared_bytes": 5472312,
+      "embedded_size_matches_same_numbered_file": true
+    }
+  ],
+  "evidence_summary": {
+    "embedded_audio_metadata_check": "仅在内存中比较 HTML 第209行 UNIT_AUDIO 各键 base64 的数据长度，未解码嵌入音频、未导出。HTML 键1/4/5/6分别与同名独立文件的字节数一致；HTML 键2的声明字节数4153861只与 Unit_3.mp3 一致；HTML 键3的声明字节数4163543只与 Unit_2.mp3 一致。",
+    "signal_check": "按提供的文件名直接播放时，逻辑Unit 2/3相对语音起点偏差达2.12秒/2.62秒，出现无语音词和大量natural不符；对调Unit_2.mp3与Unit_3.mp3后，263个词的start全部早于首个语音0.10–0.28秒，全部有语音且时间戳都在实际音频时长内。",
+    "detail_file": "artifacts/stage1/audio_audit.json",
+    "caveat": "信号检查使用能量VAD与ASR，是辅助证据；最终以用户确认与人工听审为准。"
+  },
+  "candidate_by_content_waiting_for_confirmation": {
+    "logical_unit_1": {
+      "candidate_file": "aideo/Unit_1.mp3",
+      "bytes": 3419714,
+      "duration_s": 142.28898
+    },
+    "logical_unit_2": {
+      "candidate_file": "aideo/Unit_3.mp3",
+      "bytes": 4153861,
+      "duration_s": 172.878367
+    },
+    "logical_unit_3": {
+      "candidate_file": "aideo/Unit_2.mp3",
+      "bytes": 4163543,
+      "duration_s": 173.453061
+    },
+    "logical_unit_4": {
+      "candidate_file": "aideo/Unit_4.mp3",
+      "bytes": 5988282,
+      "duration_s": 249.312653
+    },
+    "logical_unit_5": {
+      "candidate_file": "aideo/Unit_5.mp3",
+      "bytes": 3738199,
+      "duration_s": 155.559184
+    },
+    "logical_unit_6": {
+      "candidate_file": "aideo/Unit_6.mp3",
+      "bytes": 5472312,
+      "duration_s": 227.813878
+    }
+  },
+  "change_summary": {
+    "swap_pair": [2, 3],
+    "unmodified_units": [1, 4, 5, 6],
+    "files_renamed_or_moved": 0,
+    "audio_decoded_from_embedded_base64": false,
+    "vocab_modified": false
+  },
+  "confirmation_question": "请确认：逻辑 Unit 2 使用 aideo/Unit_3.mp3，逻辑 Unit 3 使用 aideo/Unit_2.mp3；其余 Unit 1、4、5、6 使用同名文件。"
+}

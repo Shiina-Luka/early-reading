@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "status": "AUXILIARY_AUTOMATED_EVIDENCE_NOT_HUMAN_REVIEW",
+  "audio_mapping_context": "candidate content-based mapping awaiting user confirmation: logical Unit 2 -> aideo/Unit_3.mp3; logical Unit 3 -> aideo/Unit_2.mp3; other Units same-numbered. All burst times below are seconds inside that actual candidate file.",
+  "method": {
+    "asr": "faster-whisper-small multilingual, CPU int8, local model, language auto-detect",
+    "inputs": "each energy-VAD speech burst cut separately and transcribed; not a full-file timestamp alignment",
+    "vad_thresholds": "20 ms frames, -45 dBFS RMS, minimum burst 120 ms, merge gaps below 180 ms",
+    "limitations": "ASR/VAD are automated evidence, not a guarantee of exact pronunciation or human listening. Review war, sharp, wolf and AI especially."
+  },
+  "rows": [
+    {
+      "unit": 2,
+      "word": "certainly",
+      "original_natural": 1,
+      "class": "natural_1_but_two_speech_bursts",
+      "bursts": [
+        {"start": 30.8, "end": 31.9, "text": "Certainly.", "language": "en"},
+        {"start": 32.9, "end": 33.92, "text": "Certainly.", "language": "en"}
+      ]
+    },
+    {
+      "unit": 2,
+      "word": "magnetic",
+      "original_natural": 2,
+      "class": "natural_2_but_only_one_speech_burst",
+      "bursts": [
+        {"start": 70.86, "end": 72.0, "text": "Magnetic!", "language": "en"}
+      ]
+    },
+    {
+      "unit": 2,
+      "word": "war",
+      "original_natural": 1,
+      "class": "natural_1_but_two_speech_bursts",
+      "review_note": "first burst low confidence; tiny.en heard Wooh, small.en word-level heard war/war; human listening recommended",
+      "bursts": [
+        {"start": 79.62, "end": 80.34, "text": "Oh", "language": "en", "language_probability": 0.44},
+        {"start": 81.34, "end": 82.06, "text": "War.", "language": "en", "language_probability": 0.97}
+      ]
+    },
+    {
+      "unit": 2,
+      "word": "broaden",
+      "original_natural": 2,
+      "class": "natural_2_but_only_one_speech_burst",
+      "bursts": [
+        {"start": 95.56, "end": 96.5, "text": "Broaden", "language": "en"}
+      ]
+    },
+    {
+      "unit": 2,
+      "word": "woollen",
+      "original_natural": 2,
+      "class": "natural_2_but_only_one_speech_burst",
+      "bursts": [
+        {"start": 98.54, "end": 99.34, "text": "Woollen", "language": "en"}
+      ]
+    },
+    {
+      "unit": 2,
+      "word": "sharp",
+      "original_natural": 1,
+      "class": "natural_1_but_two_speech_bursts",
+      "review_note": "first burst sounds Shop! to multilingual small while tiny.en heard sharp/sharp; human listening recommended",
+      "bursts": [
+        {"start": 101.34, "end": 101.94, "text": "Shop!", "language": "en", "language_probability": 0.94},
+        {"start": 103.28, "end": 103.84, "text": "Sharp.", "language": "en", "language_probability": 0.97}
+      ]
+    },
+    {
+      "unit": 2,
+      "word": "instruction",
+      "original_natural": 2,
+      "class": "natural_2_but_only_one_speech_burst",
+      "bursts": [
+        {"start": 119.18, "end": 120.36, "text": "Instruction", "language": "en"}
+      ]
+    },
+    {
+      "unit": 2,
+      "word": "daydream",
+      "original_natural": 2,
+      "class": "natural_2_but_only_one_speech_burst",
+      "bursts": [
+        {"start": 152.28, "end": 153.32, "text": "Daydream.", "language": "en"}
+      ]
+    },
+    {
+      "unit": 3,
+      "word": "sort",
+      "original_natural": 1,
+      "class": "natural_1_but_two_speech_bursts",
+      "bursts": [
+        {"start": 35.44, "end": 36.28, "text": "sort", "language": "en"},
+        {"start": 37.28, "end": 38.18, "text": "sort", "language": "en"}
+      ]
+    },
+    {
+      "unit": 3,
+      "word": "journalist",
+      "original_natural": 1,
+      "class": "natural_1_but_two_speech_bursts",
+      "bursts": [
+        {"start": 40.2, "end": 41.28, "text": "journalist.", "language": "en"},
+        {"start": 42.28, "end": 43.18, "text": "Journalist", "language": "en"}
+      ]
+    },
+    {
+      "unit": 3,
+      "word": "environmental",
+      "original_natural": 2,
+      "class": "natural_2_but_only_one_speech_burst",
+      "bursts": [
+        {"start": 48.42, "end": 49.84, "text": "Environmental.", "language": "en"}
+      ]
+    },
+    {
+      "unit": 3,
+      "word": "organization",
+      "original_natural": 1,
+      "class": "natural_1_but_two_speech_bursts",
+      "bursts": [
+        {"start": 51.84, "end": 53.26, "text": "Organization", "language": "en"},
+        {"start": 54.3, "end": 55.7, "text": "organization.", "language": "en"}
+      ]
+    },
+    {
+      "unit": 3,
+      "word": "pardon",
+      "original_natural": 1,
+      "class": "natural_1_but_two_speech_bursts",
+      "bursts": [
+        {"start": 57.72, "end": 58.6, "text": "Pardon.", "language": "en"},
+        {"start": 59.62, "end": 60.54, "text": "Pardon.", "language": "en"}
+      ]
+    },
+    {
+      "unit": 3,
+      "word": "toilet",
+      "original_natural": 2,
+      "class": "natural_2_but_only_one_speech_burst",
+      "bursts": [
+        {"start": 65.68, "end": 66.52, "text": "Toilet", "language": "en"}
+      ]
+    },
+    {
+      "unit": 3,
+      "word": "honour",
+      "original_natural": 1,
+      "class": "natural_1_but_two_speech_bursts",
+      "bursts": [
+        {"start": 122.28, "end": 122.92, "text": "honor", "language": "en"},
+        {"start": 123.94, "end": 124.6, "text": "honor", "language": "en"}
+      ]
+    },
+    {
+      "unit": 3,
+      "word": "carbon",
+      "original_natural": 1,
+      "class": "natural_1_but_two_speech_bursts",
+      "bursts": [
+        {"start": 147.46, "end": 148.36, "text": "Carbon", "language": "en"},
+        {"start": 149.36, "end": 150.22, "text": "Carbon.", "language": "en"}
+      ]
+    },
+    {
+      "unit": 4,
+      "word": "wolf",
+      "original_natural": 1,
+      "class": "natural_1_but_two_speech_bursts",
+      "review_note": "second burst transcribed as Wolves. rather than a repeated same-form word; human listening recommended",
+      "bursts": [
+        {"start": 191.86, "end": 192.66, "text": "wolf", "language": "en"},
+        {"start": 193.7, "end": 194.66, "text": "Wolves.", "language": "en"}
+      ]
+    },
+    {
+      "unit": 5,
+      "word": "AI",
+      "original_natural": 1,
+      "class": "special_abbreviation_then_full_form",
+      "review_note": "Not a repeated same-form word: first spoken as the abbreviation A.I., then as the full phrase Artificial Intelligence.",
+      "bursts": [
+        {"start": 137.62, "end": 138.6, "text": "A.I.", "language": "en", "language_probability": 0.94},
+        {"start": 139.64, "end": 141.82, "text": "Artificial Intelligence.", "language": "en", "language_probability": 1.0}
+      ]
+    }
+  ]
+}

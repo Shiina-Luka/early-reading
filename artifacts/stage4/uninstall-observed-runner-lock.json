@@ -1,0 +1,47 @@
+{
+    "verifiedAt":  "2026-12-19T06:44:46.5316962Z",
+    "invocation":  "Uninstall EarlyReading.exe /currentuser /S",
+    "exitCode":  0,
+    "elapsedMs":  8188.2,
+    "waitAfterExitMs":  3000,
+    "registryBefore":  [
+                           {
+                               "key":  "0b106cff-0802-5b82-b2da-0d7d16578a6f",
+                               "displayName":  "九上英语早读跟读词汇",
+                               "displayVersion":  "1.0.0",
+                               "installLocation":  null,
+                               "uninstallString":  "\"C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\Uninstall EarlyReading.exe\" /currentuser"
+                           }
+                       ],
+    "before":  {
+                   "appDirectoryExists":  true,
+                   "installedExeExists":  true,
+                   "uninstallerExists":  true,
+                   "userDataDirectoryExists":  true,
+                   "userDataFileCount":  67,
+                   "installedFileCount":  29,
+                   "desktopShortcutExists":  true,
+                   "startMenuShortcutExists":  false,
+                   "registryUninstallKeys":  [
+                                                 "0b106cff-0802-5b82-b2da-0d7d16578a6f"
+                                             ],
+                   "matchingProcessCount":  0
+               },
+    "after":  {
+                  "appDirectoryExists":  true,
+                  "installedExeExists":  false,
+                  "uninstallerExists":  false,
+                  "userDataDirectoryExists":  false,
+                  "userDataFileCount":  0,
+                  "installedFileCount":  1,
+                  "desktopShortcutExists":  false,
+                  "startMenuShortcutExists":  false,
+                  "registryUninstallKeys":  [
+
+                                            ],
+                  "matchingProcessCount":  0
+              },
+    "installerSha256":  "51a95b5b9491d9faf899d53353ba0441b928bc6a68d42913d3c0e8e011fff20d",
+    "installerBytes":  123335466,
+    "passed":  false
+}

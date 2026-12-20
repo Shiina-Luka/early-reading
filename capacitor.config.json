@@ -1,0 +1,8 @@
+{
+  "appId": "com.classroom.earlyreading",
+  "appName": "英语早读",
+  "webDir": "apps/android/www",
+  "android": {
+    "path": "apps/android/android"
+  }
+}

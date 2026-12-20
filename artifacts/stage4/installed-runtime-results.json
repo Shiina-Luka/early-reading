@@ -1,0 +1,1542 @@
+{
+  "generatedAt": "2026-12-19T06:43:40.720Z",
+  "executablePath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\EarlyReading.exe",
+  "appDir": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app",
+  "testEnv": {
+    "EARLY_READING_E2E": "1",
+    "EARLY_READING_TEST_USER_DATA": "not set",
+    "childEnvironment": "whitelist only; PATH restricted to Windows system directories"
+  },
+  "environment": {
+    "path": "C:\\WINDOWS\\System32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem",
+    "nodeLookupStatus": 1,
+    "envKeys": [
+      "ALLUSERSPROFILE",
+      "APPDATA",
+      "COMPUTERNAME",
+      "ComSpec",
+      "CommonProgramFiles",
+      "CommonProgramFiles(x86)",
+      "CommonProgramW6432",
+      "EARLY_READING_E2E",
+      "ELECTRON_DISABLE_SECURITY_WARNINGS",
+      "HOMEDRIVE",
+      "HOMEPATH",
+      "LOCALAPPDATA",
+      "LOGONSERVER",
+      "NUMBER_OF_PROCESSORS",
+      "OS",
+      "PATHEXT",
+      "PROCESSOR_ARCHITECTURE",
+      "PROCESSOR_IDENTIFIER",
+      "PROCESSOR_LEVEL",
+      "PROCESSOR_REVISION",
+      "PUBLIC",
+      "Path",
+      "ProgramData",
+      "ProgramFiles",
+      "ProgramFiles(x86)",
+      "ProgramW6432",
+      "SESSIONNAME",
+      "SystemDrive",
+      "SystemRoot",
+      "TEMP",
+      "TMP",
+      "USERDOMAIN",
+      "USERDOMAIN_ROAMINGPROFILE",
+      "USERNAME",
+      "USERPROFILE",
+      "windir"
+    ]
+  },
+  "expectedDefaultUserDataExistedBeforeLaunch": false,
+  "firstLaunchPageErrors": [],
+  "firstLaunchConsoleErrors": [
+    "Connecting to 'https://example.invalid/early-reading-offline-check' violates the following Content Security Policy directive: \"connect-src 'none'\". The action has been blocked.",
+    "Fetch API cannot load https://example.invalid/early-reading-offline-check. Refused to connect because it violates the document's Content Security Policy."
+  ],
+  "main": {
+    "isPackaged": true,
+    "appName": "@early-reading/desktop",
+    "appPath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\resources\\app.asar",
+    "exePath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\EarlyReading.exe",
+    "resourcesPath": "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\resources",
+    "userDataPath": "C:\\Users\\Wuyu\\AppData\\Roaming\\@early-reading/desktop",
+    "versions": {
+      "electron": "45.8.2",
+      "chrome": "156.0.8078.159",
+      "node": "24.24.0"
+    }
+  },
+  "processId": 9384,
+  "firstWindow": {
+    "url": "file:///C:/Users/Wuyu/AppData/Local/Temp/early-reading-install-verify/app/resources/app.asar/dist/renderer/index.html",
+    "title": "Unit 1–6 · 早读跟读词汇",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) @early-reading/desktop/1.0.0 Chrome/156.0.8078.159 Electron/45.8.2 Safari/537.36"
+  },
+  "bootstrap": {
+    "e2e": true,
+    "pack": {
+      "schema": 1,
+      "id": "grade9-vol1",
+      "grade": 9,
+      "volume": "上册",
+      "scope": "九年级上册 Unit 1–6",
+      "vocab": "vocab.json",
+      "units": [
+        {
+          "id": 1,
+          "title": "A Changing World",
+          "audio": "audio/unit1.mp3",
+          "bytes": 3419714,
+          "sha256": "d3ff94b08e0e881561d22b33c67f3c0d14de98a9457f2ac46b398311cb5f7857",
+          "wordCount": 31
+        },
+        {
+          "id": 2,
+          "title": "Brilliant Thoughts",
+          "audio": "audio/unit2.mp3",
+          "bytes": 4153861,
+          "sha256": "b58fddb9a655b4e6b162091e08394a6ad11ee6a21cf3c09cddbd8a698c357510",
+          "wordCount": 45
+        },
+        {
+          "id": 3,
+          "title": "A Green Earth, a Better Home",
+          "audio": "audio/unit3.mp3",
+          "bytes": 4163543,
+          "sha256": "eb1a93f8cbf41a94da11cb037113b66ef4fab1ec0647fb00ea23de13f8236465",
+          "wordCount": 40
+        },
+        {
+          "id": 4,
+          "title": "A Colorful World of Words",
+          "audio": "audio/unit4.mp3",
+          "bytes": 5988282,
+          "sha256": "3685d941bd872504dcdd91439ffc5838a8c1a61ddf0dbb61eb31ce620c27cf0f",
+          "wordCount": 58
+        },
+        {
+          "id": 5,
+          "title": "A Path Toward a Better World",
+          "audio": "audio/unit5.mp3",
+          "bytes": 3738199,
+          "sha256": "8691df2d68fe8fb26a0995b4fd5bdc1683c5f3d29d1df16ff1ea22695f5383a8",
+          "wordCount": 33
+        },
+        {
+          "id": 6,
+          "title": "A Rising Self",
+          "audio": "audio/unit6.mp3",
+          "bytes": 5472312,
+          "sha256": "e4e3b6d0e6836c51e36e290674d658512eef102d11b2421f79c7c1da9afcb4bb",
+          "wordCount": 56
+        }
+      ]
+    },
+    "audioUrls": {
+      "1": "early-reading://pack/grade9-vol1/audio/unit1.mp3",
+      "2": "early-reading://pack/grade9-vol1/audio/unit2.mp3",
+      "3": "early-reading://pack/grade9-vol1/audio/unit3.mp3",
+      "4": "early-reading://pack/grade9-vol1/audio/unit4.mp3",
+      "5": "early-reading://pack/grade9-vol1/audio/unit5.mp3",
+      "6": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
+    },
+    "wordCount": 263,
+    "unitIds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "metaBook": "新仁爱英语 九年级上册（2026秋）"
+  },
+  "offline": {
+    "cdpOfflineEmulation": true,
+    "navigatorOnLine": false,
+    "fetchError": "TypeError: Failed to fetch"
+  },
+  "units": [
+    {
+      "unit": 1,
+      "firstWord": "leisure",
+      "startSnapshot": {
+        "state": {
+          "unit": 1,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 12.6,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "1"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      },
+      "after1300ms": {
+        "state": {
+          "unit": 1,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 13.76939,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "1"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      }
+    },
+    {
+      "unit": 2,
+      "firstWord": "raincoat",
+      "startSnapshot": {
+        "state": {
+          "unit": 2,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 8.577896,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "2"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      },
+      "after1300ms": {
+        "state": {
+          "unit": 2,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 9.853597,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "2"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      }
+    },
+    {
+      "unit": 3,
+      "firstWord": "pollution",
+      "startSnapshot": {
+        "state": {
+          "unit": 3,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 8.654152,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "3"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      },
+      "after1300ms": {
+        "state": {
+          "unit": 3,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 9.93775,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "3"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      }
+    },
+    {
+      "unit": 4,
+      "firstWord": "Russian",
+      "startSnapshot": {
+        "state": {
+          "unit": 4,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 8.72,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "4"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      },
+      "after1300ms": {
+        "state": {
+          "unit": 4,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 10.015685,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "4"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      }
+    },
+    {
+      "unit": 5,
+      "firstWord": "path",
+      "startSnapshot": {
+        "state": {
+          "unit": 5,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 8.873611,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "5"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      },
+      "after1300ms": {
+        "state": {
+          "unit": 5,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 10.153467,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "5"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      }
+    },
+    {
+      "unit": 6,
+      "firstWord": "missile",
+      "startSnapshot": {
+        "state": {
+          "unit": 6,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 8.892149,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "6"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      },
+      "after1300ms": {
+        "state": {
+          "unit": 6,
+          "query": "",
+          "mode": "page",
+          "page": 1,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 1,
+        "playing": true,
+        "audio": {
+          "currentTime": 10.174034,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "6"
+        },
+        "loop": {
+          "active": false,
+          "index": 0,
+          "played": 1,
+          "waitFor": null,
+          "length": 0,
+          "word": null
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": false
+      }
+    }
+  ],
+  "observedProtocolRequests": [
+    "early-reading://pack/grade9-vol1/audio/unit1.mp3",
+    "early-reading://pack/grade9-vol1/audio/unit2.mp3",
+    "early-reading://pack/grade9-vol1/audio/unit3.mp3",
+    "early-reading://pack/grade9-vol1/audio/unit4.mp3",
+    "early-reading://pack/grade9-vol1/audio/unit5.mp3",
+    "early-reading://pack/grade9-vol1/audio/unit6.mp3"
+  ],
+  "observedAudioResponses": [
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit1.mp3",
+      "status": 206
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit2.mp3",
+      "status": 206
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit3.mp3",
+      "status": 206
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit4.mp3",
+      "status": 206
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit5.mp3",
+      "status": 206
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit6.mp3",
+      "status": 206
+    }
+  ],
+  "followFlip": {
+    "elapsedWallMs": 5007,
+    "from": {
+      "state": {
+        "unit": 1,
+        "query": "",
+        "mode": "page",
+        "page": 1,
+        "perPage": 1,
+        "auto": false,
+        "speedIdx": 2,
+        "scale": 1,
+        "theme": "light",
+        "follow": true,
+        "wordGap": 0
+      },
+      "playMode": 1,
+      "playing": true,
+      "audio": {
+        "currentTime": 12.613914,
+        "isPaused": false,
+        "playbackRate": 1,
+        "sourceKey": "1"
+      },
+      "loop": {
+        "active": false,
+        "index": 0,
+        "played": 1,
+        "waitFor": null,
+        "length": 0,
+        "word": null
+      },
+      "hasGapTimer": false,
+      "hasLoopRaf": false
+    },
+    "to": {
+      "state": {
+        "unit": 1,
+        "query": "",
+        "mode": "page",
+        "page": 2,
+        "perPage": 1,
+        "auto": false,
+        "speedIdx": 2,
+        "scale": 1,
+        "theme": "light",
+        "follow": true,
+        "wordGap": 0
+      },
+      "playMode": 1,
+      "playing": true,
+      "audio": {
+        "currentTime": 17.36113,
+        "isPaused": false,
+        "playbackRate": 1,
+        "sourceKey": "1"
+      },
+      "loop": {
+        "active": false,
+        "index": 0,
+        "played": 1,
+        "waitFor": null,
+        "length": 0,
+        "word": null
+      },
+      "hasGapTimer": false,
+      "hasLoopRaf": false
+    },
+    "expectation": "leisure start=12.6s → treatment start=17.24s，无 seek 注入，由实际时钟推进触发 onAudioTime"
+  },
+  "gaps": [
+    {
+      "gapSeconds": 0,
+      "measuredMs": 0,
+      "wallStartToResumeMs": 3142,
+      "events": [
+        {
+          "type": "play-call",
+          "t": 15283.300000000745,
+          "at": 8.88,
+          "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
+        }
+      ],
+      "afterResume": {
+        "state": {
+          "unit": 6,
+          "query": "",
+          "mode": "page",
+          "page": 2,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 0
+        },
+        "playMode": 2,
+        "playing": true,
+        "audio": {
+          "currentTime": 13.633652,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "6"
+        },
+        "loop": {
+          "active": true,
+          "index": 1,
+          "played": 1,
+          "waitFor": null,
+          "length": 56,
+          "word": "iron"
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": true
+      }
+    },
+    {
+      "gapSeconds": 2,
+      "measuredMs": 2000.5999999996275,
+      "wallStartToResumeMs": 5253,
+      "events": [
+        {
+          "type": "play-call",
+          "t": 18596.800000000745,
+          "at": 8.88,
+          "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
+        },
+        {
+          "type": "pause-call",
+          "t": 21641.400000000373,
+          "at": 11.871228,
+          "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3",
+          "alreadyPaused": false
+        },
+        {
+          "type": "play-call",
+          "t": 23642,
+          "at": 13.62,
+          "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
+        }
+      ],
+      "afterResume": {
+        "state": {
+          "unit": 6,
+          "query": "",
+          "mode": "page",
+          "page": 2,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 2
+        },
+        "playMode": 2,
+        "playing": true,
+        "audio": {
+          "currentTime": 13.623736,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "6"
+        },
+        "loop": {
+          "active": true,
+          "index": 1,
+          "played": 1,
+          "waitFor": null,
+          "length": 56,
+          "word": "iron"
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": true
+      }
+    },
+    {
+      "gapSeconds": 3,
+      "measuredMs": 3000.4000000003725,
+      "wallStartToResumeMs": 6239,
+      "events": [
+        {
+          "type": "play-call",
+          "t": 23882.5,
+          "at": 8.88,
+          "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
+        },
+        {
+          "type": "pause-call",
+          "t": 26926.900000000373,
+          "at": 11.876809,
+          "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3",
+          "alreadyPaused": false
+        },
+        {
+          "type": "play-call",
+          "t": 29927.300000000745,
+          "at": 13.62,
+          "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
+        }
+      ],
+      "afterResume": {
+        "state": {
+          "unit": 6,
+          "query": "",
+          "mode": "page",
+          "page": 2,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 3
+        },
+        "playMode": 2,
+        "playing": true,
+        "audio": {
+          "currentTime": 13.628976,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "6"
+        },
+        "loop": {
+          "active": true,
+          "index": 1,
+          "played": 1,
+          "waitFor": null,
+          "length": 56,
+          "word": "iron"
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": true
+      }
+    },
+    {
+      "gapSeconds": 4,
+      "measuredMs": 4000.5,
+      "wallStartToResumeMs": 7222,
+      "events": [
+        {
+          "type": "play-call",
+          "t": 30168.200000001118,
+          "at": 8.88,
+          "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
+        },
+        {
+          "type": "pause-call",
+          "t": 33204.800000000745,
+          "at": 11.874639,
+          "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3",
+          "alreadyPaused": false
+        },
+        {
+          "type": "play-call",
+          "t": 37205.300000000745,
+          "at": 13.62,
+          "src": "early-reading://pack/grade9-vol1/audio/unit6.mp3"
+        }
+      ],
+      "afterResume": {
+        "state": {
+          "unit": 6,
+          "query": "",
+          "mode": "page",
+          "page": 2,
+          "perPage": 1,
+          "auto": false,
+          "speedIdx": 2,
+          "scale": 1,
+          "theme": "light",
+          "follow": true,
+          "wordGap": 4
+        },
+        "playMode": 2,
+        "playing": true,
+        "audio": {
+          "currentTime": 13.626271,
+          "isPaused": false,
+          "playbackRate": 1,
+          "sourceKey": "6"
+        },
+        "loop": {
+          "active": true,
+          "index": 1,
+          "played": 1,
+          "waitFor": null,
+          "length": 56,
+          "word": "iron"
+        },
+        "hasGapTimer": false,
+        "hasLoopRaf": true
+      }
+    }
+  ],
+  "preferences": {
+    "beforeClose": {
+      "state": {
+        "unit": 6,
+        "query": "",
+        "mode": "scroll",
+        "page": 1,
+        "perPage": 4,
+        "auto": false,
+        "speedIdx": 3,
+        "scale": 1.1,
+        "theme": "dark",
+        "follow": false,
+        "wordGap": 2
+      },
+      "playMode": 2,
+      "playing": false,
+      "audio": {
+        "currentTime": 0,
+        "isPaused": true,
+        "playbackRate": 1,
+        "sourceKey": "6"
+      },
+      "loop": {
+        "active": false,
+        "index": 1,
+        "played": 1,
+        "waitFor": null,
+        "length": 56,
+        "word": "iron"
+      },
+      "hasGapTimer": false,
+      "hasLoopRaf": false
+    },
+    "rawPrefs": "{\"theme\":\"dark\",\"scale\":1.1,\"perPage\":4,\"mode\":\"scroll\",\"speedIdx\":3,\"playmode\":2,\"wordGap\":2}",
+    "parsed": {
+      "theme": "dark",
+      "scale": 1.1,
+      "perPage": 4,
+      "mode": "scroll",
+      "speedIdx": 3,
+      "playmode": 2,
+      "wordGap": 2
+    }
+  },
+  "userDataFilesAfterFirstClose": [
+    {
+      "relative": "Code Cache/electron-preload/86BF3A22809566A3B6242AE23B9A960A7EBE92469D8342F9CB1D688648D3F932-046EE14B76106E2E39DCF4D74A8AEE393DEDA01000D21673491EB8D652BB29D2.cache",
+      "size": 1436
+    },
+    {
+      "relative": "Code Cache/js/index",
+      "size": 24
+    },
+    {
+      "relative": "Code Cache/js/index-dir/the-real-index",
+      "size": 48
+    },
+    {
+      "relative": "Code Cache/wasm/index",
+      "size": 24
+    },
+    {
+      "relative": "Code Cache/wasm/index-dir/the-real-index",
+      "size": 48
+    },
+    {
+      "relative": "DawnGraphiteCache/data_0",
+      "size": 8192
+    },
+    {
+      "relative": "DawnGraphiteCache/data_1",
+      "size": 270336
+    },
+    {
+      "relative": "DawnGraphiteCache/data_2",
+      "size": 8192
+    },
+    {
+      "relative": "DawnGraphiteCache/data_3",
+      "size": 8192
+    },
+    {
+      "relative": "DawnGraphiteCache/index",
+      "size": 262512
+    },
+    {
+      "relative": "DawnWebGPUCache/data_0",
+      "size": 8192
+    },
+    {
+      "relative": "DawnWebGPUCache/data_1",
+      "size": 270336
+    },
+    {
+      "relative": "DawnWebGPUCache/data_2",
+      "size": 8192
+    },
+    {
+      "relative": "DawnWebGPUCache/data_3",
+      "size": 8192
+    },
+    {
+      "relative": "DawnWebGPUCache/index",
+      "size": 262512
+    },
+    {
+      "relative": "declarative_performance_observer.db",
+      "size": 32768
+    },
+    {
+      "relative": "declarative_performance_observer.db-journal",
+      "size": 0
+    },
+    {
+      "relative": "DevToolsActivePort",
+      "size": 60
+    },
+    {
+      "relative": "DIPS",
+      "size": 36864
+    },
+    {
+      "relative": "Extension State/000003.log",
+      "size": 0
+    },
+    {
+      "relative": "Extension State/CURRENT",
+      "size": 16
+    },
+    {
+      "relative": "Extension State/LOCK",
+      "size": 0
+    },
+    {
+      "relative": "Extension State/LOG",
+      "size": 178
+    },
+    {
+      "relative": "Extension State/MANIFEST-000002",
+      "size": 50
+    },
+    {
+      "relative": "GPUCache/data_0",
+      "size": 45056
+    },
+    {
+      "relative": "GPUCache/data_1",
+      "size": 270336
+    },
+    {
+      "relative": "GPUCache/data_2",
+      "size": 1056768
+    },
+    {
+      "relative": "GPUCache/data_3",
+      "size": 8192
+    },
+    {
+      "relative": "GPUCache/index",
+      "size": 262512
+    },
+    {
+      "relative": "GPUPersistentCache/DawnGraphiteCache/6VWCYVKWMMHDE22QG7EMTSBPZBGMCJE6/cache.db",
+      "size": 0
+    },
+    {
+      "relative": "GPUPersistentCache/DawnGraphiteCache/6VWCYVKWMMHDE22QG7EMTSBPZBGMCJE6/cache.db-wal",
+      "size": 0
+    },
+    {
+      "relative": "GPUPersistentCache/DawnGraphiteCache/6VWCYVKWMMHDE22QG7EMTSBPZBGMCJE6/cache.journal",
+      "size": 0
+    },
+    {
+      "relative": "GrShaderCache/data_0",
+      "size": 45056
+    },
+    {
+      "relative": "GrShaderCache/data_1",
+      "size": 270336
+    },
+    {
+      "relative": "GrShaderCache/data_2",
+      "size": 8192
+    },
+    {
+      "relative": "GrShaderCache/data_3",
+      "size": 4202496
+    },
+    {
+      "relative": "GrShaderCache/index",
+      "size": 262512
+    },
+    {
+      "relative": "Local State",
+      "size": 490
+    },
+    {
+      "relative": "Local Storage/leveldb/000003.log",
+      "size": 387
+    },
+    {
+      "relative": "Local Storage/leveldb/CURRENT",
+      "size": 16
+    },
+    {
+      "relative": "Local Storage/leveldb/LOCK",
+      "size": 0
+    },
+    {
+      "relative": "Local Storage/leveldb/LOG",
+      "size": 184
+    },
+    {
+      "relative": "Local Storage/leveldb/MANIFEST-000002",
+      "size": 50
+    },
+    {
+      "relative": "Network/Network Persistent State",
+      "size": 111
+    },
+    {
+      "relative": "Network/NetworkDataMigrated",
+      "size": 0
+    },
+    {
+      "relative": "Network/Trust Tokens",
+      "size": 36864
+    },
+    {
+      "relative": "Network/Trust Tokens-journal",
+      "size": 0
+    },
+    {
+      "relative": "Preferences",
+      "size": 57
+    },
+    {
+      "relative": "Session Storage/000003.log",
+      "size": 30
+    },
+    {
+      "relative": "Session Storage/CURRENT",
+      "size": 16
+    },
+    {
+      "relative": "Session Storage/LOCK",
+      "size": 0
+    },
+    {
+      "relative": "Session Storage/LOG",
+      "size": 178
+    },
+    {
+      "relative": "Session Storage/MANIFEST-000002",
+      "size": 50
+    },
+    {
+      "relative": "ShaderCache/data_0",
+      "size": 8192
+    },
+    {
+      "relative": "ShaderCache/data_1",
+      "size": 270336
+    },
+    {
+      "relative": "ShaderCache/data_2",
+      "size": 8192
+    },
+    {
+      "relative": "ShaderCache/data_3",
+      "size": 8192
+    },
+    {
+      "relative": "ShaderCache/index",
+      "size": 262512
+    },
+    {
+      "relative": "Shared Dictionary/cache/index",
+      "size": 24
+    },
+    {
+      "relative": "Shared Dictionary/cache/index-dir/the-real-index",
+      "size": 48
+    },
+    {
+      "relative": "Shared Dictionary/db",
+      "size": 45056
+    },
+    {
+      "relative": "Shared Dictionary/db-journal",
+      "size": 0
+    }
+  ],
+  "prefStorageFilesContainingKey": [
+    "000003.log"
+  ],
+  "installTreeChangesAfterFirstRun": [],
+  "restart": {
+    "snapshot": {
+      "state": {
+        "unit": "all",
+        "query": "",
+        "mode": "scroll",
+        "page": 1,
+        "perPage": 4,
+        "auto": false,
+        "speedIdx": 3,
+        "scale": 1.1,
+        "theme": "dark",
+        "follow": false,
+        "wordGap": 2
+      },
+      "playMode": 2,
+      "playing": false,
+      "audio": {
+        "currentTime": 0,
+        "isPaused": true,
+        "playbackRate": 1,
+        "sourceKey": null
+      },
+      "loop": {
+        "active": false,
+        "index": 0,
+        "played": 1,
+        "waitFor": null,
+        "length": 0,
+        "word": null
+      },
+      "hasGapTimer": false,
+      "hasLoopRaf": false
+    },
+    "dom": {
+      "dataTheme": "dark",
+      "themeBtn": "日间模式",
+      "modeBtn": "逐词×2",
+      "perPageValue": "4",
+      "speedValue": "3",
+      "gapOn": "2",
+      "scrollOn": "on",
+      "raw": "{\"theme\":\"dark\",\"scale\":1.1,\"perPage\":4,\"mode\":\"scroll\",\"speedIdx\":3,\"playmode\":2,\"wordGap\":2}"
+    }
+  },
+  "secondLaunchPageErrors": [],
+  "secondLaunchConsoleErrors": [],
+  "installTreeChangesAfterSecondRun": [],
+  "requests": [
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit1.mp3",
+      "resourceType": "media"
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit2.mp3",
+      "resourceType": "media"
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit3.mp3",
+      "resourceType": "media"
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit4.mp3",
+      "resourceType": "media"
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit5.mp3",
+      "resourceType": "media"
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit6.mp3",
+      "resourceType": "media"
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit1.mp3",
+      "resourceType": "media"
+    },
+    {
+      "url": "early-reading://pack/grade9-vol1/audio/unit6.mp3",
+      "resourceType": "media"
+    }
+  ],
+  "checks": [
+    {
+      "id": "I-00",
+      "pass": true,
+      "detail": "安装后的可执行文件存在：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\EarlyReading.exe"
+    },
+    {
+      "id": "I-01",
+      "pass": true,
+      "detail": "启动的是安装产物 EarlyReading.exe，不是开发脚本"
+    },
+    {
+      "id": "I-02",
+      "pass": true,
+      "detail": "净化后的子进程 PATH 里找不到 node：\"INFO: Could not find files for the given pattern(s).\""
+    },
+    {
+      "id": "I-03",
+      "pass": true,
+      "detail": "子进程不含 ELECTRON_RUN_AS_NODE / EARLY_READING_TEST_USER_DATA"
+    },
+    {
+      "id": "I-04",
+      "pass": true,
+      "detail": "Electron 报告 app.isPackaged=true"
+    },
+    {
+      "id": "I-05",
+      "pass": true,
+      "detail": "运行的是安装路径中的 exe：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\EarlyReading.exe"
+    },
+    {
+      "id": "I-06",
+      "pass": true,
+      "detail": "resourcesPath 位于安装目录：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\resources"
+    },
+    {
+      "id": "I-07",
+      "pass": true,
+      "detail": "appPath 来自安装目录中的 app.asar：C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\resources\\app.asar"
+    },
+    {
+      "id": "I-08",
+      "pass": true,
+      "detail": "启动路径不引用开发目录/D 盘"
+    },
+    {
+      "id": "I-09",
+      "pass": true,
+      "detail": "userData 不在安装目录：C:\\Users\\Wuyu\\AppData\\Roaming\\@early-reading/desktop"
+    },
+    {
+      "id": "I-10",
+      "pass": true,
+      "detail": "安装包内的数据是完整 263 词、Unit 1–6"
+    },
+    {
+      "id": "I-11",
+      "pass": true,
+      "detail": "bootstrap.pack.id=grade9-vol1，且仅 E2E 环境变量开启调试快照"
+    },
+    {
+      "id": "I-12",
+      "pass": true,
+      "detail": "六个音频 URL 均为安装包内自定义协议，不指向磁盘绝对路径"
+    },
+    {
+      "id": "I-13",
+      "pass": true,
+      "detail": "bootstrap 数据中无 D 盘路径"
+    },
+    {
+      "id": "I-14",
+      "pass": true,
+      "detail": "安装版界面已渲染 6 个单元入口与词汇卡片（另有“全部单元”，初始每页 1 词为 solo-card）"
+    },
+    {
+      "id": "I-15",
+      "pass": true,
+      "detail": "初始播放/跟读按钮文案正常"
+    },
+    {
+      "id": "I-16",
+      "pass": true,
+      "detail": "Chromium CDP offline 已开启；外网探针失败：TypeError: Failed to fetch"
+    },
+    {
+      "id": "U1-play",
+      "pass": true,
+      "detail": "Unit 1（首词 leisure）sourceKey=1，currentTime 12.600s → 13.769s（+1.169s）"
+    },
+    {
+      "id": "U2-play",
+      "pass": true,
+      "detail": "Unit 2（首词 raincoat）sourceKey=2，currentTime 8.578s → 9.854s（+1.276s）"
+    },
+    {
+      "id": "U3-play",
+      "pass": true,
+      "detail": "Unit 3（首词 pollution）sourceKey=3，currentTime 8.654s → 9.938s（+1.284s）"
+    },
+    {
+      "id": "U4-play",
+      "pass": true,
+      "detail": "Unit 4（首词 Russian）sourceKey=4，currentTime 8.720s → 10.016s（+1.296s）"
+    },
+    {
+      "id": "U5-play",
+      "pass": true,
+      "detail": "Unit 5（首词 path）sourceKey=5，currentTime 8.874s → 10.153s（+1.280s）"
+    },
+    {
+      "id": "U6-play",
+      "pass": true,
+      "detail": "Unit 6（首词 missile）sourceKey=6，currentTime 8.892s → 10.174s（+1.282s）"
+    },
+    {
+      "id": "U-all",
+      "pass": true,
+      "detail": "真实播放期间观察到六个音频协议 URL 的请求"
+    },
+    {
+      "id": "NET-01",
+      "pass": true,
+      "detail": "整个运行期间没有 http/https 请求"
+    },
+    {
+      "id": "F-01",
+      "pass": true,
+      "detail": "整段跟读模式按真实播放时间自动从第 1 页翻到第 2 页"
+    },
+    {
+      "id": "G-00",
+      "pass": true,
+      "detail": "点击后进入逐词×2 模式"
+    },
+    {
+      "id": "G-0-events",
+      "pass": true,
+      "detail": "gap=0 秒：观察到连续播放、无 pause（play-call）"
+    },
+    {
+      "id": "G-0-time",
+      "pass": true,
+      "detail": "gap=0 秒：没有换词停顿或重新 play，当前时间 13.634s 已跨入 iron（start 13.62s）"
+    },
+    {
+      "id": "G-0-resume",
+      "pass": true,
+      "detail": "gap=0 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=6、currentTime=13.634"
+    },
+    {
+      "id": "G-2-events",
+      "pass": true,
+      "detail": "gap=2 秒：观察到 play → pause → play（play-call, pause-call, play-call）"
+    },
+    {
+      "id": "G-2-time",
+      "pass": true,
+      "detail": "gap=2 秒：pause 到恢复 play 的页面高精度时钟差 = 2000.6 ms"
+    },
+    {
+      "id": "G-2-resume",
+      "pass": true,
+      "detail": "gap=2 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=6、currentTime=13.624"
+    },
+    {
+      "id": "G-3-events",
+      "pass": true,
+      "detail": "gap=3 秒：观察到 play → pause → play（play-call, pause-call, play-call）"
+    },
+    {
+      "id": "G-3-time",
+      "pass": true,
+      "detail": "gap=3 秒：pause 到恢复 play 的页面高精度时钟差 = 3000.4 ms"
+    },
+    {
+      "id": "G-3-resume",
+      "pass": true,
+      "detail": "gap=3 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=6、currentTime=13.629"
+    },
+    {
+      "id": "G-4-events",
+      "pass": true,
+      "detail": "gap=4 秒：观察到 play → pause → play（play-call, pause-call, play-call）"
+    },
+    {
+      "id": "G-4-time",
+      "pass": true,
+      "detail": "gap=4 秒：pause 到恢复 play 的页面高精度时钟差 = 4000.5 ms"
+    },
+    {
+      "id": "G-4-resume",
+      "pass": true,
+      "detail": "gap=4 秒后恢复到下一词 iron，loop.index=1、page=2、sourceKey=6、currentTime=13.626"
+    },
+    {
+      "id": "PAGE-DOM",
+      "pass": true,
+      "detail": "换词后 pageInfo 已同步显示“第 2 / 56”"
+    },
+    {
+      "id": "P-01",
+      "pass": true,
+      "detail": "界面修改后状态为 theme=dark, scale=1.1, perPage=4, mode=scroll, speedIdx=3, wordGap=2, playMode=2"
+    },
+    {
+      "id": "P-02",
+      "pass": true,
+      "detail": "localStorage['morningVocab']={\"theme\":\"dark\",\"scale\":1.1,\"perPage\":4,\"mode\":\"scroll\",\"speedIdx\":3,\"playmode\":2,\"wordGap\":2}"
+    },
+    {
+      "id": "P-03",
+      "pass": true,
+      "detail": "保存前没有跟读/自动引擎状态混入偏好，应用处于空闲"
+    },
+    {
+      "id": "P-04",
+      "pass": true,
+      "detail": "关闭后用户数据真实落盘：62 个文件，含 Local Storage（C:\\Users\\Wuyu\\AppData\\Roaming\\@early-reading/desktop）"
+    },
+    {
+      "id": "P-05",
+      "pass": true,
+      "detail": "userData 的 Local Storage/leveldb 中能读到 morningVocab 键：000003.log"
+    },
+    {
+      "id": "P-06",
+      "pass": true,
+      "detail": "完整运行、保存偏好、退出后，安装目录的文件/哈希无任何变化"
+    },
+    {
+      "id": "P-07",
+      "pass": true,
+      "detail": "关闭并重新启动后，深色主题、字号、每页词数、连续模式、速度档、逐词×2、换词间隔全部从 userData 恢复"
+    },
+    {
+      "id": "P-08",
+      "pass": true,
+      "detail": "重启后的界面控件同步恢复：{\"dataTheme\":\"dark\",\"themeBtn\":\"日间模式\",\"modeBtn\":\"逐词×2\",\"perPageValue\":\"4\",\"speedValue\":\"3\",\"gapOn\":\"2\",\"scrollOn\":\"on\",\"raw\":\"{\\\"theme\\\":\\\"dark\\\",\\\"scale\\\":1.1,\\\"perPage\\\":4,\\\"mode\\\":\\\"scroll\\\",\\\"speedIdx\\\":3,\\\"playmode\\\":2,\\\"wordGap\\\":2}\"}"
+    },
+    {
+      "id": "P-09",
+      "pass": true,
+      "detail": "第二次启动与退出仍未改动安装目录内任何文件"
+    }
+  ],
+  "allPassed": true,
+  "completedAt": "2026-12-19T06:44:24.192Z"
+}

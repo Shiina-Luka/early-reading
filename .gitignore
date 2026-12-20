@@ -1,0 +1,24 @@
+# 依赖与构建产物
+node_modules/
+apps/desktop/dist/
+release/
+test-results/
+.stage4/
+*.log
+.tmp/
+apps/android/www/
+apps/android/android/.gradle/
+apps/android/android/app/build/
+apps/android/android/app/src/main/assets/public/
+apps/android/android/capacitor-cordova-android-plugins/build/
+
+# 本地会话存档与助手工作目录（不随仓库分发）
+.workbuddy-ai/
+.dsh_migration/
+.dsh-migration/
+
+# 验证证据保留报告与小型 JSON；模型、模拟器、APK 等大文件不入库
+artifacts/**/tools/
+artifacts/**/emulator*.zip
+artifacts/**/*.apk
+artifacts/**/*.pid

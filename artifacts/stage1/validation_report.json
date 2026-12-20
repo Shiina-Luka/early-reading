@@ -1,0 +1,339 @@
+{
+  "stage": "stage1-asset-audit",
+  "status": "structural_validation_complete_awaiting_audio_mapping_confirmation",
+  "source": {
+    "file": "九上英语早读跟读词汇.html",
+    "bytes": 36022586,
+    "sha256": "ccd8a68d95b222eff4ba1928ec3f17ddfa711e45ac45d8f2f55235344b93d4dd",
+    "lines": 769,
+    "vocab_data_line": 192,
+    "vocab_data_json_chars": 64319,
+    "embedded_audio_line": 209,
+    "embedded_audio_line_chars": 35914755,
+    "embedded_audio_handled": "ignored: neither decoded nor exported"
+  },
+  "vocab_export": {
+    "file": "vocab.json",
+    "bytes": 108267,
+    "sha256": "d4109e19f2d0c758a855e26bbf5a26e6987780d9eac5b016cc37919cc64874ed",
+    "encoding": "UTF-8 without BOM, LF",
+    "json_deep_equal_to_source_value": true,
+    "only_formatting_changed": true
+  },
+  "validation": {
+    "meta": {
+      "book": "新仁爱英语 九年级上册（2026秋）",
+      "source": "课本印刷页 142–150 / Words in Each Unit（各单元词汇表）",
+      "ipa_note": "音标据课本整理，PB/GA 变体以「英 / 美」并列；∗ 为小学阶段已学二级词",
+      "units": [
+        {
+          "id": 1,
+          "title": "A Changing World"
+        },
+        {
+          "id": 2,
+          "title": "Brilliant Thoughts"
+        },
+        {
+          "id": 3,
+          "title": "A Green Earth, a Better Home"
+        },
+        {
+          "id": 4,
+          "title": "A Colorful World of Words"
+        },
+        {
+          "id": 5,
+          "title": "A Path Toward a Better World"
+        },
+        {
+          "id": 6,
+          "title": "A Rising Self"
+        }
+      ]
+    },
+    "word_count": 263,
+    "field_names": [
+      "unit",
+      "section",
+      "word",
+      "ipa",
+      "star",
+      "page",
+      "note",
+      "defs",
+      "start",
+      "end",
+      "natural",
+      "end2"
+    ],
+    "words_per_unit": [
+      31,
+      45,
+      40,
+      58,
+      33,
+      56
+    ],
+    "per_unit": [
+      {
+        "unit": 1,
+        "count": 31,
+        "natural_1": 22,
+        "natural_2": 9,
+        "first_start": 12.6,
+        "max_end2": 140.25,
+        "max_effective_stop": 140.25,
+        "start_strictly_increasing": true,
+        "overlaps": 0
+      },
+      {
+        "unit": 2,
+        "count": 45,
+        "natural_1": 36,
+        "natural_2": 9,
+        "first_start": 8.56,
+        "max_end2": 171.44,
+        "max_effective_stop": 171.44,
+        "start_strictly_increasing": true,
+        "overlaps": 0
+      },
+      {
+        "unit": 3,
+        "count": 40,
+        "natural_1": 30,
+        "natural_2": 10,
+        "first_start": 8.64,
+        "max_end2": 170.83,
+        "max_effective_stop": 171.18,
+        "start_strictly_increasing": true,
+        "overlaps": 0
+      },
+      {
+        "unit": 4,
+        "count": 58,
+        "natural_1": 36,
+        "natural_2": 22,
+        "first_start": 8.72,
+        "max_end2": 247.25,
+        "max_effective_stop": 247.25,
+        "start_strictly_increasing": true,
+        "overlaps": 0
+      },
+      {
+        "unit": 5,
+        "count": 33,
+        "natural_1": 22,
+        "natural_2": 11,
+        "first_start": 8.86,
+        "max_end2": 153.39,
+        "max_effective_stop": 153.39,
+        "start_strictly_increasing": true,
+        "overlaps": 0
+      },
+      {
+        "unit": 6,
+        "count": 56,
+        "natural_1": 39,
+        "natural_2": 17,
+        "first_start": 8.88,
+        "max_end2": 225.76,
+        "max_effective_stop": 225.76,
+        "start_strictly_increasing": true,
+        "overlaps": 0
+      }
+    ],
+    "natural_distribution": {
+      "all": {
+        "1": 185,
+        "2": 78
+      },
+      "per_unit": [
+        {
+          "unit": 1,
+          "1": 22,
+          "2": 9
+        },
+        {
+          "unit": 2,
+          "1": 36,
+          "2": 9
+        },
+        {
+          "unit": 3,
+          "1": 30,
+          "2": 10
+        },
+        {
+          "unit": 4,
+          "1": 36,
+          "2": 22
+        },
+        {
+          "unit": 5,
+          "1": 22,
+          "2": 11
+        },
+        {
+          "unit": 6,
+          "1": 39,
+          "2": 17
+        }
+      ]
+    },
+    "sections": {
+      "Preparing for the Topic": 68,
+      "Exploring the Topic": 120,
+      "Developing the Topic": 17,
+      "Wrapping Up the Topic": 58
+    },
+    "ipa_list_lengths": {
+      "1": 193,
+      "2": 70
+    },
+    "defs_list_lengths": {
+      "1": 247,
+      "2": 16
+    },
+    "definition_count": 279,
+    "star_true": 11,
+    "note_nonempty": 8,
+    "word_unique_casefold": true,
+    "checks": {
+      "exactly_12_fields_on_every_word": true,
+      "field_types_and_nonempty_values": true,
+      "all_numeric_timestamps_finite": true,
+      "start_lt_end": 263,
+      "start_strictly_increasing_within_each_unit": true,
+      "effective_stop_no_overlap_with_next_start": true,
+      "end2_gt_end": 254,
+      "end2_le_end": 9,
+      "natural_in_1_or_2": true
+    },
+    "hard_anomalies": [
+      {
+        "global_index_0_based": 49,
+        "unit": 2,
+        "unit_index_1_based": 19,
+        "section": "Exploring the Topic",
+        "word": "needle",
+        "start": 73.9,
+        "end": 74.68,
+        "end2": 74.32,
+        "natural": 1,
+        "end2_minus_end": -0.36
+      },
+      {
+        "global_index_0_based": 80,
+        "unit": 3,
+        "unit_index_1_based": 5,
+        "section": "Preparing for the Topic",
+        "word": "giraffe",
+        "start": 22.72,
+        "end": 25.66,
+        "end2": 25.66,
+        "natural": 2,
+        "end2_minus_end": 0.0
+      },
+      {
+        "global_index_0_based": 88,
+        "unit": 3,
+        "unit_index_1_based": 13,
+        "section": "Preparing for the Topic",
+        "word": "pardon",
+        "start": 57.58,
+        "end": 60.34,
+        "end2": 60.27,
+        "natural": 1,
+        "end2_minus_end": -0.07
+      },
+      {
+        "global_index_0_based": 115,
+        "unit": 3,
+        "unit_index_1_based": 40,
+        "section": "Wrapping Up the Topic",
+        "word": "lung",
+        "start": 170.52,
+        "end": 171.18,
+        "end2": 170.83,
+        "natural": 1,
+        "end2_minus_end": -0.35
+      },
+      {
+        "global_index_0_based": 127,
+        "unit": 4,
+        "unit_index_1_based": 12,
+        "section": "Preparing for the Topic",
+        "word": "wave",
+        "start": 50.78,
+        "end": 51.68,
+        "end2": 51.67,
+        "natural": 1,
+        "end2_minus_end": -0.01
+      },
+      {
+        "global_index_0_based": 152,
+        "unit": 4,
+        "unit_index_1_based": 37,
+        "section": "Exploring the Topic",
+        "word": "sixth",
+        "start": 154.04,
+        "end": 154.88,
+        "end2": 154.88,
+        "natural": 1,
+        "end2_minus_end": 0.0
+      },
+      {
+        "global_index_0_based": 174,
+        "unit": 5,
+        "unit_index_1_based": 1,
+        "section": "Preparing for the Topic",
+        "word": "path",
+        "start": 8.86,
+        "end": 11.5,
+        "end2": 11.47,
+        "natural": 2,
+        "end2_minus_end": -0.03
+      },
+      {
+        "global_index_0_based": 198,
+        "unit": 5,
+        "unit_index_1_based": 25,
+        "section": "Developing the Topic",
+        "word": "electric",
+        "start": 117.2,
+        "end": 118.16,
+        "end2": 118.13,
+        "natural": 1,
+        "end2_minus_end": -0.03
+      },
+      {
+        "global_index_0_based": 204,
+        "unit": 5,
+        "unit_index_1_based": 31,
+        "section": "Wrapping Up the Topic",
+        "word": "jump",
+        "start": 146.42,
+        "end": 147.2,
+        "end2": 147.1,
+        "natural": 1,
+        "end2_minus_end": -0.1
+      }
+    ]
+  },
+  "documentation_anomalies": [
+    {
+      "id": "SOURCE_COMMENT_COUNT_MISMATCH",
+      "source_line": 172,
+      "comment_claim": 262,
+      "actual_VOCAB_DATA_words": 263,
+      "text": "提取的教材词汇，并按官方单词音频重新对齐，共 262 词。",
+      "handling": "report only; did not edit source or word data"
+    }
+  ],
+  "audio_mapping": {
+    "status": "UNRESOLVED_NEEDS_USER_CONFIRMATION",
+    "filename_mapping_matches_content": false,
+    "detail_file": "audio_audit.json"
+  }
+}

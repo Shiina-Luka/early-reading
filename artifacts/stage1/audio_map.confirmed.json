@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "scope": "九年级上册 Unit 1–6",
+  "status": "CONFIRMED_BY_USER",
+  "confirmed": true,
+  "confirmed_by_user": true,
+  "confirmation_note": "用户确认：逻辑 Unit 2 用 aideo/Unit_3.mp3，逻辑 Unit 3 用 aideo/Unit_2.mp3，其余同名使用；打包时复制为规范文件名，不改原始 aideo 目录；映射写入 pack.json，应用代码不出现原始文件名。",
+  "original_audio_untouched": true,
+  "app_code_must_not_contain_original_names": true,
+  "mapping": [
+    {
+      "logical_unit": 1,
+      "source_original": "aideo/Unit_1.mp3",
+      "pack_audio": "audio/unit1.mp3",
+      "bytes": 3419714,
+      "duration_s": 142.28898,
+      "sha256": "d3ff94b08e0e881561d22b33c67f3c0d14de98a9457f2ac46b398311cb5f7857"
+    },
+    {
+      "logical_unit": 2,
+      "source_original": "aideo/Unit_3.mp3",
+      "pack_audio": "audio/unit2.mp3",
+      "bytes": 4153861,
+      "duration_s": 172.878367,
+      "sha256": "b58fddb9a655b4e6b162091e08394a6ad11ee6a21cf3c09cddbd8a698c357510"
+    },
+    {
+      "logical_unit": 3,
+      "source_original": "aideo/Unit_2.mp3",
+      "pack_audio": "audio/unit3.mp3",
+      "bytes": 4163543,
+      "duration_s": 173.453061,
+      "sha256": "eb1a93f8cbf41a94da11cb037113b66ef4fab1ec0647fb00ea23de13f8236465"
+    },
+    {
+      "logical_unit": 4,
+      "source_original": "aideo/Unit_4.mp3",
+      "pack_audio": "audio/unit4.mp3",
+      "bytes": 5988282,
+      "duration_s": 249.312653,
+      "sha256": "3685d941bd872504dcdd91439ffc5838a8c1a61ddf0dbb61eb31ce620c27cf0f"
+    },
+    {
+      "logical_unit": 5,
+      "source_original": "aideo/Unit_5.mp3",
+      "pack_audio": "audio/unit5.mp3",
+      "bytes": 3738199,
+      "duration_s": 155.559184,
+      "sha256": "8691df2d68fe8fb26a0995b4fd5bdc1683c5f3d29d1df16ff1ea22695f5383a8"
+    },
+    {
+      "logical_unit": 6,
+      "source_original": "aideo/Unit_6.mp3",
+      "pack_audio": "audio/unit6.mp3",
+      "bytes": 5472312,
+      "duration_s": 227.813878,
+      "sha256": "e4e3b6d0e6836c51e36e290674d658512eef102d11b2421f79c7c1da9afcb4bb"
+    }
+  ],
+  "data_policy": {
+    "vocab_unchanged": true,
+    "end2_not_greater_than_end_keep_raw": true,
+    "natural_suspects_keep_raw_including_AI": true,
+    "tail_hint_keep_raw": true,
+    "rewrite_logic": {
+      "want": "natural === 2 ? 1 : 2",
+      "stopAt": "typeof end2 === 'number' && end2 > end ? end2 : end",
+      "stopThreshold": "stopAt + 0.1",
+      "special_case_for_AI": false
+    }
+  },
+  "pack_notes": {
+    "pack_json_created": false,
+    "reason_not_created": "阶段2只记录确认；阶段3才创建规范化资源包和 manifest。",
+    "copied_files_are_normalized_names_only": true,
+    "embedded_audio_extracted": false
+  }
+}

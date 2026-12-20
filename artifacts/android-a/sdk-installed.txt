@@ -1,0 +1,15 @@
+WARNING: The SDK Manager CLI tool (sdkmanager) is deprecated. Android CLI will be used instead.
+The 'android' binary can also be found in the cmdline-tools directory, and 'android sdk' is the replacement for 'sdkmanager'.
+To learn more about the Android CLI and how to use it, see the documentation (https://d.android.com/tools/agents/android-cli)
+
+Tip: For the best experience using Android CLI with agents, we strongly recommend running android init to install the necessary skills and resources.
+
+Installed packages:
+  build-tools/36.1.0                               36.1.0                      Android SDK Build-Tools 36.1           
+  build-tools/37.0.0                               37.0.0                      Android SDK Build-Tools 37             
+  cmdline-tools/latest                             unknown   ->        24.0.0  Android SDK Command-line Tools (latest)
+  emulator                                         37.3.10                     Android Emulator                       
+  platform-tools                                   37.0.3                      Android SDK Platform-Tools             
+  platforms/android-36                             2.0.0                       Android SDK Platform 36                
+  platforms/android-37.0                           2.0.0                       Android SDK Platform 37.0              
+  system-images/android-35/aosp_atd/x86_64         1.0.0                       AOSP ATD Intel x86_64 Atom System Image

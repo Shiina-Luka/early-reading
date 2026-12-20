@@ -1,0 +1,66 @@
+{
+    "verifiedAt":  "2026-12-19T06:47:53.4470865Z",
+    "installExitCode":  0,
+    "installElapsedMs":  11236.7,
+    "requestedInstallDir":  "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app",
+    "installedFileCount":  29,
+    "exeSha256":  "7506e33c53e62b64c832df2af1b423cce49ec62122c902f0477ddec208b72249",
+    "exeMatchesWinUnpacked":  true,
+    "asarSha256":  "c92565bed89822a2941b8ab5dab845de2df77e150e0ebf4fe96bb8ff26c1ee9c",
+    "asarMatchesWinUnpacked":  true,
+    "shortcuts":  [
+                      {
+                          "path":  "D:\\win\\英语早读.lnk",
+                          "target":  "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\EarlyReading.exe",
+                          "arguments":  "",
+                          "workingDirectory":  "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app"
+                      },
+                      {
+                          "path":  "C:\\Users\\Wuyu\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\英语早读.lnk",
+                          "target":  "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\EarlyReading.exe",
+                          "arguments":  "",
+                          "workingDirectory":  "C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app"
+                      }
+                  ],
+    "registryEntries":  [
+                            {
+                                "key":  "0b106cff-0802-5b82-b2da-0d7d16578a6f",
+                                "displayName":  "九上英语早读跟读词汇",
+                                "displayVersion":  "1.0.0",
+                                "publisher":  null,
+                                "installLocation":  null,
+                                "uninstallString":  "\"C:\\Users\\Wuyu\\AppData\\Local\\Temp\\early-reading-install-verify\\app\\Uninstall EarlyReading.exe\" /currentuser"
+                            }
+                        ],
+    "topLevel":  [
+                     "locales",
+                     "resources",
+                     "chrome_100_percent.pak",
+                     "chrome_200_percent.pak",
+                     "d3dcompiler_47.dll",
+                     "dxcompiler.dll",
+                     "EarlyReading.exe",
+                     "electron_wer.dll",
+                     "ffmpeg.dll",
+                     "icudtl.dat",
+                     "LICENSE.electron.txt",
+                     "LICENSES.chromium.html",
+                     "resources.pak",
+                     "snapshot_blob.bin",
+                     "Uninstall EarlyReading.exe",
+                     "v8_context_snapshot.bin",
+                     "vk_swiftshader.dll",
+                     "vk_swiftshader_icd.json",
+                     "vulkan-1.dll"
+                 ],
+    "packsFiles":  [
+                       "resources\\packs\\grade9-vol1\\pack.json",
+                       "resources\\packs\\grade9-vol1\\vocab.json",
+                       "resources\\packs\\grade9-vol1\\audio\\unit1.mp3",
+                       "resources\\packs\\grade9-vol1\\audio\\unit2.mp3",
+                       "resources\\packs\\grade9-vol1\\audio\\unit3.mp3",
+                       "resources\\packs\\grade9-vol1\\audio\\unit4.mp3",
+                       "resources\\packs\\grade9-vol1\\audio\\unit5.mp3",
+                       "resources\\packs\\grade9-vol1\\audio\\unit6.mp3"
+                   ]
+}

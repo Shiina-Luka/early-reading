@@ -1,0 +1,422 @@
+{
+  "schema": 1,
+  "kind": "android-stage-b-final-runtime",
+  "generatedAt": "2026-12-19T07:58:05.302Z",
+  "apk": {
+    "path": "artifacts/android-b/EarlyReading-Android-v1.0-debug.apk",
+    "bytes": 31757165,
+    "sha256": "2004a38abec4e6ce02cfd64e38a3169824d92430a5a035b903c294a86314f664"
+  },
+  "device": {
+    "serial": "emulator-5554",
+    "android": "11",
+    "apiLevel": 30,
+    "model": "Android SDK built for x86_64",
+    "abi": "x86_64",
+    "airplaneMode": "1",
+    "webViewVersion": "Current WebView package (name, version): (com.android.webview, 83.0.4103.120)",
+    "installedApkPath": "/data/app/~~AvgJPd0R_r8lwFpqb7W1_g==/com.classroom.earlyreading-xjXonB2xkU_m5AQ-6FtX_A==/base.apk",
+    "installedApkSha256": "2004a38abec4e6ce02cfd64e38a3169824d92430a5a035b903c294a86314f664",
+    "webViewDebugSocket": "webview_devtools_remote_2866",
+    "webViewBounds": {
+      "x": 0,
+      "y": 63,
+      "width": 1080,
+      "height": 1731
+    }
+  },
+  "checks": [
+    {
+      "id": "B1",
+      "status": "PASS",
+      "evidence": {
+        "sourceSha256": "2004a38abec4e6ce02cfd64e38a3169824d92430a5a035b903c294a86314f664",
+        "installedSha256": "2004a38abec4e6ce02cfd64e38a3169824d92430a5a035b903c294a86314f664",
+        "installedApkPath": "/data/app/~~AvgJPd0R_r8lwFpqb7W1_g==/com.classroom.earlyreading-xjXonB2xkU_m5AQ-6FtX_A==/base.apk"
+      }
+    },
+    {
+      "id": "B2",
+      "status": "PASS",
+      "evidence": {
+        "forbiddenPermissions": [],
+        "airplaneMode": "1"
+      }
+    },
+    {
+      "id": "B3",
+      "status": "PASS",
+      "evidence": {
+        "wordCount": 263,
+        "unitCount": 6,
+        "packId": "grade9-vol1",
+        "e2e": false,
+        "audioUrls": {
+          "1": "https://localhost/packs/grade9-vol1/audio/unit1.mp3",
+          "2": "https://localhost/packs/grade9-vol1/audio/unit2.mp3",
+          "3": "https://localhost/packs/grade9-vol1/audio/unit3.mp3",
+          "4": "https://localhost/packs/grade9-vol1/audio/unit4.mp3",
+          "5": "https://localhost/packs/grade9-vol1/audio/unit5.mp3",
+          "6": "https://localhost/packs/grade9-vol1/audio/unit6.mp3"
+        },
+        "href": "https://localhost/",
+        "secureContext": true,
+        "online": true,
+        "testHook": "undefined"
+      }
+    },
+    {
+      "id": "B4",
+      "status": "PASS",
+      "evidence": {
+        "urls": {
+          "1": "https://localhost/packs/grade9-vol1/audio/unit1.mp3",
+          "2": "https://localhost/packs/grade9-vol1/audio/unit2.mp3",
+          "3": "https://localhost/packs/grade9-vol1/audio/unit3.mp3",
+          "4": "https://localhost/packs/grade9-vol1/audio/unit4.mp3",
+          "5": "https://localhost/packs/grade9-vol1/audio/unit5.mp3",
+          "6": "https://localhost/packs/grade9-vol1/audio/unit6.mp3"
+        },
+        "href": "https://localhost/",
+        "secureContext": true
+      }
+    },
+    {
+      "id": "B5",
+      "status": "PASS",
+      "evidence": {
+        "view": {
+          "title": "Unit 1–6 · 早读跟读词汇",
+          "testHook": "undefined",
+          "e2e": false,
+          "word": "leisure",
+          "pageInfo": "第 1 / 263 词",
+          "resultCount": "共 263 词 · 当前 263 词",
+          "modeOn": false,
+          "followOn": false,
+          "gapOn": "0",
+          "advancedHidden": true,
+          "audioCount": 1,
+          "audio": {
+            "src": "",
+            "currentTime": 0,
+            "paused": true,
+            "ended": false,
+            "readyState": 0,
+            "playbackRate": 1,
+            "errorCode": null
+          }
+        }
+      }
+    },
+    {
+      "id": "B6",
+      "status": "PASS",
+      "evidence": {
+        "before": 13.076641,
+        "after": {
+          "src": "https://localhost/packs/grade9-vol1/audio/unit1.mp3",
+          "currentTime": 13.404565,
+          "paused": false,
+          "ended": false,
+          "readyState": 4,
+          "playbackRate": 1,
+          "errorCode": null
+        }
+      }
+    },
+    {
+      "id": "B7",
+      "status": "PASS",
+      "evidence": [
+        {
+          "unit": 1,
+          "word": "leisure",
+          "targetStart": 12.6,
+          "firstObservedTime": 13.0919,
+          "offsetMs": 492,
+          "laterTime": 13.2796,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit1.mp3",
+          "paused": false
+        },
+        {
+          "unit": 2,
+          "word": "raincoat",
+          "targetStart": 8.56,
+          "firstObservedTime": 9.0186,
+          "offsetMs": 459,
+          "laterTime": 9.2053,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit2.mp3",
+          "paused": false
+        },
+        {
+          "unit": 3,
+          "word": "pollution",
+          "targetStart": 8.64,
+          "firstObservedTime": 9.1456,
+          "offsetMs": 506,
+          "laterTime": 9.3269,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit3.mp3",
+          "paused": false
+        },
+        {
+          "unit": 4,
+          "word": "Russian",
+          "targetStart": 8.72,
+          "firstObservedTime": 9.1843,
+          "offsetMs": 464,
+          "laterTime": 9.3709,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit4.mp3",
+          "paused": false
+        },
+        {
+          "unit": 5,
+          "word": "path",
+          "targetStart": 8.86,
+          "firstObservedTime": 9.4288,
+          "offsetMs": 569,
+          "laterTime": 9.6197,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit5.mp3",
+          "paused": false
+        },
+        {
+          "unit": 6,
+          "word": "missile",
+          "targetStart": 8.88,
+          "firstObservedTime": 9.3187,
+          "offsetMs": 439,
+          "laterTime": 9.5043,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit6.mp3",
+          "paused": false
+        }
+      ]
+    },
+    {
+      "id": "B8",
+      "status": "PASS",
+      "evidence": {
+        "seq": [
+          "leisure",
+          "treatment",
+          "nowadays"
+        ],
+        "rewindLeisure": false,
+        "rewindTreatment": true,
+        "rewindFrom": 18.542911,
+        "rewindTo": 17.24,
+        "lastTreatmentHigh": 18.556713,
+        "pausedDuringFollow": false,
+        "transitionsMs": {
+          "leisure": 3,
+          "treatment": 2517,
+          "nowadays": 5347
+        },
+        "finalWord": "nowadays",
+        "finalTime": 20.500965,
+        "totalMs": 5533
+      }
+    },
+    {
+      "id": "B9",
+      "status": "PASS",
+      "evidence": {
+        "gapMsObserved": 2016,
+        "pausedClock": 15.512836,
+        "pausedSamples": 43,
+        "maxClockDriftSec": 0,
+        "pauseWord": "leisure",
+        "resumedWord": "treatment",
+        "resumedSrc": "https://localhost/packs/grade9-vol1/audio/unit1.mp3",
+        "resumedTime": 17.245496,
+        "resumedPaused": false,
+        "resumedModeOn": true,
+        "resumedFollowOn": true,
+        "gapOn": "2"
+      }
+    }
+  ],
+  "scenarios": {
+    "boot": {
+      "pre": {
+        "wordCount": 263,
+        "unitCount": 6,
+        "packId": "grade9-vol1",
+        "e2e": false,
+        "audioUrls": {
+          "1": "https://localhost/packs/grade9-vol1/audio/unit1.mp3",
+          "2": "https://localhost/packs/grade9-vol1/audio/unit2.mp3",
+          "3": "https://localhost/packs/grade9-vol1/audio/unit3.mp3",
+          "4": "https://localhost/packs/grade9-vol1/audio/unit4.mp3",
+          "5": "https://localhost/packs/grade9-vol1/audio/unit5.mp3",
+          "6": "https://localhost/packs/grade9-vol1/audio/unit6.mp3"
+        },
+        "href": "https://localhost/",
+        "secureContext": true,
+        "online": true,
+        "testHook": "undefined"
+      },
+      "view": {
+        "word": "leisure",
+        "pageInfo": "第 1 / 263 词",
+        "modeOn": false,
+        "followOn": false,
+        "gapOn": "0",
+        "audio": {
+          "src": "",
+          "currentTime": 0,
+          "paused": true,
+          "ended": false,
+          "readyState": 0,
+          "playbackRate": 1,
+          "errorCode": null
+        },
+        "testHook": "undefined",
+        "e2e": false
+      }
+    },
+    "whole_and_six_units": {
+      "wholeStartTime": 13.076641,
+      "wholeProgressedTo": 9.504277,
+      "units": [
+        {
+          "unit": 1,
+          "word": "leisure",
+          "targetStart": 12.6,
+          "firstObservedTime": 13.0919,
+          "offsetMs": 492,
+          "laterTime": 13.2796,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit1.mp3",
+          "paused": false
+        },
+        {
+          "unit": 2,
+          "word": "raincoat",
+          "targetStart": 8.56,
+          "firstObservedTime": 9.0186,
+          "offsetMs": 459,
+          "laterTime": 9.2053,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit2.mp3",
+          "paused": false
+        },
+        {
+          "unit": 3,
+          "word": "pollution",
+          "targetStart": 8.64,
+          "firstObservedTime": 9.1456,
+          "offsetMs": 506,
+          "laterTime": 9.3269,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit3.mp3",
+          "paused": false
+        },
+        {
+          "unit": 4,
+          "word": "Russian",
+          "targetStart": 8.72,
+          "firstObservedTime": 9.1843,
+          "offsetMs": 464,
+          "laterTime": 9.3709,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit4.mp3",
+          "paused": false
+        },
+        {
+          "unit": 5,
+          "word": "path",
+          "targetStart": 8.86,
+          "firstObservedTime": 9.4288,
+          "offsetMs": 569,
+          "laterTime": 9.6197,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit5.mp3",
+          "paused": false
+        },
+        {
+          "unit": 6,
+          "word": "missile",
+          "targetStart": 8.88,
+          "firstObservedTime": 9.3187,
+          "offsetMs": 439,
+          "laterTime": 9.5043,
+          "src": "https://localhost/packs/grade9-vol1/audio/unit6.mp3",
+          "paused": false
+        }
+      ]
+    },
+    "follow_without_e2e_hook": {
+      "seq": [
+        "leisure",
+        "treatment",
+        "nowadays"
+      ],
+      "rewindLeisure": false,
+      "rewindTreatment": true,
+      "rewindFrom": 18.542911,
+      "rewindTo": 17.24,
+      "lastTreatmentHigh": 18.556713,
+      "pausedDuringFollow": false,
+      "transitionsMs": {
+        "leisure": 3,
+        "treatment": 2517,
+        "nowadays": 5347
+      },
+      "finalWord": "nowadays",
+      "finalTime": 20.500965,
+      "totalMs": 5533
+    },
+    "gap_two_seconds_without_e2e_hook": {
+      "gapMsObserved": 2016,
+      "pausedClock": 15.512836,
+      "pausedSamples": 43,
+      "maxClockDriftSec": 0,
+      "pauseWord": "leisure",
+      "resumedWord": "treatment",
+      "resumedSrc": "https://localhost/packs/grade9-vol1/audio/unit1.mp3",
+      "resumedTime": 17.245496,
+      "resumedPaused": false,
+      "resumedModeOn": true,
+      "resumedFollowOn": true,
+      "gapOn": "2"
+    }
+  },
+  "runtimeExceptions": [],
+  "passed": true,
+  "install": "Performing Streamed Install\r\nSuccess",
+  "launch": "Starting: Intent { cmp=com.classroom.earlyreading/.MainActivity }\r\nStatus: ok\r\nLaunchState: COLD\r\nActivity: com.classroom.earlyreading/.MainActivity\r\nTotalTime: 769\r\nWaitTime: 773\r\nComplete",
+  "app": {
+    "bootstrap": {
+      "wordCount": 263,
+      "unitCount": 6,
+      "packId": "grade9-vol1",
+      "e2e": false,
+      "audioUrls": {
+        "1": "https://localhost/packs/grade9-vol1/audio/unit1.mp3",
+        "2": "https://localhost/packs/grade9-vol1/audio/unit2.mp3",
+        "3": "https://localhost/packs/grade9-vol1/audio/unit3.mp3",
+        "4": "https://localhost/packs/grade9-vol1/audio/unit4.mp3",
+        "5": "https://localhost/packs/grade9-vol1/audio/unit5.mp3",
+        "6": "https://localhost/packs/grade9-vol1/audio/unit6.mp3"
+      },
+      "href": "https://localhost/",
+      "secureContext": true,
+      "online": true,
+      "testHook": "undefined"
+    },
+    "initial": {
+      "word": "leisure",
+      "pageInfo": "第 1 / 263 词",
+      "modeOn": false,
+      "followOn": false,
+      "gapOn": "0",
+      "audio": {
+        "src": "",
+        "currentTime": 0,
+        "paused": true,
+        "ended": false,
+        "readyState": 0,
+        "playbackRate": 1,
+        "errorCode": null
+      },
+      "testHook": "undefined",
+      "e2e": false
+    }
+  },
+  "finishedAt": "2026-12-19T07:58:46.895Z"
+}

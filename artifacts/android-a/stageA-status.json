@@ -1,0 +1,127 @@
+{
+  "schema": 2,
+  "stage": "A",
+  "status": "passed",
+  "date": "2026-12-19",
+  "conclusion": "Android 阶段 A 的指定五项、自动播放、seek、离线和私有偏好均已在 Android 模拟器实测通过；阶段 B 尚未开始，等待用户确认。",
+  "build": {
+    "apk": "artifacts/android-a/EarlyReading-Android-StageA-debug.apk",
+    "gradleApk": "apps/android/android/app/build/outputs/apk/debug/app-debug.apk",
+    "bytes": 31740580,
+    "sha256": "74c80c7af26c1b9c17e8a387e337f66fd41649077b815d707c84efff9adde8a8",
+    "packageName": "com.classroom.earlyreading",
+    "appLabel": "英语早读",
+    "versionName": "1.0",
+    "versionCode": 1,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "compileSdk": 37,
+    "debugSigned": true,
+    "debugCertificateDn": "C=US, O=Android, CN=Android Debug",
+    "signatureSchemes": ["v2"],
+    "e2eTestHook": true,
+    "purpose": "阶段 A 验证用调试 APK，不是阶段 B 发布包",
+    "internetPermission": false,
+    "allowBackup": false,
+    "requestedPermissions": ["com.classroom.earlyreading.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"],
+    "staticBuildVerification": "passed",
+    "buildInfo": {
+      "packId": "grade9-vol1",
+      "sourceVocabSha256": "d4109e19f2d0c758a855e26bbf5a26e6987780d9eac5b016cc37919cc64874ed",
+      "sourcePackSha256": "f961255025b619ffd0dca7d848ef4cb162c97546fbe4271b420f5da135aece70",
+      "wordCount": 263,
+      "unitCount": 6
+    }
+  },
+  "runtime": {
+    "status": "passed",
+    "device": {
+      "kind": "android-emulator",
+      "serial": "emulator-5554",
+      "avd": "EarlyReading_API30",
+      "hypervisor": "WHPX",
+      "manufacturer": "unknown",
+      "model": "Android SDK built for x86_64",
+      "androidRelease": "11",
+      "apiLevel": 30,
+      "abi": "x86_64",
+      "securityPatch": "2021-08-05",
+      "physicalResolution": "1080x1920",
+      "density": 420,
+      "webViewBounds": [0, 63, 1080, 1794],
+      "viewportCssPixels": "412x660 at DPR 2.625"
+    },
+    "method": "WHPX Android emulator + ADB native trusted taps + debug-only WebView DevTools test snapshot + WebView HTMLAudioElement clock/state",
+    "consecutiveFullPasses": 2,
+    "checksPassed": 18,
+    "checksTotal": 18,
+    "evidence": "artifacts/android-a/device-results.json",
+    "log": "artifacts/android-a/device-verification.log",
+    "installedApkCopy": "artifacts/android-a/device-installed.apk",
+    "installedApkHashMatchesReference": true,
+    "installedApkRequestedPermissions": [],
+    "airplaneMode": 1,
+    "allSixLogicalAudioUrlsLocal": true,
+    "resourcesReadAtRuntime": {
+      "wordCount": 263,
+      "unitCount": 6,
+      "packId": "grade9-vol1",
+      "source": "APK assets/public/packs/grade9-vol1"
+    },
+    "seekPrecision": {
+      "thresholdMs": 150,
+      "worstImmediateErrorMs": 0,
+      "worstTimingAdjustedMs": 88.398,
+      "playingImmediatelyAndAfter120msOnAllFourTargets": true,
+      "correctiveReseekImplemented": false,
+      "correctiveReseekNeeded": false,
+      "explanation": "四次 seek 的 currentTime 立刻等于目标；约 120 ms 后持续播放且时钟前进，立即误差 0 ms，按实际耗时校正后的最大偏差 88.398 ms，低于 150 ms 触发线，因此没有加入纠正性 re-seek。"
+    },
+    "autoplay": {
+      "nativeSetting": "WebSettings.setMediaPlaybackRequiresUserGesture(false)",
+      "compiled": true,
+      "behaviorMeasured": true,
+      "evidence": "N1/N2 自动逐词翻页与补读；G1/G2/G3 暂停 2003 ms 后无额外触摸自动恢复"
+    },
+    "preferences": {
+      "privateHome": "/data/user/0/com.classroom.earlyreading",
+      "storage": "app_webview/Default/Local Storage/leveldb",
+      "storedKey": "morningVocab",
+      "persistedFieldsObserved": {"playmode": 2, "wordGap": 3},
+      "restoredAfterForceStopAndRestart": true,
+      "flushWaitBeforeForceStopMs": 2000,
+      "note": "WebView 的 localStorage 异步落盘；立刻毫秒级强杀的最后一次修改可能尚未提交。测试等待 2 秒后强杀重启恢复成功。"
+    },
+    "acceptance": {
+      "wordTapAndWholeReading": "pass",
+      "wordTwiceNatural": "pass",
+      "twoSecondGapActualSilence": "pass-audio-paused-clock-frozen",
+      "followAutoAdvance": "pass",
+      "apkBundledResourcesReadable": "pass"
+    }
+  },
+  "changes": [
+    "apps/android/web/android-bridge.ts：复用桌面 BootstrapPayload/AudioPort，构造 APK 内本地音频 URL（修正重复 audio/ 路径）",
+    "apps/android/android/app/src/main/java/com/classroom/earlyreading/MainActivity.java：原生设置自动播放不要求用户手势",
+    "apps/android/android/app/src/main/AndroidManifest.xml：移除 INTERNET，android:allowBackup=false",
+    "apps/desktop/src/style.css：仅在末尾追加 @media(max-width:760px) 窄屏样式，未改桌面规则",
+    "scripts/build-android.mjs、capacitor.config.json、package.json、package-lock.json：Android 构建与 Capacitor 9.2.0",
+    "scripts/verify-android.mjs、scripts/verify-stage3.mjs、artifacts/android-a/*：真实模拟器验收、证据和报告",
+    "packages/core 和 packages/audio/src/port.ts 未修改"
+  ],
+  "desktopRegression": {
+    "status": "passed",
+    "log": "artifacts/android-a/desktop-regression.log",
+    "typecheck": "passed",
+    "unit": "26/26",
+    "electronE2e": "8/8",
+    "staticChecks": "16/16"
+  },
+  "limitations": [
+    "运行时证据全部来自 Android 11/API 30 x86_64 WHPX 模拟器，未在实体手机上复验。",
+    "未做扬声器或麦克风声学采集；静音结论基于 WebView Audio 元素处于暂停、currentTime 在 62 个样本中不动，随后自动恢复播放。",
+    "公开的 Stage A APK 是 debug 签名、含仅调试的 E2E 读数接口；阶段 B 尚未生成发布包。"
+  ],
+  "stageBStarted": false,
+  "report": "artifacts/android-a/阶段A技术验证报告.md"
+}

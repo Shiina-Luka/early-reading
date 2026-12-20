@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "grade9-vol1",
+  "grade": 9,
+  "volume": "上册",
+  "scope": "九年级上册 Unit 1–6",
+  "vocab": "vocab.json",
+  "units": [
+    {
+      "id": 1,
+      "title": "A Changing World",
+      "audio": "audio/unit1.mp3",
+      "bytes": 3419714,
+      "sha256": "d3ff94b08e0e881561d22b33c67f3c0d14de98a9457f2ac46b398311cb5f7857",
+      "wordCount": 31
+    },
+    {
+      "id": 2,
+      "title": "Brilliant Thoughts",
+      "audio": "audio/unit2.mp3",
+      "bytes": 4153861,
+      "sha256": "b58fddb9a655b4e6b162091e08394a6ad11ee6a21cf3c09cddbd8a698c357510",
+      "wordCount": 45
+    },
+    {
+      "id": 3,
+      "title": "A Green Earth, a Better Home",
+      "audio": "audio/unit3.mp3",
+      "bytes": 4163543,
+      "sha256": "eb1a93f8cbf41a94da11cb037113b66ef4fab1ec0647fb00ea23de13f8236465",
+      "wordCount": 40
+    },
+    {
+      "id": 4,
+      "title": "A Colorful World of Words",
+      "audio": "audio/unit4.mp3",
+      "bytes": 5988282,
+      "sha256": "3685d941bd872504dcdd91439ffc5838a8c1a61ddf0dbb61eb31ce620c27cf0f",
+      "wordCount": 58
+    },
+    {
+      "id": 5,
+      "title": "A Path Toward a Better World",
+      "audio": "audio/unit5.mp3",
+      "bytes": 3738199,
+      "sha256": "8691df2d68fe8fb26a0995b4fd5bdc1683c5f3d29d1df16ff1ea22695f5383a8",
+      "wordCount": 33
+    },
+    {
+      "id": 6,
+      "title": "A Rising Self",
+      "audio": "audio/unit6.mp3",
+      "bytes": 5472312,
+      "sha256": "e4e3b6d0e6836c51e36e290674d658512eef102d11b2421f79c7c1da9afcb4bb",
+      "wordCount": 56
+    }
+  ]
+}
