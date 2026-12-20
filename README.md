@@ -50,4 +50,4 @@ npm run android:apk:debug   # 产物在 apps/android/android/app/build/outputs/a
 
 ## 许可
 
-暂未指定开源许可证，保留所有权利。
+本项目采用 [MIT License](LICENSE) 开源协议。可以自由使用、修改、分发，包括商业用途，但需保留原作者的版权声明和许可声明。
